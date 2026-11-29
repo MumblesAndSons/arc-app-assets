@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-29T02:02:17.730Z",
+  "generatedAt": "2026-11-29T02:17:13.695Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-11-30T12:00:00.000Z",
+  "horizonEnd": "2026-11-30T13:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-11-30T12:00:00.000Z",
-    "north-america": "2026-11-30T19:00:00.000Z",
-    "south-america": "2026-11-30T18:00:00.000Z",
-    "asia": "2026-11-30T07:00:00.000Z",
-    "oceania": "2026-11-30T03:00:00.000Z"
+    "europe": "2026-11-30T13:00:00.000Z",
+    "north-america": "2026-11-30T20:00:00.000Z",
+    "south-america": "2026-11-30T19:00:00.000Z",
+    "asia": "2026-11-30T08:00:00.000Z",
+    "oceania": "2026-11-30T04:00:00.000Z"
   },
   "regions": [
     {
@@ -3890,6 +3890,20 @@
       "icon": "matriarch.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1796007600000,
+      "end": 1796011200000,
+      "times": {
+        "europe": [
+          1796007600000,
+          1796011200000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Cold Snap",
       "map": "Buried City",
       "start": 1796011200000,
@@ -4668,6 +4682,156 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Uncovered Caches",
+      "map": "Buried City",
+      "start": 1796040000000,
+      "end": 1796043600000,
+      "times": {
+        "europe": [
+          1796040000000,
+          1796043600000
+        ],
+        "north-america": [
+          1796065200000,
+          1796068800000
+        ],
+        "south-america": [
+          1796061600000,
+          1796065200000
+        ],
+        "asia": [
+          1796022000000,
+          1796025600000
+        ],
+        "oceania": [
+          1796007600000,
+          1796011200000
+        ]
+      },
+      "type": "minor",
+      "icon": "uncovered_caches.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Dam Battlegrounds",
+      "start": 1796040000000,
+      "end": 1796043600000,
+      "times": {
+        "europe": [
+          1796040000000,
+          1796043600000
+        ],
+        "north-america": [
+          1796065200000,
+          1796068800000
+        ],
+        "south-america": [
+          1796061600000,
+          1796065200000
+        ],
+        "asia": [
+          1796022000000,
+          1796025600000
+        ],
+        "oceania": [
+          1796007600000,
+          1796011200000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Husk Graveyard",
+      "map": "Riven Tides",
+      "start": 1796040000000,
+      "end": 1796043600000,
+      "times": {
+        "europe": [
+          1796040000000,
+          1796043600000
+        ],
+        "north-america": [
+          1796065200000,
+          1796068800000
+        ],
+        "south-america": [
+          1796061600000,
+          1796065200000
+        ],
+        "asia": [
+          1796022000000,
+          1796025600000
+        ],
+        "oceania": [
+          1796007600000,
+          1796011200000
+        ]
+      },
+      "type": "minor",
+      "icon": "husk_graveyard.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Spaceport",
+      "start": 1796040000000,
+      "end": 1796043600000,
+      "times": {
+        "europe": [
+          1796040000000,
+          1796043600000
+        ],
+        "north-america": [
+          1796065200000,
+          1796068800000
+        ],
+        "south-america": [
+          1796061600000,
+          1796065200000
+        ],
+        "asia": [
+          1796022000000,
+          1796025600000
+        ],
+        "oceania": [
+          1796007600000,
+          1796011200000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "The Blue Gate",
+      "start": 1796040000000,
+      "end": 1796043600000,
+      "times": {
+        "europe": [
+          1796040000000,
+          1796043600000
+        ],
+        "north-america": [
+          1796065200000,
+          1796068800000
+        ],
+        "south-america": [
+          1796061600000,
+          1796065200000
+        ],
+        "asia": [
+          1796022000000,
+          1796025600000
+        ],
+        "oceania": [
+          1796007600000,
+          1796011200000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
     }
   ]
 }
