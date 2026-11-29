@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T00:17:17.942Z",
+  "generatedAt": "2026-11-29T01:02:16.860Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-11-30T11:00:00.000Z",
@@ -115,96 +115,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "ARC Frigate",
-      "map": "Dam Battlegrounds",
-      "start": 1795885200000,
-      "end": 1795888800000,
-      "times": {
-        "europe": [
-          1795885200000,
-          1795888800000
-        ],
-        "north-america": [
-          1795910400000,
-          1795914000000
-        ],
-        "south-america": [
-          1795906800000,
-          1795910400000
-        ],
-        "asia": [
-          1795867200000,
-          1795870800000
-        ],
-        "oceania": [
-          1795852800000,
-          1795856400000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Stella Montis",
-      "start": 1795885200000,
-      "end": 1795888800000,
-      "times": {
-        "europe": [
-          1795885200000,
-          1795888800000
-        ],
-        "north-america": [
-          1795910400000,
-          1795914000000
-        ],
-        "south-america": [
-          1795906800000,
-          1795910400000
-        ],
-        "asia": [
-          1795867200000,
-          1795870800000
-        ],
-        "oceania": [
-          1795852800000,
-          1795856400000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
-    {
-      "condition": "Cold Snap",
-      "map": "The Blue Gate",
-      "start": 1795885200000,
-      "end": 1795888800000,
-      "times": {
-        "europe": [
-          1795885200000,
-          1795888800000
-        ],
-        "north-america": [
-          1795910400000,
-          1795914000000
-        ],
-        "south-america": [
-          1795906800000,
-          1795910400000
-        ],
-        "asia": [
-          1795867200000,
-          1795870800000
-        ],
-        "oceania": [
-          1795852800000,
-          1795856400000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
     {
       "condition": "Hurricane",
       "map": "Buried City",
@@ -834,20 +744,6 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
-    },
-    {
-      "condition": "Uncovered Caches",
-      "map": "Pendola Pass",
-      "start": 1795910400000,
-      "end": 1795914000000,
-      "times": {
-        "europe": [
-          1795910400000,
-          1795914000000
-        ]
-      },
-      "type": "minor",
-      "icon": "uncovered_caches.png"
     },
     {
       "condition": "Night Raid",
