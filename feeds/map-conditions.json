@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:32:14.714Z",
+  "generatedAt": "2026-11-29T05:02:14.456Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-11-30T15:00:00.000Z",
@@ -115,96 +115,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Cold Snap",
-      "map": "Dam Battlegrounds",
-      "start": 1795899600000,
-      "end": 1795903200000,
-      "times": {
-        "europe": [
-          1795899600000,
-          1795903200000
-        ],
-        "north-america": [
-          1795924800000,
-          1795928400000
-        ],
-        "south-america": [
-          1795921200000,
-          1795924800000
-        ],
-        "asia": [
-          1795881600000,
-          1795885200000
-        ],
-        "oceania": [
-          1795867200000,
-          1795870800000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "ARC Frigate",
-      "map": "Spaceport",
-      "start": 1795899600000,
-      "end": 1795903200000,
-      "times": {
-        "europe": [
-          1795899600000,
-          1795903200000
-        ],
-        "north-america": [
-          1795924800000,
-          1795928400000
-        ],
-        "south-america": [
-          1795921200000,
-          1795924800000
-        ],
-        "asia": [
-          1795881600000,
-          1795885200000
-        ],
-        "oceania": [
-          1795867200000,
-          1795870800000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "The Blue Gate",
-      "start": 1795899600000,
-      "end": 1795903200000,
-      "times": {
-        "europe": [
-          1795899600000,
-          1795903200000
-        ],
-        "north-america": [
-          1795924800000,
-          1795928400000
-        ],
-        "south-america": [
-          1795921200000,
-          1795924800000
-        ],
-        "asia": [
-          1795881600000,
-          1795885200000
-        ],
-        "oceania": [
-          1795867200000,
-          1795870800000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
     {
       "condition": "Cold Snap",
       "map": "Dam Battlegrounds",
@@ -804,20 +714,6 @@
       },
       "type": "minor",
       "icon": "uncovered_caches.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1795924800000,
-      "end": 1795928400000,
-      "times": {
-        "europe": [
-          1795924800000,
-          1795928400000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Lush Blooms",
