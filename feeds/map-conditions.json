@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-01T14:02:15.720Z",
+  "generatedAt": "2026-12-01T14:17:21.838Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-03T00:00:00.000Z",
+  "horizonEnd": "2026-12-03T01:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-03T00:00:00.000Z",
-    "north-america": "2026-12-03T07:00:00.000Z",
-    "south-america": "2026-12-03T06:00:00.000Z",
-    "asia": "2026-12-02T19:00:00.000Z",
-    "oceania": "2026-12-02T15:00:00.000Z"
+    "europe": "2026-12-03T01:00:00.000Z",
+    "north-america": "2026-12-03T08:00:00.000Z",
+    "south-america": "2026-12-03T07:00:00.000Z",
+    "asia": "2026-12-02T20:00:00.000Z",
+    "oceania": "2026-12-02T16:00:00.000Z"
   },
   "regions": [
     {
@@ -3815,6 +3815,20 @@
       "icon": "electromagnetic_storm.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1796223600000,
+      "end": 1796227200000,
+      "times": {
+        "europe": [
+          1796223600000,
+          1796227200000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Night Raid",
       "map": "Riven Tides",
       "start": 1796223600000,
@@ -4833,6 +4847,96 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1796256000000,
+      "end": 1796259600000,
+      "times": {
+        "europe": [
+          1796256000000,
+          1796259600000
+        ],
+        "north-america": [
+          1796281200000,
+          1796284800000
+        ],
+        "south-america": [
+          1796277600000,
+          1796281200000
+        ],
+        "asia": [
+          1796238000000,
+          1796241600000
+        ],
+        "oceania": [
+          1796223600000,
+          1796227200000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1796256000000,
+      "end": 1796259600000,
+      "times": {
+        "europe": [
+          1796256000000,
+          1796259600000
+        ],
+        "north-america": [
+          1796281200000,
+          1796284800000
+        ],
+        "south-america": [
+          1796277600000,
+          1796281200000
+        ],
+        "asia": [
+          1796238000000,
+          1796241600000
+        ],
+        "oceania": [
+          1796223600000,
+          1796227200000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Pendola Pass",
+      "start": 1796256000000,
+      "end": 1796259600000,
+      "times": {
+        "europe": [
+          1796256000000,
+          1796259600000
+        ],
+        "north-america": [
+          1796281200000,
+          1796284800000
+        ],
+        "south-america": [
+          1796277600000,
+          1796281200000
+        ],
+        "asia": [
+          1796238000000,
+          1796241600000
+        ],
+        "oceania": [
+          1796223600000,
+          1796227200000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
     }
   ]
 }
