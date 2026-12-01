@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-01T22:02:14.693Z",
+  "generatedAt": "2026-12-01T22:17:18.211Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-03T08:00:00.000Z",
+  "horizonEnd": "2026-12-03T09:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-03T08:00:00.000Z",
-    "north-america": "2026-12-03T15:00:00.000Z",
-    "south-america": "2026-12-03T14:00:00.000Z",
-    "asia": "2026-12-03T03:00:00.000Z",
-    "oceania": "2026-12-02T23:00:00.000Z"
+    "europe": "2026-12-03T09:00:00.000Z",
+    "north-america": "2026-12-03T16:00:00.000Z",
+    "south-america": "2026-12-03T15:00:00.000Z",
+    "asia": "2026-12-03T04:00:00.000Z",
+    "oceania": "2026-12-03T00:00:00.000Z"
   },
   "regions": [
     {
@@ -3905,6 +3905,20 @@
       "icon": "cold_snap.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1796252400000,
+      "end": 1796256000000,
+      "times": {
+        "europe": [
+          1796252400000,
+          1796256000000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Harvester",
       "map": "The Blue Gate",
       "start": 1796252400000,
@@ -4653,6 +4667,96 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Spaceport",
+      "start": 1796284800000,
+      "end": 1796288400000,
+      "times": {
+        "europe": [
+          1796284800000,
+          1796288400000
+        ],
+        "north-america": [
+          1796310000000,
+          1796313600000
+        ],
+        "south-america": [
+          1796306400000,
+          1796310000000
+        ],
+        "asia": [
+          1796266800000,
+          1796270400000
+        ],
+        "oceania": [
+          1796252400000,
+          1796256000000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1796284800000,
+      "end": 1796288400000,
+      "times": {
+        "europe": [
+          1796284800000,
+          1796288400000
+        ],
+        "north-america": [
+          1796310000000,
+          1796313600000
+        ],
+        "south-america": [
+          1796306400000,
+          1796310000000
+        ],
+        "asia": [
+          1796266800000,
+          1796270400000
+        ],
+        "oceania": [
+          1796252400000,
+          1796256000000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "The Blue Gate",
+      "start": 1796284800000,
+      "end": 1796288400000,
+      "times": {
+        "europe": [
+          1796284800000,
+          1796288400000
+        ],
+        "north-america": [
+          1796310000000,
+          1796313600000
+        ],
+        "south-america": [
+          1796306400000,
+          1796310000000
+        ],
+        "asia": [
+          1796266800000,
+          1796270400000
+        ],
+        "oceania": [
+          1796252400000,
+          1796256000000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
