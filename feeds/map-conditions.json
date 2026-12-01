@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-01T21:02:19.108Z",
+  "generatedAt": "2026-12-01T21:17:18.078Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-03T07:00:00.000Z",
+  "horizonEnd": "2026-12-03T08:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-03T07:00:00.000Z",
-    "north-america": "2026-12-03T14:00:00.000Z",
-    "south-america": "2026-12-03T13:00:00.000Z",
-    "asia": "2026-12-03T02:00:00.000Z",
-    "oceania": "2026-12-02T22:00:00.000Z"
+    "europe": "2026-12-03T08:00:00.000Z",
+    "north-america": "2026-12-03T15:00:00.000Z",
+    "south-america": "2026-12-03T14:00:00.000Z",
+    "asia": "2026-12-03T03:00:00.000Z",
+    "oceania": "2026-12-02T23:00:00.000Z"
   },
   "regions": [
     {
@@ -4683,6 +4683,96 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Buried City",
+      "start": 1796281200000,
+      "end": 1796284800000,
+      "times": {
+        "europe": [
+          1796281200000,
+          1796284800000
+        ],
+        "north-america": [
+          1796306400000,
+          1796310000000
+        ],
+        "south-america": [
+          1796302800000,
+          1796306400000
+        ],
+        "asia": [
+          1796263200000,
+          1796266800000
+        ],
+        "oceania": [
+          1796248800000,
+          1796252400000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Uncovered Caches",
+      "map": "Riven Tides",
+      "start": 1796281200000,
+      "end": 1796284800000,
+      "times": {
+        "europe": [
+          1796281200000,
+          1796284800000
+        ],
+        "north-america": [
+          1796306400000,
+          1796310000000
+        ],
+        "south-america": [
+          1796302800000,
+          1796306400000
+        ],
+        "asia": [
+          1796263200000,
+          1796266800000
+        ],
+        "oceania": [
+          1796248800000,
+          1796252400000
+        ]
+      },
+      "type": "minor",
+      "icon": "uncovered_caches.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1796281200000,
+      "end": 1796284800000,
+      "times": {
+        "europe": [
+          1796281200000,
+          1796284800000
+        ],
+        "north-america": [
+          1796306400000,
+          1796310000000
+        ],
+        "south-america": [
+          1796302800000,
+          1796306400000
+        ],
+        "asia": [
+          1796263200000,
+          1796266800000
+        ],
+        "oceania": [
+          1796248800000,
+          1796252400000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     }
   ]
 }
