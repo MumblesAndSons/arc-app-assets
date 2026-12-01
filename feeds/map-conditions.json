@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:17:19.230Z",
+  "generatedAt": "2026-12-01T11:02:14.494Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-02T21:00:00.000Z",
@@ -120,96 +120,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Uncovered Caches",
-      "map": "Buried City",
-      "start": 1796094000000,
-      "end": 1796097600000,
-      "times": {
-        "europe": [
-          1796094000000,
-          1796097600000
-        ],
-        "north-america": [
-          1796119200000,
-          1796122800000
-        ],
-        "south-america": [
-          1796115600000,
-          1796119200000
-        ],
-        "asia": [
-          1796076000000,
-          1796079600000
-        ],
-        "oceania": [
-          1796061600000,
-          1796065200000
-        ]
-      },
-      "type": "minor",
-      "icon": "uncovered_caches.png"
-    },
-    {
-      "condition": "Cold Snap",
-      "map": "Pendola Pass",
-      "start": 1796094000000,
-      "end": 1796097600000,
-      "times": {
-        "europe": [
-          1796094000000,
-          1796097600000
-        ],
-        "north-america": [
-          1796119200000,
-          1796122800000
-        ],
-        "south-america": [
-          1796115600000,
-          1796119200000
-        ],
-        "asia": [
-          1796076000000,
-          1796079600000
-        ],
-        "oceania": [
-          1796061600000,
-          1796065200000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "The Blue Gate",
-      "start": 1796094000000,
-      "end": 1796097600000,
-      "times": {
-        "europe": [
-          1796094000000,
-          1796097600000
-        ],
-        "north-america": [
-          1796119200000,
-          1796122800000
-        ],
-        "south-america": [
-          1796115600000,
-          1796119200000
-        ],
-        "asia": [
-          1796076000000,
-          1796079600000
-        ],
-        "oceania": [
-          1796061600000,
-          1796065200000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
     {
       "condition": "ARC Frigate",
       "map": "Buried City",
@@ -839,20 +749,6 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1796119200000,
-      "end": 1796122800000,
-      "times": {
-        "europe": [
-          1796119200000,
-          1796122800000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Close Scrutiny",
