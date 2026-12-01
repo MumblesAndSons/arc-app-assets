@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-01T17:02:15.807Z",
+  "generatedAt": "2026-12-01T18:02:27.606Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-03T04:00:00.000Z",
+  "horizonEnd": "2026-12-03T05:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-03T04:00:00.000Z",
-    "north-america": "2026-12-03T11:00:00.000Z",
-    "south-america": "2026-12-03T10:00:00.000Z",
-    "asia": "2026-12-02T23:00:00.000Z",
-    "oceania": "2026-12-02T19:00:00.000Z"
+    "europe": "2026-12-03T05:00:00.000Z",
+    "north-america": "2026-12-03T12:00:00.000Z",
+    "south-america": "2026-12-03T11:00:00.000Z",
+    "asia": "2026-12-03T00:00:00.000Z",
+    "oceania": "2026-12-02T20:00:00.000Z"
   },
   "regions": [
     {
@@ -120,126 +120,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1796119200000,
-      "end": 1796122800000,
-      "times": {
-        "europe": [
-          1796119200000,
-          1796122800000
-        ],
-        "north-america": [
-          1796144400000,
-          1796148000000
-        ],
-        "south-america": [
-          1796140800000,
-          1796144400000
-        ],
-        "asia": [
-          1796101200000,
-          1796104800000
-        ],
-        "oceania": [
-          1796086800000,
-          1796090400000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "ARC Frigate",
-      "map": "Dam Battlegrounds",
-      "start": 1796119200000,
-      "end": 1796122800000,
-      "times": {
-        "europe": [
-          1796119200000,
-          1796122800000
-        ],
-        "north-america": [
-          1796144400000,
-          1796148000000
-        ],
-        "south-america": [
-          1796140800000,
-          1796144400000
-        ],
-        "asia": [
-          1796101200000,
-          1796104800000
-        ],
-        "oceania": [
-          1796086800000,
-          1796090400000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Dam Battlegrounds",
-      "start": 1796119200000,
-      "end": 1796122800000,
-      "times": {
-        "europe": [
-          1796119200000,
-          1796122800000
-        ],
-        "north-america": [
-          1796144400000,
-          1796148000000
-        ],
-        "south-america": [
-          1796140800000,
-          1796144400000
-        ],
-        "asia": [
-          1796101200000,
-          1796104800000
-        ],
-        "oceania": [
-          1796086800000,
-          1796090400000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
-      "condition": "Close Scrutiny",
-      "map": "The Blue Gate",
-      "start": 1796119200000,
-      "end": 1796122800000,
-      "times": {
-        "europe": [
-          1796119200000,
-          1796122800000
-        ],
-        "north-america": [
-          1796144400000,
-          1796148000000
-        ],
-        "south-america": [
-          1796140800000,
-          1796144400000
-        ],
-        "asia": [
-          1796101200000,
-          1796104800000
-        ],
-        "oceania": [
-          1796086800000,
-          1796090400000
-        ]
-      },
-      "type": "major",
-      "icon": "close_scrutiny.png"
-    },
     {
       "condition": "Uncovered Caches",
       "map": "Dam Battlegrounds",
@@ -4025,6 +3905,20 @@
       "icon": "cold_snap.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1796238000000,
+      "end": 1796241600000,
+      "times": {
+        "europe": [
+          1796238000000,
+          1796241600000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Hidden Bunker",
       "map": "Spaceport",
       "start": 1796238000000,
@@ -4953,6 +4847,96 @@
       },
       "type": "minor",
       "icon": "husk_graveyard.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1796270400000,
+      "end": 1796274000000,
+      "times": {
+        "europe": [
+          1796270400000,
+          1796274000000
+        ],
+        "north-america": [
+          1796295600000,
+          1796299200000
+        ],
+        "south-america": [
+          1796292000000,
+          1796295600000
+        ],
+        "asia": [
+          1796252400000,
+          1796256000000
+        ],
+        "oceania": [
+          1796238000000,
+          1796241600000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Riven Tides",
+      "start": 1796270400000,
+      "end": 1796274000000,
+      "times": {
+        "europe": [
+          1796270400000,
+          1796274000000
+        ],
+        "north-america": [
+          1796295600000,
+          1796299200000
+        ],
+        "south-america": [
+          1796292000000,
+          1796295600000
+        ],
+        "asia": [
+          1796252400000,
+          1796256000000
+        ],
+        "oceania": [
+          1796238000000,
+          1796241600000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1796270400000,
+      "end": 1796274000000,
+      "times": {
+        "europe": [
+          1796270400000,
+          1796274000000
+        ],
+        "north-america": [
+          1796295600000,
+          1796299200000
+        ],
+        "south-america": [
+          1796292000000,
+          1796295600000
+        ],
+        "asia": [
+          1796252400000,
+          1796256000000
+        ],
+        "oceania": [
+          1796238000000,
+          1796241600000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
