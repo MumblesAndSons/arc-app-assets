@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-02T11:02:19.312Z",
+  "generatedAt": "2026-12-02T11:32:22.673Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-03T21:00:00.000Z",
+  "horizonEnd": "2026-12-03T22:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-03T21:00:00.000Z",
-    "north-america": "2026-12-04T04:00:00.000Z",
-    "south-america": "2026-12-04T03:00:00.000Z",
-    "asia": "2026-12-03T16:00:00.000Z",
-    "oceania": "2026-12-03T12:00:00.000Z"
+    "europe": "2026-12-03T22:00:00.000Z",
+    "north-america": "2026-12-04T05:00:00.000Z",
+    "south-america": "2026-12-04T04:00:00.000Z",
+    "asia": "2026-12-03T17:00:00.000Z",
+    "oceania": "2026-12-03T13:00:00.000Z"
   },
   "regions": [
     {
@@ -3739,6 +3739,20 @@
       "icon": "matriarch.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1796299200000,
+      "end": 1796302800000,
+      "times": {
+        "europe": [
+          1796299200000,
+          1796302800000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Electromagnetic Storm",
       "map": "Spaceport",
       "start": 1796299200000,
@@ -4787,6 +4801,126 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Husk Graveyard",
+      "map": "Buried City",
+      "start": 1796331600000,
+      "end": 1796335200000,
+      "times": {
+        "europe": [
+          1796331600000,
+          1796335200000
+        ],
+        "north-america": [
+          1796356800000,
+          1796360400000
+        ],
+        "south-america": [
+          1796353200000,
+          1796356800000
+        ],
+        "asia": [
+          1796313600000,
+          1796317200000
+        ],
+        "oceania": [
+          1796299200000,
+          1796302800000
+        ]
+      },
+      "type": "minor",
+      "icon": "husk_graveyard.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Dam Battlegrounds",
+      "start": 1796331600000,
+      "end": 1796335200000,
+      "times": {
+        "europe": [
+          1796331600000,
+          1796335200000
+        ],
+        "north-america": [
+          1796356800000,
+          1796360400000
+        ],
+        "south-america": [
+          1796353200000,
+          1796356800000
+        ],
+        "asia": [
+          1796313600000,
+          1796317200000
+        ],
+        "oceania": [
+          1796299200000,
+          1796302800000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Pendola Pass",
+      "start": 1796331600000,
+      "end": 1796335200000,
+      "times": {
+        "europe": [
+          1796331600000,
+          1796335200000
+        ],
+        "north-america": [
+          1796356800000,
+          1796360400000
+        ],
+        "south-america": [
+          1796353200000,
+          1796356800000
+        ],
+        "asia": [
+          1796313600000,
+          1796317200000
+        ],
+        "oceania": [
+          1796299200000,
+          1796302800000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Spaceport",
+      "start": 1796331600000,
+      "end": 1796335200000,
+      "times": {
+        "europe": [
+          1796331600000,
+          1796335200000
+        ],
+        "north-america": [
+          1796356800000,
+          1796360400000
+        ],
+        "south-america": [
+          1796353200000,
+          1796356800000
+        ],
+        "asia": [
+          1796313600000,
+          1796317200000
+        ],
+        "oceania": [
+          1796299200000,
+          1796302800000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
     }
   ]
 }
