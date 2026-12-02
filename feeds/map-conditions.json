@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-02T02:02:16.309Z",
+  "generatedAt": "2026-12-02T02:17:19.683Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-03T12:00:00.000Z",
+  "horizonEnd": "2026-12-03T13:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-03T12:00:00.000Z",
-    "north-america": "2026-12-03T19:00:00.000Z",
-    "south-america": "2026-12-03T18:00:00.000Z",
-    "asia": "2026-12-03T07:00:00.000Z",
-    "oceania": "2026-12-03T03:00:00.000Z"
+    "europe": "2026-12-03T13:00:00.000Z",
+    "north-america": "2026-12-03T20:00:00.000Z",
+    "south-america": "2026-12-03T19:00:00.000Z",
+    "asia": "2026-12-03T08:00:00.000Z",
+    "oceania": "2026-12-03T04:00:00.000Z"
   },
   "regions": [
     {
@@ -4607,6 +4607,126 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1796299200000,
+      "end": 1796302800000,
+      "times": {
+        "europe": [
+          1796299200000,
+          1796302800000
+        ],
+        "north-america": [
+          1796324400000,
+          1796328000000
+        ],
+        "south-america": [
+          1796320800000,
+          1796324400000
+        ],
+        "asia": [
+          1796281200000,
+          1796284800000
+        ],
+        "oceania": [
+          1796266800000,
+          1796270400000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Dam Battlegrounds",
+      "start": 1796299200000,
+      "end": 1796302800000,
+      "times": {
+        "europe": [
+          1796299200000,
+          1796302800000
+        ],
+        "north-america": [
+          1796324400000,
+          1796328000000
+        ],
+        "south-america": [
+          1796320800000,
+          1796324400000
+        ],
+        "asia": [
+          1796281200000,
+          1796284800000
+        ],
+        "oceania": [
+          1796266800000,
+          1796270400000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1796299200000,
+      "end": 1796302800000,
+      "times": {
+        "europe": [
+          1796299200000,
+          1796302800000
+        ],
+        "north-america": [
+          1796324400000,
+          1796328000000
+        ],
+        "south-america": [
+          1796320800000,
+          1796324400000
+        ],
+        "asia": [
+          1796281200000,
+          1796284800000
+        ],
+        "oceania": [
+          1796266800000,
+          1796270400000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Electromagnetic Storm",
+      "map": "Spaceport",
+      "start": 1796299200000,
+      "end": 1796302800000,
+      "times": {
+        "europe": [
+          1796299200000,
+          1796302800000
+        ],
+        "north-america": [
+          1796324400000,
+          1796328000000
+        ],
+        "south-america": [
+          1796320800000,
+          1796324400000
+        ],
+        "asia": [
+          1796281200000,
+          1796284800000
+        ],
+        "oceania": [
+          1796266800000,
+          1796270400000
+        ]
+      },
+      "type": "major",
+      "icon": "electromagnetic_storm.png"
     }
   ]
 }
