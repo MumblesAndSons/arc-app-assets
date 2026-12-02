@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-02T14:02:18.064Z",
+  "generatedAt": "2026-12-02T14:17:20.865Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-04T00:00:00.000Z",
+  "horizonEnd": "2026-12-04T01:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-04T00:00:00.000Z",
-    "north-america": "2026-12-04T07:00:00.000Z",
-    "south-america": "2026-12-04T06:00:00.000Z",
-    "asia": "2026-12-03T19:00:00.000Z",
-    "oceania": "2026-12-03T15:00:00.000Z"
+    "europe": "2026-12-04T01:00:00.000Z",
+    "north-america": "2026-12-04T08:00:00.000Z",
+    "south-america": "2026-12-04T07:00:00.000Z",
+    "asia": "2026-12-03T20:00:00.000Z",
+    "oceania": "2026-12-03T16:00:00.000Z"
   },
   "regions": [
     {
@@ -4877,6 +4877,96 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Uncovered Caches",
+      "map": "Buried City",
+      "start": 1796342400000,
+      "end": 1796346000000,
+      "times": {
+        "europe": [
+          1796342400000,
+          1796346000000
+        ],
+        "north-america": [
+          1796367600000,
+          1796371200000
+        ],
+        "south-america": [
+          1796364000000,
+          1796367600000
+        ],
+        "asia": [
+          1796324400000,
+          1796328000000
+        ],
+        "oceania": [
+          1796310000000,
+          1796313600000
+        ]
+      },
+      "type": "minor",
+      "icon": "uncovered_caches.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Dam Battlegrounds",
+      "start": 1796342400000,
+      "end": 1796346000000,
+      "times": {
+        "europe": [
+          1796342400000,
+          1796346000000
+        ],
+        "north-america": [
+          1796367600000,
+          1796371200000
+        ],
+        "south-america": [
+          1796364000000,
+          1796367600000
+        ],
+        "asia": [
+          1796324400000,
+          1796328000000
+        ],
+        "oceania": [
+          1796310000000,
+          1796313600000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1796342400000,
+      "end": 1796346000000,
+      "times": {
+        "europe": [
+          1796342400000,
+          1796346000000
+        ],
+        "north-america": [
+          1796367600000,
+          1796371200000
+        ],
+        "south-america": [
+          1796364000000,
+          1796367600000
+        ],
+        "asia": [
+          1796324400000,
+          1796328000000
+        ],
+        "oceania": [
+          1796310000000,
+          1796313600000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     }
   ]
 }
