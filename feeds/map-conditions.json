@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-02T06:02:15.968Z",
+  "generatedAt": "2026-12-02T06:32:17.218Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-03T16:00:00.000Z",
+  "horizonEnd": "2026-12-03T17:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-03T16:00:00.000Z",
-    "north-america": "2026-12-03T23:00:00.000Z",
-    "south-america": "2026-12-03T22:00:00.000Z",
-    "asia": "2026-12-03T11:00:00.000Z",
-    "oceania": "2026-12-03T07:00:00.000Z"
+    "europe": "2026-12-03T17:00:00.000Z",
+    "north-america": "2026-12-04T00:00:00.000Z",
+    "south-america": "2026-12-03T23:00:00.000Z",
+    "asia": "2026-12-03T12:00:00.000Z",
+    "oceania": "2026-12-03T08:00:00.000Z"
   },
   "regions": [
     {
@@ -4637,6 +4637,126 @@
       },
       "type": "major",
       "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1796313600000,
+      "end": 1796317200000,
+      "times": {
+        "europe": [
+          1796313600000,
+          1796317200000
+        ],
+        "north-america": [
+          1796338800000,
+          1796342400000
+        ],
+        "south-america": [
+          1796335200000,
+          1796338800000
+        ],
+        "asia": [
+          1796295600000,
+          1796299200000
+        ],
+        "oceania": [
+          1796281200000,
+          1796284800000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Electromagnetic Storm",
+      "map": "Dam Battlegrounds",
+      "start": 1796313600000,
+      "end": 1796317200000,
+      "times": {
+        "europe": [
+          1796313600000,
+          1796317200000
+        ],
+        "north-america": [
+          1796338800000,
+          1796342400000
+        ],
+        "south-america": [
+          1796335200000,
+          1796338800000
+        ],
+        "asia": [
+          1796295600000,
+          1796299200000
+        ],
+        "oceania": [
+          1796281200000,
+          1796284800000
+        ]
+      },
+      "type": "major",
+      "icon": "electromagnetic_storm.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Riven Tides",
+      "start": 1796313600000,
+      "end": 1796317200000,
+      "times": {
+        "europe": [
+          1796313600000,
+          1796317200000
+        ],
+        "north-america": [
+          1796338800000,
+          1796342400000
+        ],
+        "south-america": [
+          1796335200000,
+          1796338800000
+        ],
+        "asia": [
+          1796295600000,
+          1796299200000
+        ],
+        "oceania": [
+          1796281200000,
+          1796284800000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1796313600000,
+      "end": 1796317200000,
+      "times": {
+        "europe": [
+          1796313600000,
+          1796317200000
+        ],
+        "north-america": [
+          1796338800000,
+          1796342400000
+        ],
+        "south-america": [
+          1796335200000,
+          1796338800000
+        ],
+        "asia": [
+          1796295600000,
+          1796299200000
+        ],
+        "oceania": [
+          1796281200000,
+          1796284800000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
