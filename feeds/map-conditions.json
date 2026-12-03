@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-03T14:02:17.474Z",
+  "generatedAt": "2026-12-03T14:17:17.130Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-05T00:00:00.000Z",
+  "horizonEnd": "2026-12-05T01:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-05T00:00:00.000Z",
-    "north-america": "2026-12-05T07:00:00.000Z",
-    "south-america": "2026-12-05T06:00:00.000Z",
-    "asia": "2026-12-04T19:00:00.000Z",
-    "oceania": "2026-12-04T15:00:00.000Z"
+    "europe": "2026-12-05T01:00:00.000Z",
+    "north-america": "2026-12-05T08:00:00.000Z",
+    "south-america": "2026-12-05T07:00:00.000Z",
+    "asia": "2026-12-04T20:00:00.000Z",
+    "oceania": "2026-12-04T16:00:00.000Z"
   },
   "regions": [
     {
@@ -3785,6 +3785,20 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1796396400000,
+      "end": 1796400000000,
+      "times": {
+        "europe": [
+          1796396400000,
+          1796400000000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Night Raid",
       "map": "Stella Montis",
       "start": 1796396400000,
@@ -4923,6 +4937,96 @@
       },
       "type": "major",
       "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1796428800000,
+      "end": 1796432400000,
+      "times": {
+        "europe": [
+          1796428800000,
+          1796432400000
+        ],
+        "north-america": [
+          1796454000000,
+          1796457600000
+        ],
+        "south-america": [
+          1796450400000,
+          1796454000000
+        ],
+        "asia": [
+          1796410800000,
+          1796414400000
+        ],
+        "oceania": [
+          1796396400000,
+          1796400000000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Pendola Pass",
+      "start": 1796428800000,
+      "end": 1796432400000,
+      "times": {
+        "europe": [
+          1796428800000,
+          1796432400000
+        ],
+        "north-america": [
+          1796454000000,
+          1796457600000
+        ],
+        "south-america": [
+          1796450400000,
+          1796454000000
+        ],
+        "asia": [
+          1796410800000,
+          1796414400000
+        ],
+        "oceania": [
+          1796396400000,
+          1796400000000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1796428800000,
+      "end": 1796432400000,
+      "times": {
+        "europe": [
+          1796428800000,
+          1796432400000
+        ],
+        "north-america": [
+          1796454000000,
+          1796457600000
+        ],
+        "south-america": [
+          1796450400000,
+          1796454000000
+        ],
+        "asia": [
+          1796410800000,
+          1796414400000
+        ],
+        "oceania": [
+          1796396400000,
+          1796400000000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
