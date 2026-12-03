@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-03T00:02:14.809Z",
+  "generatedAt": "2026-12-03T00:32:17.125Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-04T10:00:00.000Z",
+  "horizonEnd": "2026-12-04T11:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-04T10:00:00.000Z",
-    "north-america": "2026-12-04T17:00:00.000Z",
-    "south-america": "2026-12-04T16:00:00.000Z",
-    "asia": "2026-12-04T05:00:00.000Z",
-    "oceania": "2026-12-04T01:00:00.000Z"
+    "europe": "2026-12-04T11:00:00.000Z",
+    "north-america": "2026-12-04T18:00:00.000Z",
+    "south-america": "2026-12-04T17:00:00.000Z",
+    "asia": "2026-12-04T06:00:00.000Z",
+    "oceania": "2026-12-04T02:00:00.000Z"
   },
   "regions": [
     {
@@ -3905,6 +3905,20 @@
       "icon": "arc_frigate.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1796346000000,
+      "end": 1796349600000,
+      "times": {
+        "europe": [
+          1796346000000,
+          1796349600000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Husk Graveyard",
       "map": "Buried City",
       "start": 1796349600000,
@@ -4623,6 +4637,126 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Close Scrutiny",
+      "map": "Buried City",
+      "start": 1796378400000,
+      "end": 1796382000000,
+      "times": {
+        "europe": [
+          1796378400000,
+          1796382000000
+        ],
+        "north-america": [
+          1796403600000,
+          1796407200000
+        ],
+        "south-america": [
+          1796400000000,
+          1796403600000
+        ],
+        "asia": [
+          1796360400000,
+          1796364000000
+        ],
+        "oceania": [
+          1796346000000,
+          1796349600000
+        ]
+      },
+      "type": "major",
+      "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Dam Battlegrounds",
+      "start": 1796378400000,
+      "end": 1796382000000,
+      "times": {
+        "europe": [
+          1796378400000,
+          1796382000000
+        ],
+        "north-america": [
+          1796403600000,
+          1796407200000
+        ],
+        "south-america": [
+          1796400000000,
+          1796403600000
+        ],
+        "asia": [
+          1796360400000,
+          1796364000000
+        ],
+        "oceania": [
+          1796346000000,
+          1796349600000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Dam Battlegrounds",
+      "start": 1796378400000,
+      "end": 1796382000000,
+      "times": {
+        "europe": [
+          1796378400000,
+          1796382000000
+        ],
+        "north-america": [
+          1796403600000,
+          1796407200000
+        ],
+        "south-america": [
+          1796400000000,
+          1796403600000
+        ],
+        "asia": [
+          1796360400000,
+          1796364000000
+        ],
+        "oceania": [
+          1796346000000,
+          1796349600000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Uncovered Caches",
+      "map": "The Blue Gate",
+      "start": 1796378400000,
+      "end": 1796382000000,
+      "times": {
+        "europe": [
+          1796378400000,
+          1796382000000
+        ],
+        "north-america": [
+          1796403600000,
+          1796407200000
+        ],
+        "south-america": [
+          1796400000000,
+          1796403600000
+        ],
+        "asia": [
+          1796360400000,
+          1796364000000
+        ],
+        "oceania": [
+          1796346000000,
+          1796349600000
+        ]
+      },
+      "type": "minor",
+      "icon": "uncovered_caches.png"
     }
   ]
 }
