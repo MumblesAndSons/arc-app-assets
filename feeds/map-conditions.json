@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T12:02:23.520Z",
+  "generatedAt": "2026-12-04T12:17:13.966Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-05T22:00:00.000Z",
+  "horizonEnd": "2026-12-05T23:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-05T22:00:00.000Z",
-    "north-america": "2026-12-06T05:00:00.000Z",
-    "south-america": "2026-12-06T04:00:00.000Z",
-    "asia": "2026-12-05T17:00:00.000Z",
-    "oceania": "2026-12-05T13:00:00.000Z"
+    "europe": "2026-12-05T23:00:00.000Z",
+    "north-america": "2026-12-06T06:00:00.000Z",
+    "south-america": "2026-12-06T05:00:00.000Z",
+    "asia": "2026-12-05T18:00:00.000Z",
+    "oceania": "2026-12-05T14:00:00.000Z"
   },
   "regions": [
     {
@@ -4799,6 +4799,126 @@
         "oceania": [
           1796472000000,
           1796475600000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Uncovered Caches",
+      "map": "Buried City",
+      "start": 1796508000000,
+      "end": 1796511600000,
+      "times": {
+        "europe": [
+          1796508000000,
+          1796511600000
+        ],
+        "north-america": [
+          1796533200000,
+          1796536800000
+        ],
+        "south-america": [
+          1796529600000,
+          1796533200000
+        ],
+        "asia": [
+          1796490000000,
+          1796493600000
+        ],
+        "oceania": [
+          1796475600000,
+          1796479200000
+        ]
+      },
+      "type": "minor",
+      "icon": "uncovered_caches.png"
+    },
+    {
+      "condition": "Hurricane",
+      "map": "Dam Battlegrounds",
+      "start": 1796508000000,
+      "end": 1796511600000,
+      "times": {
+        "europe": [
+          1796508000000,
+          1796511600000
+        ],
+        "north-america": [
+          1796533200000,
+          1796536800000
+        ],
+        "south-america": [
+          1796529600000,
+          1796533200000
+        ],
+        "asia": [
+          1796490000000,
+          1796493600000
+        ],
+        "oceania": [
+          1796475600000,
+          1796479200000
+        ]
+      },
+      "type": "major",
+      "icon": "hurricane.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1796508000000,
+      "end": 1796511600000,
+      "times": {
+        "europe": [
+          1796508000000,
+          1796511600000
+        ],
+        "north-america": [
+          1796533200000,
+          1796536800000
+        ],
+        "south-america": [
+          1796529600000,
+          1796533200000
+        ],
+        "asia": [
+          1796490000000,
+          1796493600000
+        ],
+        "oceania": [
+          1796475600000,
+          1796479200000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "The Blue Gate",
+      "start": 1796508000000,
+      "end": 1796511600000,
+      "times": {
+        "europe": [
+          1796508000000,
+          1796511600000
+        ],
+        "north-america": [
+          1796533200000,
+          1796536800000
+        ],
+        "south-america": [
+          1796529600000,
+          1796533200000
+        ],
+        "asia": [
+          1796490000000,
+          1796493600000
+        ],
+        "oceania": [
+          1796475600000,
+          1796479200000
         ]
       },
       "type": "major",
