@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T02:17:15.875Z",
+  "generatedAt": "2026-12-04T03:02:15.461Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-05T13:00:00.000Z",
+  "horizonEnd": "2026-12-05T14:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-05T13:00:00.000Z",
-    "north-america": "2026-12-05T20:00:00.000Z",
-    "south-america": "2026-12-05T19:00:00.000Z",
-    "asia": "2026-12-05T08:00:00.000Z",
-    "oceania": "2026-12-05T04:00:00.000Z"
+    "europe": "2026-12-05T14:00:00.000Z",
+    "north-america": "2026-12-05T21:00:00.000Z",
+    "south-america": "2026-12-05T20:00:00.000Z",
+    "asia": "2026-12-05T09:00:00.000Z",
+    "oceania": "2026-12-05T05:00:00.000Z"
   },
   "regions": [
     {
@@ -120,126 +120,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Uncovered Caches",
-      "map": "Buried City",
-      "start": 1796324400000,
-      "end": 1796328000000,
-      "times": {
-        "europe": [
-          1796324400000,
-          1796328000000
-        ],
-        "north-america": [
-          1796349600000,
-          1796353200000
-        ],
-        "south-america": [
-          1796346000000,
-          1796349600000
-        ],
-        "asia": [
-          1796306400000,
-          1796310000000
-        ],
-        "oceania": [
-          1796292000000,
-          1796295600000
-        ]
-      },
-      "type": "minor",
-      "icon": "uncovered_caches.png"
-    },
-    {
-      "condition": "Electromagnetic Storm",
-      "map": "Dam Battlegrounds",
-      "start": 1796324400000,
-      "end": 1796328000000,
-      "times": {
-        "europe": [
-          1796324400000,
-          1796328000000
-        ],
-        "north-america": [
-          1796349600000,
-          1796353200000
-        ],
-        "south-america": [
-          1796346000000,
-          1796349600000
-        ],
-        "asia": [
-          1796306400000,
-          1796310000000
-        ],
-        "oceania": [
-          1796292000000,
-          1796295600000
-        ]
-      },
-      "type": "major",
-      "icon": "electromagnetic_storm.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Spaceport",
-      "start": 1796324400000,
-      "end": 1796328000000,
-      "times": {
-        "europe": [
-          1796324400000,
-          1796328000000
-        ],
-        "north-america": [
-          1796349600000,
-          1796353200000
-        ],
-        "south-america": [
-          1796346000000,
-          1796349600000
-        ],
-        "asia": [
-          1796306400000,
-          1796310000000
-        ],
-        "oceania": [
-          1796292000000,
-          1796295600000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
-      "condition": "Cold Snap",
-      "map": "The Blue Gate",
-      "start": 1796324400000,
-      "end": 1796328000000,
-      "times": {
-        "europe": [
-          1796324400000,
-          1796328000000
-        ],
-        "north-america": [
-          1796349600000,
-          1796353200000
-        ],
-        "south-america": [
-          1796346000000,
-          1796349600000
-        ],
-        "asia": [
-          1796306400000,
-          1796310000000
-        ],
-        "oceania": [
-          1796292000000,
-          1796295600000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -3935,6 +3815,20 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1796443200000,
+      "end": 1796446800000,
+      "times": {
+        "europe": [
+          1796443200000,
+          1796446800000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Cold Snap",
       "map": "Spaceport",
       "start": 1796443200000,
@@ -4773,6 +4667,126 @@
       },
       "type": "major",
       "icon": "electromagnetic_storm.png"
+    },
+    {
+      "condition": "Hurricane",
+      "map": "Buried City",
+      "start": 1796475600000,
+      "end": 1796479200000,
+      "times": {
+        "europe": [
+          1796475600000,
+          1796479200000
+        ],
+        "north-america": [
+          1796500800000,
+          1796504400000
+        ],
+        "south-america": [
+          1796497200000,
+          1796500800000
+        ],
+        "asia": [
+          1796457600000,
+          1796461200000
+        ],
+        "oceania": [
+          1796443200000,
+          1796446800000
+        ]
+      },
+      "type": "major",
+      "icon": "hurricane.png"
+    },
+    {
+      "condition": "Launch Tower Loot",
+      "map": "Spaceport",
+      "start": 1796475600000,
+      "end": 1796479200000,
+      "times": {
+        "europe": [
+          1796475600000,
+          1796479200000
+        ],
+        "north-america": [
+          1796500800000,
+          1796504400000
+        ],
+        "south-america": [
+          1796497200000,
+          1796500800000
+        ],
+        "asia": [
+          1796457600000,
+          1796461200000
+        ],
+        "oceania": [
+          1796443200000,
+          1796446800000
+        ]
+      },
+      "type": "minor",
+      "icon": "launch_tower_loot.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "The Blue Gate",
+      "start": 1796475600000,
+      "end": 1796479200000,
+      "times": {
+        "europe": [
+          1796475600000,
+          1796479200000
+        ],
+        "north-america": [
+          1796500800000,
+          1796504400000
+        ],
+        "south-america": [
+          1796497200000,
+          1796500800000
+        ],
+        "asia": [
+          1796457600000,
+          1796461200000
+        ],
+        "oceania": [
+          1796443200000,
+          1796446800000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1796475600000,
+      "end": 1796479200000,
+      "times": {
+        "europe": [
+          1796475600000,
+          1796479200000
+        ],
+        "north-america": [
+          1796500800000,
+          1796504400000
+        ],
+        "south-america": [
+          1796497200000,
+          1796500800000
+        ],
+        "asia": [
+          1796457600000,
+          1796461200000
+        ],
+        "oceania": [
+          1796443200000,
+          1796446800000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     }
   ]
 }
