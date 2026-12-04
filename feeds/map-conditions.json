@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T22:02:17.135Z",
+  "generatedAt": "2026-12-04T22:17:15.499Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-06T08:00:00.000Z",
+  "horizonEnd": "2026-12-06T09:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-06T08:00:00.000Z",
-    "north-america": "2026-12-06T15:00:00.000Z",
-    "south-america": "2026-12-06T14:00:00.000Z",
-    "asia": "2026-12-06T03:00:00.000Z",
-    "oceania": "2026-12-05T23:00:00.000Z"
+    "europe": "2026-12-06T09:00:00.000Z",
+    "north-america": "2026-12-06T16:00:00.000Z",
+    "south-america": "2026-12-06T15:00:00.000Z",
+    "asia": "2026-12-06T04:00:00.000Z",
+    "oceania": "2026-12-06T00:00:00.000Z"
   },
   "regions": [
     {
@@ -4803,6 +4803,66 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Uncovered Caches",
+      "map": "Buried City",
+      "start": 1796544000000,
+      "end": 1796547600000,
+      "times": {
+        "europe": [
+          1796544000000,
+          1796547600000
+        ],
+        "north-america": [
+          1796569200000,
+          1796572800000
+        ],
+        "south-america": [
+          1796565600000,
+          1796569200000
+        ],
+        "asia": [
+          1796526000000,
+          1796529600000
+        ],
+        "oceania": [
+          1796511600000,
+          1796515200000
+        ]
+      },
+      "type": "minor",
+      "icon": "uncovered_caches.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1796544000000,
+      "end": 1796547600000,
+      "times": {
+        "europe": [
+          1796544000000,
+          1796547600000
+        ],
+        "north-america": [
+          1796569200000,
+          1796572800000
+        ],
+        "south-america": [
+          1796565600000,
+          1796569200000
+        ],
+        "asia": [
+          1796526000000,
+          1796529600000
+        ],
+        "oceania": [
+          1796511600000,
+          1796515200000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     }
   ]
 }
