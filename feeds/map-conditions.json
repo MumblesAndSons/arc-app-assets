@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:17:16.022Z",
+  "generatedAt": "2026-12-04T14:02:18.071Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-06T00:00:00.000Z",
@@ -120,66 +120,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Uncovered Caches",
-      "map": "Buried City",
-      "start": 1796364000000,
-      "end": 1796367600000,
-      "times": {
-        "europe": [
-          1796364000000,
-          1796367600000
-        ],
-        "north-america": [
-          1796389200000,
-          1796392800000
-        ],
-        "south-america": [
-          1796385600000,
-          1796389200000
-        ],
-        "asia": [
-          1796346000000,
-          1796349600000
-        ],
-        "oceania": [
-          1796331600000,
-          1796335200000
-        ]
-      },
-      "type": "minor",
-      "icon": "uncovered_caches.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "The Blue Gate",
-      "start": 1796364000000,
-      "end": 1796367600000,
-      "times": {
-        "europe": [
-          1796364000000,
-          1796367600000
-        ],
-        "north-america": [
-          1796389200000,
-          1796392800000
-        ],
-        "south-america": [
-          1796385600000,
-          1796389200000
-        ],
-        "asia": [
-          1796346000000,
-          1796349600000
-        ],
-        "oceania": [
-          1796331600000,
-          1796335200000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
     {
       "condition": "ARC Frigate",
       "map": "Buried City",
@@ -899,20 +839,6 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1796389200000,
-      "end": 1796392800000,
-      "times": {
-        "europe": [
-          1796389200000,
-          1796392800000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Electromagnetic Storm",
