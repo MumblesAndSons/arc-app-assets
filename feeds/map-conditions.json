@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T21:02:15.955Z",
+  "generatedAt": "2026-12-04T21:17:17.077Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-06T07:00:00.000Z",
+  "horizonEnd": "2026-12-06T08:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-06T07:00:00.000Z",
-    "north-america": "2026-12-06T14:00:00.000Z",
-    "south-america": "2026-12-06T13:00:00.000Z",
-    "asia": "2026-12-06T02:00:00.000Z",
-    "oceania": "2026-12-05T22:00:00.000Z"
+    "europe": "2026-12-06T08:00:00.000Z",
+    "north-america": "2026-12-06T15:00:00.000Z",
+    "south-america": "2026-12-06T14:00:00.000Z",
+    "asia": "2026-12-06T03:00:00.000Z",
+    "oceania": "2026-12-05T23:00:00.000Z"
   },
   "regions": [
     {
@@ -3965,6 +3965,20 @@
       "icon": "hurricane.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1796508000000,
+      "end": 1796511600000,
+      "times": {
+        "europe": [
+          1796508000000,
+          1796511600000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Harvester",
       "map": "Spaceport",
       "start": 1796508000000,
@@ -4833,6 +4847,96 @@
       },
       "type": "minor",
       "icon": "husk_graveyard.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1796540400000,
+      "end": 1796544000000,
+      "times": {
+        "europe": [
+          1796540400000,
+          1796544000000
+        ],
+        "north-america": [
+          1796565600000,
+          1796569200000
+        ],
+        "south-america": [
+          1796562000000,
+          1796565600000
+        ],
+        "asia": [
+          1796522400000,
+          1796526000000
+        ],
+        "oceania": [
+          1796508000000,
+          1796511600000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Riven Tides",
+      "start": 1796540400000,
+      "end": 1796544000000,
+      "times": {
+        "europe": [
+          1796540400000,
+          1796544000000
+        ],
+        "north-america": [
+          1796565600000,
+          1796569200000
+        ],
+        "south-america": [
+          1796562000000,
+          1796565600000
+        ],
+        "asia": [
+          1796522400000,
+          1796526000000
+        ],
+        "oceania": [
+          1796508000000,
+          1796511600000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1796540400000,
+      "end": 1796544000000,
+      "times": {
+        "europe": [
+          1796540400000,
+          1796544000000
+        ],
+        "north-america": [
+          1796565600000,
+          1796569200000
+        ],
+        "south-america": [
+          1796562000000,
+          1796565600000
+        ],
+        "asia": [
+          1796522400000,
+          1796526000000
+        ],
+        "oceania": [
+          1796508000000,
+          1796511600000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
