@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T19:02:17.010Z",
+  "generatedAt": "2026-12-04T19:17:14.375Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-06T05:00:00.000Z",
+  "horizonEnd": "2026-12-06T06:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-06T05:00:00.000Z",
-    "north-america": "2026-12-06T12:00:00.000Z",
-    "south-america": "2026-12-06T11:00:00.000Z",
-    "asia": "2026-12-06T00:00:00.000Z",
-    "oceania": "2026-12-05T20:00:00.000Z"
+    "europe": "2026-12-06T06:00:00.000Z",
+    "north-america": "2026-12-06T13:00:00.000Z",
+    "south-america": "2026-12-06T12:00:00.000Z",
+    "asia": "2026-12-06T01:00:00.000Z",
+    "oceania": "2026-12-05T21:00:00.000Z"
   },
   "regions": [
     {
@@ -3965,6 +3965,20 @@
       "icon": "matriarch.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1796500800000,
+      "end": 1796504400000,
+      "times": {
+        "europe": [
+          1796500800000,
+          1796504400000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Electromagnetic Storm",
       "map": "Spaceport",
       "start": 1796500800000,
@@ -4863,6 +4877,96 @@
       },
       "type": "major",
       "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1796533200000,
+      "end": 1796536800000,
+      "times": {
+        "europe": [
+          1796533200000,
+          1796536800000
+        ],
+        "north-america": [
+          1796558400000,
+          1796562000000
+        ],
+        "south-america": [
+          1796554800000,
+          1796558400000
+        ],
+        "asia": [
+          1796515200000,
+          1796518800000
+        ],
+        "oceania": [
+          1796500800000,
+          1796504400000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Spaceport",
+      "start": 1796533200000,
+      "end": 1796536800000,
+      "times": {
+        "europe": [
+          1796533200000,
+          1796536800000
+        ],
+        "north-america": [
+          1796558400000,
+          1796562000000
+        ],
+        "south-america": [
+          1796554800000,
+          1796558400000
+        ],
+        "asia": [
+          1796515200000,
+          1796518800000
+        ],
+        "oceania": [
+          1796500800000,
+          1796504400000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1796533200000,
+      "end": 1796536800000,
+      "times": {
+        "europe": [
+          1796533200000,
+          1796536800000
+        ],
+        "north-america": [
+          1796558400000,
+          1796562000000
+        ],
+        "south-america": [
+          1796554800000,
+          1796558400000
+        ],
+        "asia": [
+          1796515200000,
+          1796518800000
+        ],
+        "oceania": [
+          1796500800000,
+          1796504400000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
     }
   ]
 }
