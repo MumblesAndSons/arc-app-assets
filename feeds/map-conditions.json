@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:32:19.558Z",
+  "generatedAt": "2026-12-04T16:02:17.544Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-06T02:00:00.000Z",
@@ -120,96 +120,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Cold Snap",
-      "map": "Buried City",
-      "start": 1796371200000,
-      "end": 1796374800000,
-      "times": {
-        "europe": [
-          1796371200000,
-          1796374800000
-        ],
-        "north-america": [
-          1796396400000,
-          1796400000000
-        ],
-        "south-america": [
-          1796392800000,
-          1796396400000
-        ],
-        "asia": [
-          1796353200000,
-          1796356800000
-        ],
-        "oceania": [
-          1796338800000,
-          1796342400000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "Uncovered Caches",
-      "map": "Riven Tides",
-      "start": 1796371200000,
-      "end": 1796374800000,
-      "times": {
-        "europe": [
-          1796371200000,
-          1796374800000
-        ],
-        "north-america": [
-          1796396400000,
-          1796400000000
-        ],
-        "south-america": [
-          1796392800000,
-          1796396400000
-        ],
-        "asia": [
-          1796353200000,
-          1796356800000
-        ],
-        "oceania": [
-          1796338800000,
-          1796342400000
-        ]
-      },
-      "type": "minor",
-      "icon": "uncovered_caches.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Spaceport",
-      "start": 1796371200000,
-      "end": 1796374800000,
-      "times": {
-        "europe": [
-          1796371200000,
-          1796374800000
-        ],
-        "north-america": [
-          1796396400000,
-          1796400000000
-        ],
-        "south-america": [
-          1796392800000,
-          1796396400000
-        ],
-        "asia": [
-          1796353200000,
-          1796356800000
-        ],
-        "oceania": [
-          1796338800000,
-          1796342400000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
     {
       "condition": "Cold Snap",
       "map": "Spaceport",
@@ -929,20 +839,6 @@
       },
       "type": "minor",
       "icon": "bird_city.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1796396400000,
-      "end": 1796400000000,
-      "times": {
-        "europe": [
-          1796396400000,
-          1796400000000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Night Raid",
