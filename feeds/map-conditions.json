@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T23:02:13.722Z",
+  "generatedAt": "2026-12-04T23:17:19.136Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-06T09:00:00.000Z",
+  "horizonEnd": "2026-12-06T10:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-06T09:00:00.000Z",
-    "north-america": "2026-12-06T16:00:00.000Z",
-    "south-america": "2026-12-06T15:00:00.000Z",
-    "asia": "2026-12-06T04:00:00.000Z",
-    "oceania": "2026-12-06T00:00:00.000Z"
+    "europe": "2026-12-06T10:00:00.000Z",
+    "north-america": "2026-12-06T17:00:00.000Z",
+    "south-america": "2026-12-06T16:00:00.000Z",
+    "asia": "2026-12-06T05:00:00.000Z",
+    "oceania": "2026-12-06T01:00:00.000Z"
   },
   "regions": [
     {
@@ -4743,6 +4743,96 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Buried City",
+      "start": 1796547600000,
+      "end": 1796551200000,
+      "times": {
+        "europe": [
+          1796547600000,
+          1796551200000
+        ],
+        "north-america": [
+          1796572800000,
+          1796576400000
+        ],
+        "south-america": [
+          1796569200000,
+          1796572800000
+        ],
+        "asia": [
+          1796529600000,
+          1796533200000
+        ],
+        "oceania": [
+          1796515200000,
+          1796518800000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1796547600000,
+      "end": 1796551200000,
+      "times": {
+        "europe": [
+          1796547600000,
+          1796551200000
+        ],
+        "north-america": [
+          1796572800000,
+          1796576400000
+        ],
+        "south-america": [
+          1796569200000,
+          1796572800000
+        ],
+        "asia": [
+          1796529600000,
+          1796533200000
+        ],
+        "oceania": [
+          1796515200000,
+          1796518800000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1796547600000,
+      "end": 1796551200000,
+      "times": {
+        "europe": [
+          1796547600000,
+          1796551200000
+        ],
+        "north-america": [
+          1796572800000,
+          1796576400000
+        ],
+        "south-america": [
+          1796569200000,
+          1796572800000
+        ],
+        "asia": [
+          1796529600000,
+          1796533200000
+        ],
+        "oceania": [
+          1796515200000,
+          1796518800000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
