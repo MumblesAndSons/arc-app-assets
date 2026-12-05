@@ -14,6 +14,7 @@ import { parseNewsPage, parsePayload, parseRows, displayDate } from './lib/newsP
 import { publish } from './lib/util.mjs';
 import { bodyOverdue } from './lib/newsBodies.mjs';
 import { rewriteArticle } from './lib/rewrite.mjs';
+import { parseFaq, summaryOf } from './lib/article.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const page = readFileSync(join(here, 'fixtures', 'news-2026-09-21.html'), 'utf8');
@@ -193,6 +194,36 @@ check('a rewrite that hit the token cap says so', () => {
 check('a good rewrite comes back with no problem reported', () => {
   assert.equal(good.out, source);
   assert.equal(good.reason, '');
+});
+
+console.log('\nreading a post for the hand rewrite');
+
+check('the preview line is the first real paragraph, never the heading', () => {
+  const body = '# A long title that is well over forty characters\n\nShort.\n\nThe first real paragraph of the post, long enough to show.';
+  assert.equal(summaryOf(body), 'The first real paragraph of the post, long enough to show.');
+});
+
+// Shaped like the Ceasefire page's data payload (30 November 2026): each answer
+// sits in a closed accordion, so only the payload carries its text.
+const item = (n, q, a) =>
+  `["$","$L5e","faq-item-${n}-${q}",{"value":"faq-item-${n}","className":"accordion_accordionItem__O",` +
+  `"children":[["$","$L60",null,{"className":"accordion_trigger__Y","children":[["$","div",null,{"children":"${q}"}]]}],` +
+  `["$","$L62",null,{"className":"accordion_content__b","children":["$","div",null,{"className":"accordion_contentInner__V",` +
+  `"children":["$","div",null,{"className":"payload-richtext","children":[["$","p","0",{"children":["${a}"]}]]}]}]}]]}]`;
+const faqPage =
+  item(0, 'Can I play solo, duo or trio?', 'Yes. Solos, duos and trios share a session.') +
+  item(1, 'Is PvE loot worse?', 'No. It pays about the same.') +
+  '["$","h2",null,{"className":"latest-art","children":"More articles:"}]';
+
+check('reads every collapsed FAQ answer, and nothing after the last one', () => {
+  assert.deepEqual(parseFaq(faqPage), [
+    { question: 'Can I play solo, duo or trio?', answer: 'Yes. Solos, duos and trios share a session.' },
+    { question: 'Is PvE loot worse?', answer: 'No. It pays about the same.' },
+  ]);
+});
+
+check('a post with no FAQ gives an empty list', () => {
+  assert.deepEqual(parseFaq('<p>Just a post.</p>'), []);
 });
 
 console.log(`\n${passed} passed`);

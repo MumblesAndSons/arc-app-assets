@@ -156,8 +156,30 @@ day, so it only matters during a backfill, which then spreads over a few hours.
 ### Rolling out a prompt change
 
 Each body file carries a `rewriteVersion`. Bump `REWRITE_VERSION` in
-`scripts/news.mjs` after changing the instructions and the next few runs redo
+`scripts/lib/article.mjs` after changing the instructions and the next few runs redo
 every article, twelve at a time, until they all match again.
+
+### When the API cannot run
+
+In December 2026 the API account ran out of credit and every rewrite failed.
+Since then a scheduled task in the Claude desktop app on the owner's PC writes
+the missing bodies by hand, every 6 hours:
+
+```
+node scripts/missing-bodies.mjs            # lists each post with no body, and its source text
+node scripts/save-body.mjs <id> <file.md>  # checks a hand-written body and saves it into feeds/
+```
+
+`missing-bodies.mjs` changes nothing. It prints "nothing to do" when every
+post has its body. It also prints a post's FAQ, which is collapsed on the page
+and so missing from the parsed text.
+
+`save-body.mjs` refuses a body that is too short, does not start with the
+title, or has a web address, an em-dash or a code fence. It writes the body
+file and the post's preview line in `news.json`.
+
+The task runs only while the Claude app is open and the PC is awake. Whichever
+of the two gets to a post first writes its body; the other then skips it.
 
 ### What gets cut
 

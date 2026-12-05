@@ -9,10 +9,13 @@
 // Every body is rewritten in our own words before it is published, so the app
 // never carries somebody else's prose. See scripts/lib/rewrite.mjs. Because a
 // body is fetched once and never again, each article is rewritten exactly once.
-import { fetchText, publish, readExisting, clean } from './lib/util.mjs';
+import { fetchText, publish, readExisting } from './lib/util.mjs';
 import { rewriteArticle, rewriteModel } from './lib/rewrite.mjs';
 import { parseNewsPage } from './lib/newsPage.mjs';
 import { bodyOverdue, BODY_DEADLINE_HOURS } from './lib/newsBodies.mjs';
+// Reading a post, the rewrite version and the preview line are shared with the
+// daily hand-rewrite task (scripts/missing-bodies.mjs, scripts/save-body.mjs).
+import { REWRITE_VERSION, isCurrent, parseArticle, summaryOf } from './lib/article.mjs';
 import { writeFileSync, readFileSync, mkdirSync, existsSync, rmSync } from 'node:fs';
 
 const LIST = 'https://arcraiders.com/news';
@@ -30,68 +33,6 @@ const PROBLEMS = 'news-problems.json';
 // It also caps the damage if a bad prompt ever ships.
 const MAX_NEW = Number(process.env.MAX_NEW) || 12;
 
-// Bump this after any change to the rewrite instructions. Every body below the
-// current version is rewritten again, a dozen per run, until they all match.
-// That is also how the first batch of scraped bodies got replaced.
-const REWRITE_VERSION = 1;
-
-/**
- * Cuts the page furniture off the end of an article.
- *
- * Two things sit after the real text on every post. A "More articles:" heading
- * that belongs to the page, not the article, and about 1,560 characters of
- * terms, trademarks and copyright lines. On a short post that footer is 89% of
- * the text. Both are noise in the app, and both would skew the length check
- * the rewriter uses to catch a lossy rewrite.
- */
-function stripBoilerplate(text) {
-  const markers = [
-    /^#+ More articles/m,
-    /Internet connection, Embark ID user account/,
-    /ARC RAIDERS ©/,
-    /Age restrictions apply/,
-  ];
-  let cut = text.length;
-  for (const re of markers) {
-    const i = text.search(re);
-    if (i >= 0 && i < cut) cut = i;
-  }
-  let out = text.slice(0, cut).trim();
-
-  // Drop a heading left dangling at the end with nothing underneath it.
-  const blocks = out.split('\n\n');
-  while (blocks.length && /^#{1,3} /.test(blocks[blocks.length - 1])) blocks.pop();
-  return blocks.join('\n\n').trim();
-}
-
-/** Pulls the readable body out of an article page as light markdown. */
-function parseArticle(html) {
-  // the article body sits in a container whose class starts with article_
-  let scope = html;
-  const m = html.match(/<article[\s\S]*?<\/article>/i);
-  if (m) scope = m[0];
-
-  const blocks = [];
-  const re =
-    /<(h2|h3|p|li)\b[^>]*>([\s\S]*?)<\/\1>/gi;
-  let b;
-  while ((b = re.exec(scope))) {
-    const tag = b[1].toLowerCase();
-    let text = b[2]
-      .replace(/<br\s*\/?>/gi, '\n')
-      .replace(/<strong\b[^>]*>([\s\S]*?)<\/strong>/gi, '**$1**')
-      .replace(/<b\b[^>]*>([\s\S]*?)<\/b>/gi, '**$1**')
-      .replace(/<[^>]+>/g, '');
-    text = clean(text);
-    if (!text) continue;
-    if (tag === 'h2') blocks.push('# ' + text);
-    else if (tag === 'h3') blocks.push('## ' + text);
-    else if (tag === 'li') blocks.push('* ' + text);
-    else blocks.push(text);
-  }
-  return stripBoilerplate(blocks.join('\n\n'));
-}
-
 /**
  * The card as the app sees it.
  * The source address is used to fetch the page and then dropped. It never
@@ -100,17 +41,6 @@ function parseArticle(html) {
 function publicCard(card, summary) {
   const { url, ...rest } = card;
   return { ...rest, summary };
-}
-
-/** True when a body is already published at the current rewrite version. */
-function isCurrent(path) {
-  if (!existsSync(path)) return false;
-  try {
-    const f = JSON.parse(readFileSync(path, 'utf8'));
-    return (f.rewriteVersion ?? 0) >= REWRITE_VERSION;
-  } catch {
-    return false; // unreadable file, treat it as missing
-  }
 }
 
 const listHtml = await fetchText(LIST);
@@ -215,10 +145,7 @@ for (const card of cards.slice(0, KEEP)) {
     'utf8'
   );
   written++;
-  // The first real paragraph. Never a heading: 14 posts showed "# Title" as
-  // their preview line in the app until December 2026.
-  const summary =
-    body.split('\n\n').find((p) => p.length > 40 && !p.startsWith('#'))?.slice(0, 240) ?? '';
+  const summary = summaryOf(body);
   articles.push(publicCard(card, summary));
 }
 console.log(
