@@ -94,8 +94,10 @@ jobs:
         run: node scripts/map-conditions.mjs
 
       # Rewrites every new article before publishing it, so the app never
-      # carries copied prose. Without the key the script refreshes the index,
-      # publishes no bodies, and fails so the issue below gets raised.
+      # carries copied prose. Without the key the script refreshes the index
+      # and publishes no bodies. A post still without a body 36 hours after its
+      # date is written to news-problems.json, and the "stuck" step below
+      # turns that into a failed run and an alert that says why.
       - name: News
         id: news
         continue-on-error: true
@@ -204,6 +206,22 @@ jobs:
         id: verify
         run: node scripts/verify-feed.mjs
 
+      # A news post with no body is a fault the steps above cannot see: the
+      # News step only fails its own step, and the index still refreshes. In
+      # December 2026 two posts sat without a body for five days and every run
+      # went green. Runs even when an earlier check failed, so the alert always
+      # carries the news reasons too.
+      - name: Fail the run if news posts are stuck without a body
+        id: stuck
+        if: ${{ !cancelled() }}
+        run: |
+          if [ ! -f news-problems.json ]; then
+            echo "every news post has its body"
+            exit 0
+          fi
+          node -e "for (const p of require('./news-problems.json')) console.log('no body: ' + p.title + ' (' + p.date + '): ' + p.reason)"
+          exit 1
+
       # Alerting rule. This used to comment on every run that had any step
       # fail, which sent an email every 15 minutes: 161 of them in 13 days,
       # and 147 of those were the same four-day outage repeating itself.
@@ -224,11 +242,26 @@ jobs:
           NEWS: ${{ steps.news.outcome }}
           VERIFY: ${{ steps.verify.outcome }}
           STALE: ${{ steps.stale.outcome }}
+          STUCK: ${{ steps.stuck.outcome }}
         with:
           script: |
+            const fs = require('fs');
             const { owner, repo } = context.repo;
             const title = 'Feed refresh is failing';
             const run = `${context.serverUrl}/${owner}/${repo}/actions/runs/${context.runId}`;
+
+            // The reasons news.mjs gave, so the email says what broke without
+            // anyone having to sign in and dig through the run log.
+            let stuck = [];
+            try {
+              stuck = JSON.parse(fs.readFileSync('news-problems.json', 'utf8'));
+            } catch {
+              // no file means no stuck posts
+            }
+            const stuckLines = stuck.length
+              ? ['', 'News posts with no body:', ...stuck.map((p) => `* ${p.title} (${p.date}): ${p.reason}`)]
+              : [];
+
             const body = [
               'Something is wrong with the feed and the app is affected.',
               '',
@@ -236,11 +269,17 @@ jobs:
               `News step: ${process.env.NEWS}`,
               `Feed freshness check: ${process.env.STALE}`,
               `App matches the site: ${process.env.VERIFY}`,
+              `News posts have their bodies: ${process.env.STUCK}`,
+              ...stuckLines,
               '',
               `Run: ${run}`,
               '',
               'How to read this:',
               '',
+              '* "News posts have their bodies" = failure means a post on arcraiders.com',
+              '  still has no text in the app 36 hours after its date. The reason for',
+              '  each post is listed above. Usual causes: the ANTHROPIC_API_KEY secret,',
+              '  the Anthropic account credit, or the model name in scripts/lib/rewrite.mjs.',
               '* "App matches the site" = failure means the app is showing fewer map',
               '  conditions than arcraiders.com is. Open the run and read that step,',
               '  it lists exactly what is missing.',

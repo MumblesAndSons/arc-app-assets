@@ -60,12 +60,26 @@ function stripLinks(text) {
 /**
  * Returns the rewritten article, or '' if the rewrite could not be trusted.
  * Never throws: a failure must leave the body unpublished, not break the run.
+ *
+ * onProblem, when given, hears the reason for every '' it returns. news.mjs
+ * passes it on to the workflow, so an alert says WHY a body is missing.
  */
-export async function rewriteArticle(title, source, { client } = {}) {
-  const text = (source || '').trim();
-  if (!text) return '';
+export async function rewriteArticle(title, source, { client, onProblem } = {}) {
+  const problem = (msg) => {
+    console.error(msg);
+    onProblem?.(msg);
+    return '';
+  };
 
-  const ai = client ?? new Anthropic(); // reads ANTHROPIC_API_KEY
+  const text = (source || '').trim();
+  if (!text) return problem(`no article text to rewrite for "${title}"`);
+
+  let ai;
+  try {
+    ai = client ?? new Anthropic(); // reads ANTHROPIC_API_KEY
+  } catch (e) {
+    return problem(`rewrite could not start for "${title}": ${e.message}`);
+  }
 
   let out = '';
   try {
@@ -83,12 +97,10 @@ export async function rewriteArticle(title, source, { client } = {}) {
     });
 
     if (res.stop_reason === 'refusal') {
-      console.error(`rewrite refused for "${title}"`);
-      return '';
+      return problem(`rewrite refused for "${title}"`);
     }
     if (res.stop_reason === 'max_tokens') {
-      console.error(`rewrite hit the token cap for "${title}"`);
-      return '';
+      return problem(`rewrite hit the token cap for "${title}"`);
     }
 
     out = res.content
@@ -97,22 +109,20 @@ export async function rewriteArticle(title, source, { client } = {}) {
       .join('')
       .trim();
   } catch (e) {
-    console.error(`rewrite failed for "${title}": ${e.message}`);
-    return '';
+    return problem(`rewrite failed for "${title}": ${e.message}`);
   }
 
-  if (!out) return '';
+  if (!out) return problem(`rewrite came back empty for "${title}"`);
 
   out = stripLinks(out);
 
   // A rewrite that lost a third of the article is a summary. Reject it.
   const ratio = out.length / text.length;
   if (ratio < MIN_LENGTH_RATIO) {
-    console.error(
+    return problem(
       `rewrite too short for "${title}": ${out.length} vs ${text.length} chars ` +
         `(${Math.round(ratio * 100)}%), needs ${Math.round(MIN_LENGTH_RATIO * 100)}%`
     );
-    return '';
   }
 
   return out;

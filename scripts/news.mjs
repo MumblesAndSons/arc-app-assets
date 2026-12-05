@@ -12,12 +12,18 @@
 import { fetchText, publish, readExisting, clean } from './lib/util.mjs';
 import { rewriteArticle, rewriteModel } from './lib/rewrite.mjs';
 import { parseNewsPage } from './lib/newsPage.mjs';
-import { writeFileSync, readFileSync, mkdirSync, existsSync } from 'node:fs';
+import { bodyOverdue, BODY_DEADLINE_HOURS } from './lib/newsBodies.mjs';
+import { writeFileSync, readFileSync, mkdirSync, existsSync, rmSync } from 'node:fs';
 
 const LIST = 'https://arcraiders.com/news';
 const OUT = 'feeds/news.json'; // index only, kept small so the list loads fast
 const BODY_DIR = 'feeds/news'; // one file per article, fetched when tapped
 const KEEP = 40; // how many articles the app carries
+
+// Posts that have waited too long for a body, and why. Outside feeds/, so it is
+// never committed. The workflow reads it, fails the run and puts the reasons in
+// the alert. Written only when something is stuck, removed when nothing is.
+const PROBLEMS = 'news-problems.json';
 
 // Ceiling on rewrites per run. Steady state is one or two new articles a day,
 // so this only bites during a backfill, which then spreads over a few hours.
@@ -139,8 +145,20 @@ if (!canRewrite) {
 mkdirSync(BODY_DIR, { recursive: true });
 
 const articles = [];
+const stuck = [];
 let written = 0;
 let skipped = 0;
+
+// The card still appears without a body, and the next run tries again. A post
+// past its deadline is also written down, so the run fails and says why.
+function waitForLater(card, before, reason) {
+  skipped++;
+  articles.push(publicCard(card, before?.summary ?? ''));
+  if (bodyOverdue(card.date)) {
+    stuck.push({ id: card.id, title: card.title, date: card.date, reason });
+  }
+}
+
 for (const card of cards.slice(0, KEEP)) {
   const bodyPath = `${BODY_DIR}/${card.id}.json`;
   const before = known.get(card.id);
@@ -151,27 +169,34 @@ for (const card of cards.slice(0, KEEP)) {
     continue;
   }
 
-  if (!canRewrite || written >= MAX_NEW) {
-    // Try again next hour. The card still appears, just without a body yet.
-    skipped++;
-    articles.push(publicCard(card, before?.summary ?? ''));
+  if (!canRewrite) {
+    waitForLater(card, before, 'ANTHROPIC_API_KEY is not set, so nothing can be rewritten');
+    continue;
+  }
+  if (written >= MAX_NEW) {
+    waitForLater(card, before, `not tried: this run already wrote ${MAX_NEW} bodies`);
     continue;
   }
 
   let body = '';
+  let reason = 'the rewrite gave no reason';
   try {
     const source = parseArticle(await fetchText(card.url));
     await new Promise((r) => setTimeout(r, 600)); // be gentle on their server
-    body = await rewriteArticle(card.title, source);
+    body = await rewriteArticle(card.title, source, {
+      onProblem: (msg) => {
+        reason = msg;
+      },
+    });
   } catch (e) {
-    console.error(`body failed for ${card.id}: ${e.message}`);
+    reason = `body failed for ${card.id}: ${e.message}`;
+    console.error(reason);
   }
 
   if (!body) {
     // Nothing trustworthy to publish. Leave the file absent so the next run
     // picks the article up again.
-    skipped++;
-    articles.push(publicCard(card, before?.summary ?? ''));
+    waitForLater(card, before, reason);
     continue;
   }
 
@@ -216,6 +241,16 @@ const result = publish(OUT, payload, {
 });
 if (result === 'rejected') process.exit(1);
 
+if (stuck.length) {
+  writeFileSync(PROBLEMS, JSON.stringify(stuck, null, 2) + '\n', 'utf8');
+  console.error(
+    `STUCK: ${stuck.length} post(s) still have no body ${BODY_DEADLINE_HOURS} hours after their date`
+  );
+  for (const p of stuck) console.error(`  ${p.title} (${p.date}): ${p.reason}`);
+} else {
+  rmSync(PROBLEMS, { force: true });
+}
+
 // The index is saved by this point, so failing here still leaves a useful run.
-// A missing key is a misconfiguration and should raise the failure issue.
-if (!canRewrite) process.exit(1);
+// A missing key or a stuck post is a fault a person has to fix.
+if (!canRewrite || stuck.length) process.exit(1);

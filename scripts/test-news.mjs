@@ -12,6 +12,8 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { parseNewsPage, parsePayload, parseRows, displayDate } from './lib/newsPage.mjs';
 import { publish } from './lib/util.mjs';
+import { bodyOverdue } from './lib/newsBodies.mjs';
+import { rewriteArticle } from './lib/rewrite.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const page = readFileSync(join(here, 'fixtures', 'news-2026-09-21.html'), 'utf8');
@@ -123,5 +125,74 @@ check('a reader that finds too few articles still writes nothing', () => {
 });
 
 rmSync(dir, { recursive: true, force: true });
+
+// December 2026: the rewrite failed on every run for five days and every run
+// went green. These prove a stuck post is noticed and the reason survives.
+console.log('\nposts waiting for a body');
+
+const NOV30 = Date.parse('2026-11-30T00:00:00Z');
+
+check('a post is not stuck on the day it went up', () => {
+  assert.equal(bodyOverdue('November 30, 2026', NOV30 + 20 * H), false);
+});
+
+check('a post is stuck 36 hours after its date', () => {
+  assert.equal(bodyOverdue('November 30, 2026', NOV30 + 37 * H), true);
+});
+
+check('a date that cannot be read never raises a false alarm', () => {
+  assert.equal(bodyOverdue('', NOV30 + 900 * H), false);
+  assert.equal(bodyOverdue('soon', NOV30 + 900 * H), false);
+});
+
+const source = 'Raiders, the store has new outfits this week. '.repeat(10).trim();
+const reply = (text, stop = 'end_turn') => ({
+  messages: { create: async () => ({ stop_reason: stop, content: [{ type: 'text', text }] }) },
+});
+async function reasonFor(client) {
+  let reason = '';
+  const out = await rewriteArticle('Store Update', source, {
+    client,
+    onProblem: (m) => {
+      reason = m;
+    },
+  });
+  return { out, reason };
+}
+
+// console.error is expected below; keep the test output readable.
+const quiet = console.error;
+console.error = () => {};
+const apiDown = await reasonFor({
+  messages: {
+    create: async () => {
+      throw new Error('400 Your credit balance is too low to access the Anthropic API.');
+    },
+  },
+});
+const tooShort = await reasonFor(reply('Short.'));
+const capped = await reasonFor(reply(source, 'max_tokens'));
+const good = await reasonFor(reply(source));
+console.error = quiet;
+
+check('an API error comes back as the reason, not just an empty body', () => {
+  assert.equal(apiDown.out, '');
+  assert.match(apiDown.reason, /credit balance is too low/);
+});
+
+check('a rewrite that lost most of the text says it was too short', () => {
+  assert.equal(tooShort.out, '');
+  assert.match(tooShort.reason, /too short/);
+});
+
+check('a rewrite that hit the token cap says so', () => {
+  assert.equal(capped.out, '');
+  assert.match(capped.reason, /token cap/);
+});
+
+check('a good rewrite comes back with no problem reported', () => {
+  assert.equal(good.out, source);
+  assert.equal(good.reason, '');
+});
 
 console.log(`\n${passed} passed`);
