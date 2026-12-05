@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-05T07:02:16.815Z",
+  "generatedAt": "2026-12-05T07:17:14.769Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-06T17:00:00.000Z",
+  "horizonEnd": "2026-12-06T18:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-06T17:00:00.000Z",
-    "north-america": "2026-12-07T00:00:00.000Z",
-    "south-america": "2026-12-06T23:00:00.000Z",
-    "asia": "2026-12-06T12:00:00.000Z",
-    "oceania": "2026-12-06T08:00:00.000Z"
+    "europe": "2026-12-06T18:00:00.000Z",
+    "north-america": "2026-12-07T01:00:00.000Z",
+    "south-america": "2026-12-07T00:00:00.000Z",
+    "asia": "2026-12-06T13:00:00.000Z",
+    "oceania": "2026-12-06T09:00:00.000Z"
   },
   "regions": [
     {
@@ -4623,6 +4623,126 @@
       },
       "type": "major",
       "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1796576400000,
+      "end": 1796580000000,
+      "times": {
+        "europe": [
+          1796576400000,
+          1796580000000
+        ],
+        "north-america": [
+          1796601600000,
+          1796605200000
+        ],
+        "south-america": [
+          1796598000000,
+          1796601600000
+        ],
+        "asia": [
+          1796558400000,
+          1796562000000
+        ],
+        "oceania": [
+          1796544000000,
+          1796547600000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1796576400000,
+      "end": 1796580000000,
+      "times": {
+        "europe": [
+          1796576400000,
+          1796580000000
+        ],
+        "north-america": [
+          1796601600000,
+          1796605200000
+        ],
+        "south-america": [
+          1796598000000,
+          1796601600000
+        ],
+        "asia": [
+          1796558400000,
+          1796562000000
+        ],
+        "oceania": [
+          1796544000000,
+          1796547600000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Locked Gate",
+      "map": "The Blue Gate",
+      "start": 1796576400000,
+      "end": 1796580000000,
+      "times": {
+        "europe": [
+          1796576400000,
+          1796580000000
+        ],
+        "north-america": [
+          1796601600000,
+          1796605200000
+        ],
+        "south-america": [
+          1796598000000,
+          1796601600000
+        ],
+        "asia": [
+          1796558400000,
+          1796562000000
+        ],
+        "oceania": [
+          1796544000000,
+          1796547600000
+        ]
+      },
+      "type": "major",
+      "icon": "locked_gate.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "The Blue Gate",
+      "start": 1796576400000,
+      "end": 1796580000000,
+      "times": {
+        "europe": [
+          1796576400000,
+          1796580000000
+        ],
+        "north-america": [
+          1796601600000,
+          1796605200000
+        ],
+        "south-america": [
+          1796598000000,
+          1796601600000
+        ],
+        "asia": [
+          1796558400000,
+          1796562000000
+        ],
+        "oceania": [
+          1796544000000,
+          1796547600000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
