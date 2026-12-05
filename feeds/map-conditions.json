@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-05T01:02:19.516Z",
+  "generatedAt": "2026-12-05T01:17:19.621Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-06T11:00:00.000Z",
+  "horizonEnd": "2026-12-06T12:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-06T11:00:00.000Z",
-    "north-america": "2026-12-06T18:00:00.000Z",
-    "south-america": "2026-12-06T17:00:00.000Z",
-    "asia": "2026-12-06T06:00:00.000Z",
-    "oceania": "2026-12-06T02:00:00.000Z"
+    "europe": "2026-12-06T12:00:00.000Z",
+    "north-america": "2026-12-06T19:00:00.000Z",
+    "south-america": "2026-12-06T18:00:00.000Z",
+    "asia": "2026-12-06T07:00:00.000Z",
+    "oceania": "2026-12-06T03:00:00.000Z"
   },
   "regions": [
     {
@@ -4683,6 +4683,126 @@
       },
       "type": "major",
       "icon": "locked_gate.png"
+    },
+    {
+      "condition": "Hurricane",
+      "map": "Dam Battlegrounds",
+      "start": 1796554800000,
+      "end": 1796558400000,
+      "times": {
+        "europe": [
+          1796554800000,
+          1796558400000
+        ],
+        "north-america": [
+          1796580000000,
+          1796583600000
+        ],
+        "south-america": [
+          1796576400000,
+          1796580000000
+        ],
+        "asia": [
+          1796536800000,
+          1796540400000
+        ],
+        "oceania": [
+          1796522400000,
+          1796526000000
+        ]
+      },
+      "type": "major",
+      "icon": "hurricane.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Spaceport",
+      "start": 1796554800000,
+      "end": 1796558400000,
+      "times": {
+        "europe": [
+          1796554800000,
+          1796558400000
+        ],
+        "north-america": [
+          1796580000000,
+          1796583600000
+        ],
+        "south-america": [
+          1796576400000,
+          1796580000000
+        ],
+        "asia": [
+          1796536800000,
+          1796540400000
+        ],
+        "oceania": [
+          1796522400000,
+          1796526000000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1796554800000,
+      "end": 1796558400000,
+      "times": {
+        "europe": [
+          1796554800000,
+          1796558400000
+        ],
+        "north-america": [
+          1796580000000,
+          1796583600000
+        ],
+        "south-america": [
+          1796576400000,
+          1796580000000
+        ],
+        "asia": [
+          1796536800000,
+          1796540400000
+        ],
+        "oceania": [
+          1796522400000,
+          1796526000000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "The Blue Gate",
+      "start": 1796554800000,
+      "end": 1796558400000,
+      "times": {
+        "europe": [
+          1796554800000,
+          1796558400000
+        ],
+        "north-america": [
+          1796580000000,
+          1796583600000
+        ],
+        "south-america": [
+          1796576400000,
+          1796580000000
+        ],
+        "asia": [
+          1796536800000,
+          1796540400000
+        ],
+        "oceania": [
+          1796522400000,
+          1796526000000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
