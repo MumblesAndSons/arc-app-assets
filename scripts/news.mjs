@@ -215,7 +215,10 @@ for (const card of cards.slice(0, KEEP)) {
     'utf8'
   );
   written++;
-  const summary = body.split('\n\n').find((p) => p.length > 40)?.slice(0, 240) ?? '';
+  // The first real paragraph. Never a heading: 14 posts showed "# Title" as
+  // their preview line in the app until December 2026.
+  const summary =
+    body.split('\n\n').find((p) => p.length > 40 && !p.startsWith('#'))?.slice(0, 240) ?? '';
   articles.push(publicCard(card, summary));
 }
 console.log(
