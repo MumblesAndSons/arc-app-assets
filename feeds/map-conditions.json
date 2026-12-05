@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-05T04:02:14.924Z",
+  "generatedAt": "2026-12-05T04:32:17.825Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-06T14:00:00.000Z",
+  "horizonEnd": "2026-12-06T15:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-06T14:00:00.000Z",
-    "north-america": "2026-12-06T21:00:00.000Z",
-    "south-america": "2026-12-06T20:00:00.000Z",
-    "asia": "2026-12-06T09:00:00.000Z",
-    "oceania": "2026-12-06T05:00:00.000Z"
+    "europe": "2026-12-06T15:00:00.000Z",
+    "north-america": "2026-12-06T22:00:00.000Z",
+    "south-america": "2026-12-06T21:00:00.000Z",
+    "asia": "2026-12-06T10:00:00.000Z",
+    "oceania": "2026-12-06T06:00:00.000Z"
   },
   "regions": [
     {
@@ -3785,6 +3785,20 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1796533200000,
+      "end": 1796536800000,
+      "times": {
+        "europe": [
+          1796533200000,
+          1796536800000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Cold Snap",
       "map": "Spaceport",
       "start": 1796533200000,
@@ -4683,6 +4697,126 @@
       },
       "type": "major",
       "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Electromagnetic Storm",
+      "map": "Dam Battlegrounds",
+      "start": 1796565600000,
+      "end": 1796569200000,
+      "times": {
+        "europe": [
+          1796565600000,
+          1796569200000
+        ],
+        "north-america": [
+          1796590800000,
+          1796594400000
+        ],
+        "south-america": [
+          1796587200000,
+          1796590800000
+        ],
+        "asia": [
+          1796547600000,
+          1796551200000
+        ],
+        "oceania": [
+          1796533200000,
+          1796536800000
+        ]
+      },
+      "type": "major",
+      "icon": "electromagnetic_storm.png"
+    },
+    {
+      "condition": "Launch Tower Loot",
+      "map": "Spaceport",
+      "start": 1796565600000,
+      "end": 1796569200000,
+      "times": {
+        "europe": [
+          1796565600000,
+          1796569200000
+        ],
+        "north-america": [
+          1796590800000,
+          1796594400000
+        ],
+        "south-america": [
+          1796587200000,
+          1796590800000
+        ],
+        "asia": [
+          1796547600000,
+          1796551200000
+        ],
+        "oceania": [
+          1796533200000,
+          1796536800000
+        ]
+      },
+      "type": "minor",
+      "icon": "launch_tower_loot.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "The Blue Gate",
+      "start": 1796565600000,
+      "end": 1796569200000,
+      "times": {
+        "europe": [
+          1796565600000,
+          1796569200000
+        ],
+        "north-america": [
+          1796590800000,
+          1796594400000
+        ],
+        "south-america": [
+          1796587200000,
+          1796590800000
+        ],
+        "asia": [
+          1796547600000,
+          1796551200000
+        ],
+        "oceania": [
+          1796533200000,
+          1796536800000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1796565600000,
+      "end": 1796569200000,
+      "times": {
+        "europe": [
+          1796565600000,
+          1796569200000
+        ],
+        "north-america": [
+          1796590800000,
+          1796594400000
+        ],
+        "south-america": [
+          1796587200000,
+          1796590800000
+        ],
+        "asia": [
+          1796547600000,
+          1796551200000
+        ],
+        "oceania": [
+          1796533200000,
+          1796536800000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     }
   ]
 }
