@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-05T14:17:16.143Z",
+  "generatedAt": "2026-12-05T15:02:16.875Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-07T01:00:00.000Z",
+  "horizonEnd": "2026-12-07T02:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-07T01:00:00.000Z",
-    "north-america": "2026-12-07T08:00:00.000Z",
-    "south-america": "2026-12-07T07:00:00.000Z",
-    "asia": "2026-12-06T20:00:00.000Z",
-    "oceania": "2026-12-06T16:00:00.000Z"
+    "europe": "2026-12-07T02:00:00.000Z",
+    "north-america": "2026-12-07T09:00:00.000Z",
+    "south-america": "2026-12-07T08:00:00.000Z",
+    "asia": "2026-12-06T21:00:00.000Z",
+    "oceania": "2026-12-06T17:00:00.000Z"
   },
   "regions": [
     {
@@ -120,66 +120,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Uncovered Caches",
-      "map": "Buried City",
-      "start": 1796454000000,
-      "end": 1796457600000,
-      "times": {
-        "europe": [
-          1796454000000,
-          1796457600000
-        ],
-        "north-america": [
-          1796479200000,
-          1796482800000
-        ],
-        "south-america": [
-          1796475600000,
-          1796479200000
-        ],
-        "asia": [
-          1796436000000,
-          1796439600000
-        ],
-        "oceania": [
-          1796421600000,
-          1796425200000
-        ]
-      },
-      "type": "minor",
-      "icon": "uncovered_caches.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "The Blue Gate",
-      "start": 1796454000000,
-      "end": 1796457600000,
-      "times": {
-        "europe": [
-          1796454000000,
-          1796457600000
-        ],
-        "north-america": [
-          1796479200000,
-          1796482800000
-        ],
-        "south-america": [
-          1796475600000,
-          1796479200000
-        ],
-        "asia": [
-          1796436000000,
-          1796439600000
-        ],
-        "oceania": [
-          1796421600000,
-          1796425200000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
     {
       "condition": "ARC Frigate",
       "map": "Buried City",
@@ -899,20 +839,6 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1796479200000,
-      "end": 1796482800000,
-      "times": {
-        "europe": [
-          1796479200000,
-          1796482800000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Hidden Bunker",
@@ -4997,6 +4923,126 @@
       },
       "type": "major",
       "icon": "cold_snap.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Dam Battlegrounds",
+      "start": 1796605200000,
+      "end": 1796608800000,
+      "times": {
+        "europe": [
+          1796605200000,
+          1796608800000
+        ],
+        "north-america": [
+          1796630400000,
+          1796634000000
+        ],
+        "south-america": [
+          1796626800000,
+          1796630400000
+        ],
+        "asia": [
+          1796587200000,
+          1796590800000
+        ],
+        "oceania": [
+          1796572800000,
+          1796576400000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1796605200000,
+      "end": 1796608800000,
+      "times": {
+        "europe": [
+          1796605200000,
+          1796608800000
+        ],
+        "north-america": [
+          1796630400000,
+          1796634000000
+        ],
+        "south-america": [
+          1796626800000,
+          1796630400000
+        ],
+        "asia": [
+          1796587200000,
+          1796590800000
+        ],
+        "oceania": [
+          1796572800000,
+          1796576400000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Hurricane",
+      "map": "Spaceport",
+      "start": 1796605200000,
+      "end": 1796608800000,
+      "times": {
+        "europe": [
+          1796605200000,
+          1796608800000
+        ],
+        "north-america": [
+          1796630400000,
+          1796634000000
+        ],
+        "south-america": [
+          1796626800000,
+          1796630400000
+        ],
+        "asia": [
+          1796587200000,
+          1796590800000
+        ],
+        "oceania": [
+          1796572800000,
+          1796576400000
+        ]
+      },
+      "type": "major",
+      "icon": "hurricane.png"
+    },
+    {
+      "condition": "Lush Blooms",
+      "map": "The Blue Gate",
+      "start": 1796605200000,
+      "end": 1796608800000,
+      "times": {
+        "europe": [
+          1796605200000,
+          1796608800000
+        ],
+        "north-america": [
+          1796630400000,
+          1796634000000
+        ],
+        "south-america": [
+          1796626800000,
+          1796630400000
+        ],
+        "asia": [
+          1796587200000,
+          1796590800000
+        ],
+        "oceania": [
+          1796572800000,
+          1796576400000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
     }
   ]
 }
