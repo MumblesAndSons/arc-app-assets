@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T11:32:13.858Z",
+  "generatedAt": "2026-12-06T12:02:18.109Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-07T22:00:00.000Z",
@@ -120,96 +120,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Husk Graveyard",
-      "map": "Buried City",
-      "start": 1796529600000,
-      "end": 1796533200000,
-      "times": {
-        "europe": [
-          1796529600000,
-          1796533200000
-        ],
-        "north-america": [
-          1796554800000,
-          1796558400000
-        ],
-        "south-america": [
-          1796551200000,
-          1796554800000
-        ],
-        "asia": [
-          1796511600000,
-          1796515200000
-        ],
-        "oceania": [
-          1796497200000,
-          1796500800000
-        ]
-      },
-      "type": "minor",
-      "icon": "husk_graveyard.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Spaceport",
-      "start": 1796529600000,
-      "end": 1796533200000,
-      "times": {
-        "europe": [
-          1796529600000,
-          1796533200000
-        ],
-        "north-america": [
-          1796554800000,
-          1796558400000
-        ],
-        "south-america": [
-          1796551200000,
-          1796554800000
-        ],
-        "asia": [
-          1796511600000,
-          1796515200000
-        ],
-        "oceania": [
-          1796497200000,
-          1796500800000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
-      "condition": "Cold Snap",
-      "map": "The Blue Gate",
-      "start": 1796529600000,
-      "end": 1796533200000,
-      "times": {
-        "europe": [
-          1796529600000,
-          1796533200000
-        ],
-        "north-america": [
-          1796554800000,
-          1796558400000
-        ],
-        "south-america": [
-          1796551200000,
-          1796554800000
-        ],
-        "asia": [
-          1796511600000,
-          1796515200000
-        ],
-        "oceania": [
-          1796497200000,
-          1796500800000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -809,20 +719,6 @@
       },
       "type": "major",
       "icon": "hurricane.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1796554800000,
-      "end": 1796558400000,
-      "times": {
-        "europe": [
-          1796554800000,
-          1796558400000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Cold Snap",
