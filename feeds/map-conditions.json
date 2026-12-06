@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T05:02:14.164Z",
+  "generatedAt": "2026-12-06T05:17:13.932Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-07T15:00:00.000Z",
+  "horizonEnd": "2026-12-07T16:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-07T15:00:00.000Z",
-    "north-america": "2026-12-07T22:00:00.000Z",
-    "south-america": "2026-12-07T21:00:00.000Z",
-    "asia": "2026-12-07T10:00:00.000Z",
-    "oceania": "2026-12-07T06:00:00.000Z"
+    "europe": "2026-12-07T16:00:00.000Z",
+    "north-america": "2026-12-07T23:00:00.000Z",
+    "south-america": "2026-12-07T22:00:00.000Z",
+    "asia": "2026-12-07T11:00:00.000Z",
+    "oceania": "2026-12-07T07:00:00.000Z"
   },
   "regions": [
     {
@@ -5207,6 +5207,96 @@
       },
       "type": "major",
       "icon": "electromagnetic_storm.png"
+    },
+    {
+      "condition": "Hurricane",
+      "map": "Buried City",
+      "start": 1796655600000,
+      "end": 1796659200000,
+      "times": {
+        "europe": [
+          1796655600000,
+          1796659200000
+        ],
+        "north-america": [
+          1796680800000,
+          1796684400000
+        ],
+        "south-america": [
+          1796677200000,
+          1796680800000
+        ],
+        "asia": [
+          1796637600000,
+          1796641200000
+        ],
+        "oceania": [
+          1796623200000,
+          1796626800000
+        ]
+      },
+      "type": "major",
+      "icon": "hurricane.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Dam Battlegrounds",
+      "start": 1796655600000,
+      "end": 1796659200000,
+      "times": {
+        "europe": [
+          1796655600000,
+          1796659200000
+        ],
+        "north-america": [
+          1796680800000,
+          1796684400000
+        ],
+        "south-america": [
+          1796677200000,
+          1796680800000
+        ],
+        "asia": [
+          1796637600000,
+          1796641200000
+        ],
+        "oceania": [
+          1796623200000,
+          1796626800000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1796655600000,
+      "end": 1796659200000,
+      "times": {
+        "europe": [
+          1796655600000,
+          1796659200000
+        ],
+        "north-america": [
+          1796680800000,
+          1796684400000
+        ],
+        "south-america": [
+          1796677200000,
+          1796680800000
+        ],
+        "asia": [
+          1796637600000,
+          1796641200000
+        ],
+        "oceania": [
+          1796623200000,
+          1796626800000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
