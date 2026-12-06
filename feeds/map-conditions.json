@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:32:15.072Z",
+  "generatedAt": "2026-12-06T20:02:17.869Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-08T06:00:00.000Z",
@@ -120,126 +120,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "ARC Frigate",
-      "map": "Dam Battlegrounds",
-      "start": 1796558400000,
-      "end": 1796562000000,
-      "times": {
-        "europe": [
-          1796558400000,
-          1796562000000
-        ],
-        "north-america": [
-          1796583600000,
-          1796587200000
-        ],
-        "south-america": [
-          1796580000000,
-          1796583600000
-        ],
-        "asia": [
-          1796540400000,
-          1796544000000
-        ],
-        "oceania": [
-          1796526000000,
-          1796529600000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Dam Battlegrounds",
-      "start": 1796558400000,
-      "end": 1796562000000,
-      "times": {
-        "europe": [
-          1796558400000,
-          1796562000000
-        ],
-        "north-america": [
-          1796583600000,
-          1796587200000
-        ],
-        "south-america": [
-          1796580000000,
-          1796583600000
-        ],
-        "asia": [
-          1796540400000,
-          1796544000000
-        ],
-        "oceania": [
-          1796526000000,
-          1796529600000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
-      "condition": "Locked Gate",
-      "map": "The Blue Gate",
-      "start": 1796558400000,
-      "end": 1796562000000,
-      "times": {
-        "europe": [
-          1796558400000,
-          1796562000000
-        ],
-        "north-america": [
-          1796583600000,
-          1796587200000
-        ],
-        "south-america": [
-          1796580000000,
-          1796583600000
-        ],
-        "asia": [
-          1796540400000,
-          1796544000000
-        ],
-        "oceania": [
-          1796526000000,
-          1796529600000
-        ]
-      },
-      "type": "major",
-      "icon": "locked_gate.png"
-    },
-    {
-      "condition": "Uncovered Caches",
-      "map": "The Blue Gate",
-      "start": 1796558400000,
-      "end": 1796562000000,
-      "times": {
-        "europe": [
-          1796558400000,
-          1796562000000
-        ],
-        "north-america": [
-          1796583600000,
-          1796587200000
-        ],
-        "south-america": [
-          1796580000000,
-          1796583600000
-        ],
-        "asia": [
-          1796540400000,
-          1796544000000
-        ],
-        "oceania": [
-          1796526000000,
-          1796529600000
-        ]
-      },
-      "type": "minor",
-      "icon": "uncovered_caches.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1049,20 +929,6 @@
       },
       "type": "major",
       "icon": "electromagnetic_storm.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1796583600000,
-      "end": 1796587200000,
-      "times": {
-        "europe": [
-          1796583600000,
-          1796587200000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Night Raid",
