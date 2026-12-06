@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:32:12.518Z",
+  "generatedAt": "2026-12-06T14:02:14.963Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-08T00:00:00.000Z",
@@ -120,126 +120,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Harvester",
-      "map": "Dam Battlegrounds",
-      "start": 1796536800000,
-      "end": 1796540400000,
-      "times": {
-        "europe": [
-          1796536800000,
-          1796540400000
-        ],
-        "north-america": [
-          1796562000000,
-          1796565600000
-        ],
-        "south-america": [
-          1796558400000,
-          1796562000000
-        ],
-        "asia": [
-          1796518800000,
-          1796522400000
-        ],
-        "oceania": [
-          1796504400000,
-          1796508000000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
-      "condition": "Cold Snap",
-      "map": "Spaceport",
-      "start": 1796536800000,
-      "end": 1796540400000,
-      "times": {
-        "europe": [
-          1796536800000,
-          1796540400000
-        ],
-        "north-america": [
-          1796562000000,
-          1796565600000
-        ],
-        "south-america": [
-          1796558400000,
-          1796562000000
-        ],
-        "asia": [
-          1796518800000,
-          1796522400000
-        ],
-        "oceania": [
-          1796504400000,
-          1796508000000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "ARC Frigate",
-      "map": "The Blue Gate",
-      "start": 1796536800000,
-      "end": 1796540400000,
-      "times": {
-        "europe": [
-          1796536800000,
-          1796540400000
-        ],
-        "north-america": [
-          1796562000000,
-          1796565600000
-        ],
-        "south-america": [
-          1796558400000,
-          1796562000000
-        ],
-        "asia": [
-          1796518800000,
-          1796522400000
-        ],
-        "oceania": [
-          1796504400000,
-          1796508000000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Husk Graveyard",
-      "map": "The Blue Gate",
-      "start": 1796536800000,
-      "end": 1796540400000,
-      "times": {
-        "europe": [
-          1796536800000,
-          1796540400000
-        ],
-        "north-america": [
-          1796562000000,
-          1796565600000
-        ],
-        "south-america": [
-          1796558400000,
-          1796562000000
-        ],
-        "asia": [
-          1796518800000,
-          1796522400000
-        ],
-        "oceania": [
-          1796504400000,
-          1796508000000
-        ]
-      },
-      "type": "minor",
-      "icon": "husk_graveyard.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -899,20 +779,6 @@
       },
       "type": "major",
       "icon": "night_raid.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1796562000000,
-      "end": 1796565600000,
-      "times": {
-        "europe": [
-          1796562000000,
-          1796565600000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Matriarch",
