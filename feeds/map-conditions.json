@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T19:02:15.832Z",
+  "generatedAt": "2026-12-06T19:32:15.072Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-08T05:00:00.000Z",
+  "horizonEnd": "2026-12-08T06:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-08T05:00:00.000Z",
-    "north-america": "2026-12-08T12:00:00.000Z",
-    "south-america": "2026-12-08T11:00:00.000Z",
-    "asia": "2026-12-08T00:00:00.000Z",
-    "oceania": "2026-12-07T20:00:00.000Z"
+    "europe": "2026-12-08T06:00:00.000Z",
+    "north-america": "2026-12-08T13:00:00.000Z",
+    "south-america": "2026-12-08T12:00:00.000Z",
+    "asia": "2026-12-08T01:00:00.000Z",
+    "oceania": "2026-12-07T21:00:00.000Z"
   },
   "regions": [
     {
@@ -5511,6 +5511,156 @@
       },
       "type": "major",
       "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1796706000000,
+      "end": 1796709600000,
+      "times": {
+        "europe": [
+          1796706000000,
+          1796709600000
+        ],
+        "north-america": [
+          1796731200000,
+          1796734800000
+        ],
+        "south-america": [
+          1796727600000,
+          1796731200000
+        ],
+        "asia": [
+          1796688000000,
+          1796691600000
+        ],
+        "oceania": [
+          1796673600000,
+          1796677200000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Buried City",
+      "start": 1796706000000,
+      "end": 1796709600000,
+      "times": {
+        "europe": [
+          1796706000000,
+          1796709600000
+        ],
+        "north-america": [
+          1796731200000,
+          1796734800000
+        ],
+        "south-america": [
+          1796727600000,
+          1796731200000
+        ],
+        "asia": [
+          1796688000000,
+          1796691600000
+        ],
+        "oceania": [
+          1796673600000,
+          1796677200000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Prospecting Probes",
+      "map": "Dam Battlegrounds",
+      "start": 1796706000000,
+      "end": 1796709600000,
+      "times": {
+        "europe": [
+          1796706000000,
+          1796709600000
+        ],
+        "north-america": [
+          1796731200000,
+          1796734800000
+        ],
+        "south-america": [
+          1796727600000,
+          1796731200000
+        ],
+        "asia": [
+          1796688000000,
+          1796691600000
+        ],
+        "oceania": [
+          1796673600000,
+          1796677200000
+        ]
+      },
+      "type": "minor",
+      "icon": "prospecting_probes.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1796706000000,
+      "end": 1796709600000,
+      "times": {
+        "europe": [
+          1796706000000,
+          1796709600000
+        ],
+        "north-america": [
+          1796731200000,
+          1796734800000
+        ],
+        "south-america": [
+          1796727600000,
+          1796731200000
+        ],
+        "asia": [
+          1796688000000,
+          1796691600000
+        ],
+        "oceania": [
+          1796673600000,
+          1796677200000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Locked Gate",
+      "map": "The Blue Gate",
+      "start": 1796706000000,
+      "end": 1796709600000,
+      "times": {
+        "europe": [
+          1796706000000,
+          1796709600000
+        ],
+        "north-america": [
+          1796731200000,
+          1796734800000
+        ],
+        "south-america": [
+          1796727600000,
+          1796731200000
+        ],
+        "asia": [
+          1796688000000,
+          1796691600000
+        ],
+        "oceania": [
+          1796673600000,
+          1796677200000
+        ]
+      },
+      "type": "major",
+      "icon": "locked_gate.png"
     }
   ]
 }
