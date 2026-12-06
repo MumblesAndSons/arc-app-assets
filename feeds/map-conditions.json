@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T18:02:18.245Z",
+  "generatedAt": "2026-12-06T18:32:16.486Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-08T04:00:00.000Z",
+  "horizonEnd": "2026-12-08T05:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-08T04:00:00.000Z",
-    "north-america": "2026-12-08T11:00:00.000Z",
-    "south-america": "2026-12-08T10:00:00.000Z",
-    "asia": "2026-12-07T23:00:00.000Z",
-    "oceania": "2026-12-07T19:00:00.000Z"
+    "europe": "2026-12-08T05:00:00.000Z",
+    "north-america": "2026-12-08T12:00:00.000Z",
+    "south-america": "2026-12-08T11:00:00.000Z",
+    "asia": "2026-12-08T00:00:00.000Z",
+    "oceania": "2026-12-07T20:00:00.000Z"
   },
   "regions": [
     {
@@ -5541,6 +5541,96 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Lush Blooms",
+      "map": "Buried City",
+      "start": 1796702400000,
+      "end": 1796706000000,
+      "times": {
+        "europe": [
+          1796702400000,
+          1796706000000
+        ],
+        "north-america": [
+          1796727600000,
+          1796731200000
+        ],
+        "south-america": [
+          1796724000000,
+          1796727600000
+        ],
+        "asia": [
+          1796684400000,
+          1796688000000
+        ],
+        "oceania": [
+          1796670000000,
+          1796673600000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1796702400000,
+      "end": 1796706000000,
+      "times": {
+        "europe": [
+          1796702400000,
+          1796706000000
+        ],
+        "north-america": [
+          1796727600000,
+          1796731200000
+        ],
+        "south-america": [
+          1796724000000,
+          1796727600000
+        ],
+        "asia": [
+          1796684400000,
+          1796688000000
+        ],
+        "oceania": [
+          1796670000000,
+          1796673600000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "The Blue Gate",
+      "start": 1796702400000,
+      "end": 1796706000000,
+      "times": {
+        "europe": [
+          1796702400000,
+          1796706000000
+        ],
+        "north-america": [
+          1796727600000,
+          1796731200000
+        ],
+        "south-america": [
+          1796724000000,
+          1796727600000
+        ],
+        "asia": [
+          1796684400000,
+          1796688000000
+        ],
+        "oceania": [
+          1796670000000,
+          1796673600000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
     }
   ]
 }
