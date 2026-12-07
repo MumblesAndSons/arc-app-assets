@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T11:02:19.602Z",
+  "generatedAt": "2026-12-07T11:17:19.670Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-08T21:00:00.000Z",
+  "horizonEnd": "2026-12-08T22:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-08T21:00:00.000Z",
-    "north-america": "2026-12-09T04:00:00.000Z",
-    "south-america": "2026-12-09T03:00:00.000Z",
-    "asia": "2026-12-08T16:00:00.000Z",
-    "oceania": "2026-12-08T12:00:00.000Z"
+    "europe": "2026-12-08T22:00:00.000Z",
+    "north-america": "2026-12-09T05:00:00.000Z",
+    "south-america": "2026-12-09T04:00:00.000Z",
+    "asia": "2026-12-08T17:00:00.000Z",
+    "oceania": "2026-12-08T13:00:00.000Z"
   },
   "regions": [
     {
@@ -5547,6 +5547,156 @@
       },
       "type": "major",
       "icon": "electromagnetic_storm.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1796763600000,
+      "end": 1796767200000,
+      "times": {
+        "europe": [
+          1796763600000,
+          1796767200000
+        ],
+        "north-america": [
+          1796788800000,
+          1796792400000
+        ],
+        "south-america": [
+          1796785200000,
+          1796788800000
+        ],
+        "asia": [
+          1796745600000,
+          1796749200000
+        ],
+        "oceania": [
+          1796731200000,
+          1796734800000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Close Scrutiny",
+      "map": "Buried City",
+      "start": 1796763600000,
+      "end": 1796767200000,
+      "times": {
+        "europe": [
+          1796763600000,
+          1796767200000
+        ],
+        "north-america": [
+          1796788800000,
+          1796792400000
+        ],
+        "south-america": [
+          1796785200000,
+          1796788800000
+        ],
+        "asia": [
+          1796745600000,
+          1796749200000
+        ],
+        "oceania": [
+          1796731200000,
+          1796734800000
+        ]
+      },
+      "type": "major",
+      "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Dam Battlegrounds",
+      "start": 1796763600000,
+      "end": 1796767200000,
+      "times": {
+        "europe": [
+          1796763600000,
+          1796767200000
+        ],
+        "north-america": [
+          1796788800000,
+          1796792400000
+        ],
+        "south-america": [
+          1796785200000,
+          1796788800000
+        ],
+        "asia": [
+          1796745600000,
+          1796749200000
+        ],
+        "oceania": [
+          1796731200000,
+          1796734800000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Prospecting Probes",
+      "map": "Riven Tides",
+      "start": 1796763600000,
+      "end": 1796767200000,
+      "times": {
+        "europe": [
+          1796763600000,
+          1796767200000
+        ],
+        "north-america": [
+          1796788800000,
+          1796792400000
+        ],
+        "south-america": [
+          1796785200000,
+          1796788800000
+        ],
+        "asia": [
+          1796745600000,
+          1796749200000
+        ],
+        "oceania": [
+          1796731200000,
+          1796734800000
+        ]
+      },
+      "type": "minor",
+      "icon": "prospecting_probes.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1796763600000,
+      "end": 1796767200000,
+      "times": {
+        "europe": [
+          1796763600000,
+          1796767200000
+        ],
+        "north-america": [
+          1796788800000,
+          1796792400000
+        ],
+        "south-america": [
+          1796785200000,
+          1796788800000
+        ],
+        "asia": [
+          1796745600000,
+          1796749200000
+        ],
+        "oceania": [
+          1796731200000,
+          1796734800000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     }
   ]
 }
