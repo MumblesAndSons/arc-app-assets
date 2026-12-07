@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T02:02:18.210Z",
+  "generatedAt": "2026-12-07T02:17:20.970Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-08T12:00:00.000Z",
+  "horizonEnd": "2026-12-08T13:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-08T12:00:00.000Z",
-    "north-america": "2026-12-08T19:00:00.000Z",
-    "south-america": "2026-12-08T18:00:00.000Z",
-    "asia": "2026-12-08T07:00:00.000Z",
-    "oceania": "2026-12-08T03:00:00.000Z"
+    "europe": "2026-12-08T13:00:00.000Z",
+    "north-america": "2026-12-08T20:00:00.000Z",
+    "south-america": "2026-12-08T19:00:00.000Z",
+    "asia": "2026-12-08T08:00:00.000Z",
+    "oceania": "2026-12-08T04:00:00.000Z"
   },
   "regions": [
     {
@@ -5513,6 +5513,66 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Dam Battlegrounds",
+      "start": 1796731200000,
+      "end": 1796734800000,
+      "times": {
+        "europe": [
+          1796731200000,
+          1796734800000
+        ],
+        "north-america": [
+          1796756400000,
+          1796760000000
+        ],
+        "south-america": [
+          1796752800000,
+          1796756400000
+        ],
+        "asia": [
+          1796713200000,
+          1796716800000
+        ],
+        "oceania": [
+          1796698800000,
+          1796702400000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "The Blue Gate",
+      "start": 1796731200000,
+      "end": 1796734800000,
+      "times": {
+        "europe": [
+          1796731200000,
+          1796734800000
+        ],
+        "north-america": [
+          1796756400000,
+          1796760000000
+        ],
+        "south-america": [
+          1796752800000,
+          1796756400000
+        ],
+        "asia": [
+          1796713200000,
+          1796716800000
+        ],
+        "oceania": [
+          1796698800000,
+          1796702400000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
