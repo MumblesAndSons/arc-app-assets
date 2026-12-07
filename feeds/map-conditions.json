@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T18:02:17.192Z",
+  "generatedAt": "2026-12-07T18:17:14.369Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-09T04:00:00.000Z",
+  "horizonEnd": "2026-12-09T05:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-09T04:00:00.000Z",
-    "north-america": "2026-12-09T11:00:00.000Z",
-    "south-america": "2026-12-09T10:00:00.000Z",
-    "asia": "2026-12-08T23:00:00.000Z",
-    "oceania": "2026-12-08T19:00:00.000Z"
+    "europe": "2026-12-09T05:00:00.000Z",
+    "north-america": "2026-12-09T12:00:00.000Z",
+    "south-america": "2026-12-09T11:00:00.000Z",
+    "asia": "2026-12-09T00:00:00.000Z",
+    "oceania": "2026-12-08T20:00:00.000Z"
   },
   "regions": [
     {
@@ -5457,6 +5457,156 @@
       },
       "type": "minor",
       "icon": "lush_blooms.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1796788800000,
+      "end": 1796792400000,
+      "times": {
+        "europe": [
+          1796788800000,
+          1796792400000
+        ],
+        "north-america": [
+          1796814000000,
+          1796817600000
+        ],
+        "south-america": [
+          1796810400000,
+          1796814000000
+        ],
+        "asia": [
+          1796770800000,
+          1796774400000
+        ],
+        "oceania": [
+          1796756400000,
+          1796760000000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Riven Tides",
+      "start": 1796788800000,
+      "end": 1796792400000,
+      "times": {
+        "europe": [
+          1796788800000,
+          1796792400000
+        ],
+        "north-america": [
+          1796814000000,
+          1796817600000
+        ],
+        "south-america": [
+          1796810400000,
+          1796814000000
+        ],
+        "asia": [
+          1796770800000,
+          1796774400000
+        ],
+        "oceania": [
+          1796756400000,
+          1796760000000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Launch Tower Loot",
+      "map": "Spaceport",
+      "start": 1796788800000,
+      "end": 1796792400000,
+      "times": {
+        "europe": [
+          1796788800000,
+          1796792400000
+        ],
+        "north-america": [
+          1796814000000,
+          1796817600000
+        ],
+        "south-america": [
+          1796810400000,
+          1796814000000
+        ],
+        "asia": [
+          1796770800000,
+          1796774400000
+        ],
+        "oceania": [
+          1796756400000,
+          1796760000000
+        ]
+      },
+      "type": "minor",
+      "icon": "launch_tower_loot.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1796788800000,
+      "end": 1796792400000,
+      "times": {
+        "europe": [
+          1796788800000,
+          1796792400000
+        ],
+        "north-america": [
+          1796814000000,
+          1796817600000
+        ],
+        "south-america": [
+          1796810400000,
+          1796814000000
+        ],
+        "asia": [
+          1796770800000,
+          1796774400000
+        ],
+        "oceania": [
+          1796756400000,
+          1796760000000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1796788800000,
+      "end": 1796792400000,
+      "times": {
+        "europe": [
+          1796788800000,
+          1796792400000
+        ],
+        "north-america": [
+          1796814000000,
+          1796817600000
+        ],
+        "south-america": [
+          1796810400000,
+          1796814000000
+        ],
+        "asia": [
+          1796770800000,
+          1796774400000
+        ],
+        "oceania": [
+          1796756400000,
+          1796760000000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     }
   ]
 }
