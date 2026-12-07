@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T15:02:23.533Z",
+  "generatedAt": "2026-12-07T15:17:21.685Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-09T01:00:00.000Z",
+  "horizonEnd": "2026-12-09T02:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-09T01:00:00.000Z",
-    "north-america": "2026-12-09T08:00:00.000Z",
-    "south-america": "2026-12-09T07:00:00.000Z",
-    "asia": "2026-12-08T20:00:00.000Z",
-    "oceania": "2026-12-08T16:00:00.000Z"
+    "europe": "2026-12-09T02:00:00.000Z",
+    "north-america": "2026-12-09T09:00:00.000Z",
+    "south-america": "2026-12-09T08:00:00.000Z",
+    "asia": "2026-12-08T21:00:00.000Z",
+    "oceania": "2026-12-08T17:00:00.000Z"
   },
   "regions": [
     {
@@ -5577,6 +5577,66 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Buried City",
+      "start": 1796778000000,
+      "end": 1796781600000,
+      "times": {
+        "europe": [
+          1796778000000,
+          1796781600000
+        ],
+        "north-america": [
+          1796803200000,
+          1796806800000
+        ],
+        "south-america": [
+          1796799600000,
+          1796803200000
+        ],
+        "asia": [
+          1796760000000,
+          1796763600000
+        ],
+        "oceania": [
+          1796745600000,
+          1796749200000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "The Blue Gate",
+      "start": 1796778000000,
+      "end": 1796781600000,
+      "times": {
+        "europe": [
+          1796778000000,
+          1796781600000
+        ],
+        "north-america": [
+          1796803200000,
+          1796806800000
+        ],
+        "south-america": [
+          1796799600000,
+          1796803200000
+        ],
+        "asia": [
+          1796760000000,
+          1796763600000
+        ],
+        "oceania": [
+          1796745600000,
+          1796749200000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
