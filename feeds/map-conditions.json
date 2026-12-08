@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T12:02:19.998Z",
+  "generatedAt": "2026-12-08T12:17:18.562Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-09T22:00:00.000Z",
+  "horizonEnd": "2026-12-09T23:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-09T22:00:00.000Z",
-    "north-america": "2026-12-10T05:00:00.000Z",
-    "south-america": "2026-12-10T04:00:00.000Z",
-    "asia": "2026-12-09T17:00:00.000Z",
-    "oceania": "2026-12-09T13:00:00.000Z"
+    "europe": "2026-12-09T23:00:00.000Z",
+    "north-america": "2026-12-10T06:00:00.000Z",
+    "south-america": "2026-12-10T05:00:00.000Z",
+    "asia": "2026-12-09T18:00:00.000Z",
+    "oceania": "2026-12-09T14:00:00.000Z"
   },
   "regions": [
     {
@@ -6654,6 +6654,156 @@
         "oceania": [
           1796817600000,
           1796821200000
+        ]
+      },
+      "type": "major",
+      "icon": "electromagnetic_storm.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Buried City",
+      "start": 1796853600000,
+      "end": 1796857200000,
+      "times": {
+        "europe": [
+          1796853600000,
+          1796857200000
+        ],
+        "north-america": [
+          1796878800000,
+          1796882400000
+        ],
+        "south-america": [
+          1796875200000,
+          1796878800000
+        ],
+        "asia": [
+          1796835600000,
+          1796839200000
+        ],
+        "oceania": [
+          1796821200000,
+          1796824800000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Dam Battlegrounds",
+      "start": 1796853600000,
+      "end": 1796857200000,
+      "times": {
+        "europe": [
+          1796853600000,
+          1796857200000
+        ],
+        "north-america": [
+          1796878800000,
+          1796882400000
+        ],
+        "south-america": [
+          1796875200000,
+          1796878800000
+        ],
+        "asia": [
+          1796835600000,
+          1796839200000
+        ],
+        "oceania": [
+          1796821200000,
+          1796824800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1796853600000,
+      "end": 1796857200000,
+      "times": {
+        "europe": [
+          1796853600000,
+          1796857200000
+        ],
+        "north-america": [
+          1796878800000,
+          1796882400000
+        ],
+        "south-america": [
+          1796875200000,
+          1796878800000
+        ],
+        "asia": [
+          1796835600000,
+          1796839200000
+        ],
+        "oceania": [
+          1796821200000,
+          1796824800000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1796853600000,
+      "end": 1796857200000,
+      "times": {
+        "europe": [
+          1796853600000,
+          1796857200000
+        ],
+        "north-america": [
+          1796878800000,
+          1796882400000
+        ],
+        "south-america": [
+          1796875200000,
+          1796878800000
+        ],
+        "asia": [
+          1796835600000,
+          1796839200000
+        ],
+        "oceania": [
+          1796821200000,
+          1796824800000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Electromagnetic Storm",
+      "map": "Spaceport",
+      "start": 1796853600000,
+      "end": 1796857200000,
+      "times": {
+        "europe": [
+          1796853600000,
+          1796857200000
+        ],
+        "north-america": [
+          1796878800000,
+          1796882400000
+        ],
+        "south-america": [
+          1796875200000,
+          1796878800000
+        ],
+        "asia": [
+          1796835600000,
+          1796839200000
+        ],
+        "oceania": [
+          1796821200000,
+          1796824800000
         ]
       },
       "type": "major",
