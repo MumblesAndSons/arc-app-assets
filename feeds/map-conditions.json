@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T12:02:17.927Z",
+  "generatedAt": "2026-12-10T12:17:23.041Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-11T22:00:00.000Z",
+  "horizonEnd": "2026-12-11T23:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-11T22:00:00.000Z",
-    "north-america": "2026-12-12T05:00:00.000Z",
-    "south-america": "2026-12-12T04:00:00.000Z",
-    "asia": "2026-12-11T17:00:00.000Z",
-    "oceania": "2026-12-11T13:00:00.000Z"
+    "europe": "2026-12-11T23:00:00.000Z",
+    "north-america": "2026-12-12T06:00:00.000Z",
+    "south-america": "2026-12-12T05:00:00.000Z",
+    "asia": "2026-12-11T18:00:00.000Z",
+    "oceania": "2026-12-11T14:00:00.000Z"
   },
   "regions": [
     {
@@ -5100,6 +5100,20 @@
       "icon": "arc_frigate.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1796994000000,
+      "end": 1796997600000,
+      "times": {
+        "europe": [
+          1796994000000,
+          1796997600000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Lush Blooms",
       "map": "Riven Tides",
       "start": 1796994000000,
@@ -6444,6 +6458,156 @@
         "oceania": [
           1796990400000,
           1796994000000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Lush Blooms",
+      "map": "Buried City",
+      "start": 1797026400000,
+      "end": 1797030000000,
+      "times": {
+        "europe": [
+          1797026400000,
+          1797030000000
+        ],
+        "north-america": [
+          1797051600000,
+          1797055200000
+        ],
+        "south-america": [
+          1797048000000,
+          1797051600000
+        ],
+        "asia": [
+          1797008400000,
+          1797012000000
+        ],
+        "oceania": [
+          1796994000000,
+          1796997600000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Dam Battlegrounds",
+      "start": 1797026400000,
+      "end": 1797030000000,
+      "times": {
+        "europe": [
+          1797026400000,
+          1797030000000
+        ],
+        "north-america": [
+          1797051600000,
+          1797055200000
+        ],
+        "south-america": [
+          1797048000000,
+          1797051600000
+        ],
+        "asia": [
+          1797008400000,
+          1797012000000
+        ],
+        "oceania": [
+          1796994000000,
+          1796997600000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Riven Tides",
+      "start": 1797026400000,
+      "end": 1797030000000,
+      "times": {
+        "europe": [
+          1797026400000,
+          1797030000000
+        ],
+        "north-america": [
+          1797051600000,
+          1797055200000
+        ],
+        "south-america": [
+          1797048000000,
+          1797051600000
+        ],
+        "asia": [
+          1797008400000,
+          1797012000000
+        ],
+        "oceania": [
+          1796994000000,
+          1796997600000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Spaceport",
+      "start": 1797026400000,
+      "end": 1797030000000,
+      "times": {
+        "europe": [
+          1797026400000,
+          1797030000000
+        ],
+        "north-america": [
+          1797051600000,
+          1797055200000
+        ],
+        "south-america": [
+          1797048000000,
+          1797051600000
+        ],
+        "asia": [
+          1797008400000,
+          1797012000000
+        ],
+        "oceania": [
+          1796994000000,
+          1796997600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "The Blue Gate",
+      "start": 1797026400000,
+      "end": 1797030000000,
+      "times": {
+        "europe": [
+          1797026400000,
+          1797030000000
+        ],
+        "north-america": [
+          1797051600000,
+          1797055200000
+        ],
+        "south-america": [
+          1797048000000,
+          1797051600000
+        ],
+        "asia": [
+          1797008400000,
+          1797012000000
+        ],
+        "oceania": [
+          1796994000000,
+          1796997600000
         ]
       },
       "type": "minor",
