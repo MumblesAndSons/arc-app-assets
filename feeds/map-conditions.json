@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T01:02:21.250Z",
+  "generatedAt": "2026-12-10T01:17:14.841Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-11T11:00:00.000Z",
+  "horizonEnd": "2026-12-11T12:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-11T11:00:00.000Z",
-    "north-america": "2026-12-11T18:00:00.000Z",
-    "south-america": "2026-12-11T17:00:00.000Z",
-    "asia": "2026-12-11T06:00:00.000Z",
-    "oceania": "2026-12-11T02:00:00.000Z"
+    "europe": "2026-12-11T12:00:00.000Z",
+    "north-america": "2026-12-11T19:00:00.000Z",
+    "south-america": "2026-12-11T18:00:00.000Z",
+    "asia": "2026-12-11T07:00:00.000Z",
+    "oceania": "2026-12-11T03:00:00.000Z"
   },
   "regions": [
     {
@@ -6478,6 +6478,96 @@
       },
       "type": "major",
       "icon": "hurricane.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1796986800000,
+      "end": 1796990400000,
+      "times": {
+        "europe": [
+          1796986800000,
+          1796990400000
+        ],
+        "north-america": [
+          1797012000000,
+          1797015600000
+        ],
+        "south-america": [
+          1797008400000,
+          1797012000000
+        ],
+        "asia": [
+          1796968800000,
+          1796972400000
+        ],
+        "oceania": [
+          1796954400000,
+          1796958000000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1796986800000,
+      "end": 1796990400000,
+      "times": {
+        "europe": [
+          1796986800000,
+          1796990400000
+        ],
+        "north-america": [
+          1797012000000,
+          1797015600000
+        ],
+        "south-america": [
+          1797008400000,
+          1797012000000
+        ],
+        "asia": [
+          1796968800000,
+          1796972400000
+        ],
+        "oceania": [
+          1796954400000,
+          1796958000000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Stella Montis",
+      "start": 1796986800000,
+      "end": 1796990400000,
+      "times": {
+        "europe": [
+          1796986800000,
+          1796990400000
+        ],
+        "north-america": [
+          1797012000000,
+          1797015600000
+        ],
+        "south-america": [
+          1797008400000,
+          1797012000000
+        ],
+        "asia": [
+          1796968800000,
+          1796972400000
+        ],
+        "oceania": [
+          1796954400000,
+          1796958000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
     }
   ]
 }
