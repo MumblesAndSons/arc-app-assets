@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:32:15.674Z",
+  "generatedAt": "2026-12-10T05:02:13.472Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-11T15:00:00.000Z",
@@ -125,156 +125,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "ARC Frigate",
-      "map": "Buried City",
-      "start": 1796850000000,
-      "end": 1796853600000,
-      "times": {
-        "europe": [
-          1796850000000,
-          1796853600000
-        ],
-        "north-america": [
-          1796875200000,
-          1796878800000
-        ],
-        "south-america": [
-          1796871600000,
-          1796875200000
-        ],
-        "asia": [
-          1796832000000,
-          1796835600000
-        ],
-        "oceania": [
-          1796817600000,
-          1796821200000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Dam Battlegrounds",
-      "start": 1796850000000,
-      "end": 1796853600000,
-      "times": {
-        "europe": [
-          1796850000000,
-          1796853600000
-        ],
-        "north-america": [
-          1796875200000,
-          1796878800000
-        ],
-        "south-america": [
-          1796871600000,
-          1796875200000
-        ],
-        "asia": [
-          1796832000000,
-          1796835600000
-        ],
-        "oceania": [
-          1796817600000,
-          1796821200000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Dam Battlegrounds",
-      "start": 1796850000000,
-      "end": 1796853600000,
-      "times": {
-        "europe": [
-          1796850000000,
-          1796853600000
-        ],
-        "north-america": [
-          1796875200000,
-          1796878800000
-        ],
-        "south-america": [
-          1796871600000,
-          1796875200000
-        ],
-        "asia": [
-          1796832000000,
-          1796835600000
-        ],
-        "oceania": [
-          1796817600000,
-          1796821200000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
-      "condition": "Snowblind",
-      "map": "Pendola Pass",
-      "start": 1796850000000,
-      "end": 1796853600000,
-      "times": {
-        "europe": [
-          1796850000000,
-          1796853600000
-        ],
-        "north-america": [
-          1796875200000,
-          1796878800000
-        ],
-        "south-america": [
-          1796871600000,
-          1796875200000
-        ],
-        "asia": [
-          1796832000000,
-          1796835600000
-        ],
-        "oceania": [
-          1796817600000,
-          1796821200000
-        ]
-      },
-      "type": "major",
-      "icon": "snowblind.png"
-    },
-    {
-      "condition": "Electromagnetic Storm",
-      "map": "Spaceport",
-      "start": 1796850000000,
-      "end": 1796853600000,
-      "times": {
-        "europe": [
-          1796850000000,
-          1796853600000
-        ],
-        "north-america": [
-          1796875200000,
-          1796878800000
-        ],
-        "south-america": [
-          1796871600000,
-          1796875200000
-        ],
-        "asia": [
-          1796832000000,
-          1796835600000
-        ],
-        "oceania": [
-          1796817600000,
-          1796821200000
-        ]
-      },
-      "type": "major",
-      "icon": "electromagnetic_storm.png"
-    },
     {
       "condition": "ARC Frigate",
       "map": "Buried City",
@@ -1264,20 +1114,6 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1796875200000,
-      "end": 1796878800000,
-      "times": {
-        "europe": [
-          1796875200000,
-          1796878800000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Hurricane",
