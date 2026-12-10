@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T19:02:18.889Z",
+  "generatedAt": "2026-12-10T19:32:17.248Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-12T05:00:00.000Z",
+  "horizonEnd": "2026-12-12T06:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-12T05:00:00.000Z",
-    "north-america": "2026-12-12T12:00:00.000Z",
-    "south-america": "2026-12-12T11:00:00.000Z",
-    "asia": "2026-12-12T00:00:00.000Z",
-    "oceania": "2026-12-11T20:00:00.000Z"
+    "europe": "2026-12-12T06:00:00.000Z",
+    "north-america": "2026-12-12T13:00:00.000Z",
+    "south-america": "2026-12-12T12:00:00.000Z",
+    "asia": "2026-12-12T01:00:00.000Z",
+    "oceania": "2026-12-11T21:00:00.000Z"
   },
   "regions": [
     {
@@ -6478,6 +6478,186 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1797051600000,
+      "end": 1797055200000,
+      "times": {
+        "europe": [
+          1797051600000,
+          1797055200000
+        ],
+        "north-america": [
+          1797076800000,
+          1797080400000
+        ],
+        "south-america": [
+          1797073200000,
+          1797076800000
+        ],
+        "asia": [
+          1797033600000,
+          1797037200000
+        ],
+        "oceania": [
+          1797019200000,
+          1797022800000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Buried City",
+      "start": 1797051600000,
+      "end": 1797055200000,
+      "times": {
+        "europe": [
+          1797051600000,
+          1797055200000
+        ],
+        "north-america": [
+          1797076800000,
+          1797080400000
+        ],
+        "south-america": [
+          1797073200000,
+          1797076800000
+        ],
+        "asia": [
+          1797033600000,
+          1797037200000
+        ],
+        "oceania": [
+          1797019200000,
+          1797022800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Dam Battlegrounds",
+      "start": 1797051600000,
+      "end": 1797055200000,
+      "times": {
+        "europe": [
+          1797051600000,
+          1797055200000
+        ],
+        "north-america": [
+          1797076800000,
+          1797080400000
+        ],
+        "south-america": [
+          1797073200000,
+          1797076800000
+        ],
+        "asia": [
+          1797033600000,
+          1797037200000
+        ],
+        "oceania": [
+          1797019200000,
+          1797022800000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Riven Tides",
+      "start": 1797051600000,
+      "end": 1797055200000,
+      "times": {
+        "europe": [
+          1797051600000,
+          1797055200000
+        ],
+        "north-america": [
+          1797076800000,
+          1797080400000
+        ],
+        "south-america": [
+          1797073200000,
+          1797076800000
+        ],
+        "asia": [
+          1797033600000,
+          1797037200000
+        ],
+        "oceania": [
+          1797019200000,
+          1797022800000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Prospecting Probes",
+      "map": "Riven Tides",
+      "start": 1797051600000,
+      "end": 1797055200000,
+      "times": {
+        "europe": [
+          1797051600000,
+          1797055200000
+        ],
+        "north-america": [
+          1797076800000,
+          1797080400000
+        ],
+        "south-america": [
+          1797073200000,
+          1797076800000
+        ],
+        "asia": [
+          1797033600000,
+          1797037200000
+        ],
+        "oceania": [
+          1797019200000,
+          1797022800000
+        ]
+      },
+      "type": "minor",
+      "icon": "prospecting_probes.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Spaceport",
+      "start": 1797051600000,
+      "end": 1797055200000,
+      "times": {
+        "europe": [
+          1797051600000,
+          1797055200000
+        ],
+        "north-america": [
+          1797076800000,
+          1797080400000
+        ],
+        "south-america": [
+          1797073200000,
+          1797076800000
+        ],
+        "asia": [
+          1797033600000,
+          1797037200000
+        ],
+        "oceania": [
+          1797019200000,
+          1797022800000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
     }
   ]
 }
