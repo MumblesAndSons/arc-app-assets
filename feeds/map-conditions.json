@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T17:17:17.564Z",
+  "generatedAt": "2026-12-11T17:32:19.119Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-13T03:00:00.000Z",
+  "horizonEnd": "2026-12-13T04:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-13T03:00:00.000Z",
-    "north-america": "2026-12-13T10:00:00.000Z",
-    "south-america": "2026-12-13T09:00:00.000Z",
-    "asia": "2026-12-12T22:00:00.000Z",
-    "oceania": "2026-12-12T18:00:00.000Z"
+    "europe": "2026-12-13T04:00:00.000Z",
+    "north-america": "2026-12-13T11:00:00.000Z",
+    "south-america": "2026-12-13T10:00:00.000Z",
+    "asia": "2026-12-12T23:00:00.000Z",
+    "oceania": "2026-12-12T19:00:00.000Z"
   },
   "regions": [
     {
@@ -5190,6 +5190,20 @@
       "icon": "matriarch.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797098400000,
+      "end": 1797102000000,
+      "times": {
+        "europe": [
+          1797098400000,
+          1797102000000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Lush Blooms",
       "map": "Spaceport",
       "start": 1797098400000,
@@ -6538,6 +6552,126 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Buried City",
+      "start": 1797130800000,
+      "end": 1797134400000,
+      "times": {
+        "europe": [
+          1797130800000,
+          1797134400000
+        ],
+        "north-america": [
+          1797156000000,
+          1797159600000
+        ],
+        "south-america": [
+          1797152400000,
+          1797156000000
+        ],
+        "asia": [
+          1797112800000,
+          1797116400000
+        ],
+        "oceania": [
+          1797098400000,
+          1797102000000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Spaceport",
+      "start": 1797130800000,
+      "end": 1797134400000,
+      "times": {
+        "europe": [
+          1797130800000,
+          1797134400000
+        ],
+        "north-america": [
+          1797156000000,
+          1797159600000
+        ],
+        "south-america": [
+          1797152400000,
+          1797156000000
+        ],
+        "asia": [
+          1797112800000,
+          1797116400000
+        ],
+        "oceania": [
+          1797098400000,
+          1797102000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1797130800000,
+      "end": 1797134400000,
+      "times": {
+        "europe": [
+          1797130800000,
+          1797134400000
+        ],
+        "north-america": [
+          1797156000000,
+          1797159600000
+        ],
+        "south-america": [
+          1797152400000,
+          1797156000000
+        ],
+        "asia": [
+          1797112800000,
+          1797116400000
+        ],
+        "oceania": [
+          1797098400000,
+          1797102000000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Lush Blooms",
+      "map": "The Blue Gate",
+      "start": 1797130800000,
+      "end": 1797134400000,
+      "times": {
+        "europe": [
+          1797130800000,
+          1797134400000
+        ],
+        "north-america": [
+          1797156000000,
+          1797159600000
+        ],
+        "south-america": [
+          1797152400000,
+          1797156000000
+        ],
+        "asia": [
+          1797112800000,
+          1797116400000
+        ],
+        "oceania": [
+          1797098400000,
+          1797102000000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
     }
   ]
 }
