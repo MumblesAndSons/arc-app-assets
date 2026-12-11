@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T19:02:16.081Z",
+  "generatedAt": "2026-12-11T19:17:15.699Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-13T05:00:00.000Z",
+  "horizonEnd": "2026-12-13T06:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-13T05:00:00.000Z",
-    "north-america": "2026-12-13T12:00:00.000Z",
-    "south-america": "2026-12-13T11:00:00.000Z",
-    "asia": "2026-12-13T00:00:00.000Z",
-    "oceania": "2026-12-12T20:00:00.000Z"
+    "europe": "2026-12-13T06:00:00.000Z",
+    "north-america": "2026-12-13T13:00:00.000Z",
+    "south-america": "2026-12-13T12:00:00.000Z",
+    "asia": "2026-12-13T01:00:00.000Z",
+    "oceania": "2026-12-12T21:00:00.000Z"
   },
   "regions": [
     {
@@ -6568,6 +6568,126 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Buried City",
+      "start": 1797138000000,
+      "end": 1797141600000,
+      "times": {
+        "europe": [
+          1797138000000,
+          1797141600000
+        ],
+        "north-america": [
+          1797163200000,
+          1797166800000
+        ],
+        "south-america": [
+          1797159600000,
+          1797163200000
+        ],
+        "asia": [
+          1797120000000,
+          1797123600000
+        ],
+        "oceania": [
+          1797105600000,
+          1797109200000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1797138000000,
+      "end": 1797141600000,
+      "times": {
+        "europe": [
+          1797138000000,
+          1797141600000
+        ],
+        "north-america": [
+          1797163200000,
+          1797166800000
+        ],
+        "south-america": [
+          1797159600000,
+          1797163200000
+        ],
+        "asia": [
+          1797120000000,
+          1797123600000
+        ],
+        "oceania": [
+          1797105600000,
+          1797109200000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Stella Montis",
+      "start": 1797138000000,
+      "end": 1797141600000,
+      "times": {
+        "europe": [
+          1797138000000,
+          1797141600000
+        ],
+        "north-america": [
+          1797163200000,
+          1797166800000
+        ],
+        "south-america": [
+          1797159600000,
+          1797163200000
+        ],
+        "asia": [
+          1797120000000,
+          1797123600000
+        ],
+        "oceania": [
+          1797105600000,
+          1797109200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "The Blue Gate",
+      "start": 1797138000000,
+      "end": 1797141600000,
+      "times": {
+        "europe": [
+          1797138000000,
+          1797141600000
+        ],
+        "north-america": [
+          1797163200000,
+          1797166800000
+        ],
+        "south-america": [
+          1797159600000,
+          1797163200000
+        ],
+        "asia": [
+          1797120000000,
+          1797123600000
+        ],
+        "oceania": [
+          1797105600000,
+          1797109200000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
