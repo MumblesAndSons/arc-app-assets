@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12T23:02:16.738Z",
+  "generatedAt": "2026-12-12T23:32:18.245Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-14T09:00:00.000Z",
+  "horizonEnd": "2026-12-14T10:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-14T09:00:00.000Z",
-    "north-america": "2026-12-14T16:00:00.000Z",
-    "south-america": "2026-12-14T15:00:00.000Z",
-    "asia": "2026-12-14T04:00:00.000Z",
-    "oceania": "2026-12-14T00:00:00.000Z"
+    "europe": "2026-12-14T10:00:00.000Z",
+    "north-america": "2026-12-14T17:00:00.000Z",
+    "south-america": "2026-12-14T16:00:00.000Z",
+    "asia": "2026-12-14T05:00:00.000Z",
+    "oceania": "2026-12-14T01:00:00.000Z"
   },
   "regions": [
     {
@@ -6388,6 +6388,156 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Buried City",
+      "start": 1797238800000,
+      "end": 1797242400000,
+      "times": {
+        "europe": [
+          1797238800000,
+          1797242400000
+        ],
+        "north-america": [
+          1797264000000,
+          1797267600000
+        ],
+        "south-america": [
+          1797260400000,
+          1797264000000
+        ],
+        "asia": [
+          1797220800000,
+          1797224400000
+        ],
+        "oceania": [
+          1797206400000,
+          1797210000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1797238800000,
+      "end": 1797242400000,
+      "times": {
+        "europe": [
+          1797238800000,
+          1797242400000
+        ],
+        "north-america": [
+          1797264000000,
+          1797267600000
+        ],
+        "south-america": [
+          1797260400000,
+          1797264000000
+        ],
+        "asia": [
+          1797220800000,
+          1797224400000
+        ],
+        "oceania": [
+          1797206400000,
+          1797210000000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Pendola Pass",
+      "start": 1797238800000,
+      "end": 1797242400000,
+      "times": {
+        "europe": [
+          1797238800000,
+          1797242400000
+        ],
+        "north-america": [
+          1797264000000,
+          1797267600000
+        ],
+        "south-america": [
+          1797260400000,
+          1797264000000
+        ],
+        "asia": [
+          1797220800000,
+          1797224400000
+        ],
+        "oceania": [
+          1797206400000,
+          1797210000000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Spaceport",
+      "start": 1797238800000,
+      "end": 1797242400000,
+      "times": {
+        "europe": [
+          1797238800000,
+          1797242400000
+        ],
+        "north-america": [
+          1797264000000,
+          1797267600000
+        ],
+        "south-america": [
+          1797260400000,
+          1797264000000
+        ],
+        "asia": [
+          1797220800000,
+          1797224400000
+        ],
+        "oceania": [
+          1797206400000,
+          1797210000000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Launch Tower Loot",
+      "map": "Spaceport",
+      "start": 1797238800000,
+      "end": 1797242400000,
+      "times": {
+        "europe": [
+          1797238800000,
+          1797242400000
+        ],
+        "north-america": [
+          1797264000000,
+          1797267600000
+        ],
+        "south-america": [
+          1797260400000,
+          1797264000000
+        ],
+        "asia": [
+          1797220800000,
+          1797224400000
+        ],
+        "oceania": [
+          1797206400000,
+          1797210000000
+        ]
+      },
+      "type": "minor",
+      "icon": "launch_tower_loot.png"
     }
   ]
 }
