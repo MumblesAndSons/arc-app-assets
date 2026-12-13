@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-13T11:02:16.131Z",
+  "generatedAt": "2026-12-13T11:32:15.189Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-14T21:00:00.000Z",
+  "horizonEnd": "2026-12-14T22:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-14T21:00:00.000Z",
-    "north-america": "2026-12-15T04:00:00.000Z",
-    "south-america": "2026-12-15T03:00:00.000Z",
-    "asia": "2026-12-14T16:00:00.000Z",
-    "oceania": "2026-12-14T12:00:00.000Z"
+    "europe": "2026-12-14T22:00:00.000Z",
+    "north-america": "2026-12-15T05:00:00.000Z",
+    "south-america": "2026-12-15T04:00:00.000Z",
+    "asia": "2026-12-14T17:00:00.000Z",
+    "oceania": "2026-12-14T13:00:00.000Z"
   },
   "regions": [
     {
@@ -6208,6 +6208,156 @@
       },
       "type": "major",
       "icon": "locked_gate.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Buried City",
+      "start": 1797282000000,
+      "end": 1797285600000,
+      "times": {
+        "europe": [
+          1797282000000,
+          1797285600000
+        ],
+        "north-america": [
+          1797307200000,
+          1797310800000
+        ],
+        "south-america": [
+          1797303600000,
+          1797307200000
+        ],
+        "asia": [
+          1797264000000,
+          1797267600000
+        ],
+        "oceania": [
+          1797249600000,
+          1797253200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Dam Battlegrounds",
+      "start": 1797282000000,
+      "end": 1797285600000,
+      "times": {
+        "europe": [
+          1797282000000,
+          1797285600000
+        ],
+        "north-america": [
+          1797307200000,
+          1797310800000
+        ],
+        "south-america": [
+          1797303600000,
+          1797307200000
+        ],
+        "asia": [
+          1797264000000,
+          1797267600000
+        ],
+        "oceania": [
+          1797249600000,
+          1797253200000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1797282000000,
+      "end": 1797285600000,
+      "times": {
+        "europe": [
+          1797282000000,
+          1797285600000
+        ],
+        "north-america": [
+          1797307200000,
+          1797310800000
+        ],
+        "south-america": [
+          1797303600000,
+          1797307200000
+        ],
+        "asia": [
+          1797264000000,
+          1797267600000
+        ],
+        "oceania": [
+          1797249600000,
+          1797253200000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1797282000000,
+      "end": 1797285600000,
+      "times": {
+        "europe": [
+          1797282000000,
+          1797285600000
+        ],
+        "north-america": [
+          1797307200000,
+          1797310800000
+        ],
+        "south-america": [
+          1797303600000,
+          1797307200000
+        ],
+        "asia": [
+          1797264000000,
+          1797267600000
+        ],
+        "oceania": [
+          1797249600000,
+          1797253200000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Prospecting Probes",
+      "map": "The Blue Gate",
+      "start": 1797282000000,
+      "end": 1797285600000,
+      "times": {
+        "europe": [
+          1797282000000,
+          1797285600000
+        ],
+        "north-america": [
+          1797307200000,
+          1797310800000
+        ],
+        "south-america": [
+          1797303600000,
+          1797307200000
+        ],
+        "asia": [
+          1797264000000,
+          1797267600000
+        ],
+        "oceania": [
+          1797249600000,
+          1797253200000
+        ]
+      },
+      "type": "minor",
+      "icon": "prospecting_probes.png"
     }
   ]
 }
