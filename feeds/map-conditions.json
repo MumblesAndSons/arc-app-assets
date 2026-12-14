@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14T03:02:13.914Z",
+  "generatedAt": "2026-12-14T03:32:14.138Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-15T13:00:00.000Z",
+  "horizonEnd": "2026-12-15T14:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-15T13:00:00.000Z",
-    "north-america": "2026-12-15T20:00:00.000Z",
-    "south-america": "2026-12-15T19:00:00.000Z",
-    "asia": "2026-12-15T08:00:00.000Z",
-    "oceania": "2026-12-15T04:00:00.000Z"
+    "europe": "2026-12-15T14:00:00.000Z",
+    "north-america": "2026-12-15T21:00:00.000Z",
+    "south-america": "2026-12-15T20:00:00.000Z",
+    "asia": "2026-12-15T09:00:00.000Z",
+    "oceania": "2026-12-15T05:00:00.000Z"
   },
   "regions": [
     {
@@ -6088,6 +6088,156 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1797339600000,
+      "end": 1797343200000,
+      "times": {
+        "europe": [
+          1797339600000,
+          1797343200000
+        ],
+        "north-america": [
+          1797364800000,
+          1797368400000
+        ],
+        "south-america": [
+          1797361200000,
+          1797364800000
+        ],
+        "asia": [
+          1797321600000,
+          1797325200000
+        ],
+        "oceania": [
+          1797307200000,
+          1797310800000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Buried City",
+      "start": 1797339600000,
+      "end": 1797343200000,
+      "times": {
+        "europe": [
+          1797339600000,
+          1797343200000
+        ],
+        "north-america": [
+          1797364800000,
+          1797368400000
+        ],
+        "south-america": [
+          1797361200000,
+          1797364800000
+        ],
+        "asia": [
+          1797321600000,
+          1797325200000
+        ],
+        "oceania": [
+          1797307200000,
+          1797310800000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Close Scrutiny",
+      "map": "Dam Battlegrounds",
+      "start": 1797339600000,
+      "end": 1797343200000,
+      "times": {
+        "europe": [
+          1797339600000,
+          1797343200000
+        ],
+        "north-america": [
+          1797364800000,
+          1797368400000
+        ],
+        "south-america": [
+          1797361200000,
+          1797364800000
+        ],
+        "asia": [
+          1797321600000,
+          1797325200000
+        ],
+        "oceania": [
+          1797307200000,
+          1797310800000
+        ]
+      },
+      "type": "major",
+      "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Dam Battlegrounds",
+      "start": 1797339600000,
+      "end": 1797343200000,
+      "times": {
+        "europe": [
+          1797339600000,
+          1797343200000
+        ],
+        "north-america": [
+          1797364800000,
+          1797368400000
+        ],
+        "south-america": [
+          1797361200000,
+          1797364800000
+        ],
+        "asia": [
+          1797321600000,
+          1797325200000
+        ],
+        "oceania": [
+          1797307200000,
+          1797310800000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "The Blue Gate",
+      "start": 1797339600000,
+      "end": 1797343200000,
+      "times": {
+        "europe": [
+          1797339600000,
+          1797343200000
+        ],
+        "north-america": [
+          1797364800000,
+          1797368400000
+        ],
+        "south-america": [
+          1797361200000,
+          1797364800000
+        ],
+        "asia": [
+          1797321600000,
+          1797325200000
+        ],
+        "oceania": [
+          1797307200000,
+          1797310800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
     }
   ]
 }
