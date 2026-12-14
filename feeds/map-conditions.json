@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14T02:02:14.443Z",
+  "generatedAt": "2026-12-14T02:17:18.069Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-15T12:00:00.000Z",
+  "horizonEnd": "2026-12-15T13:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-15T12:00:00.000Z",
-    "north-america": "2026-12-15T19:00:00.000Z",
-    "south-america": "2026-12-15T18:00:00.000Z",
-    "asia": "2026-12-15T07:00:00.000Z",
-    "oceania": "2026-12-15T03:00:00.000Z"
+    "europe": "2026-12-15T13:00:00.000Z",
+    "north-america": "2026-12-15T20:00:00.000Z",
+    "south-america": "2026-12-15T19:00:00.000Z",
+    "asia": "2026-12-15T08:00:00.000Z",
+    "oceania": "2026-12-15T04:00:00.000Z"
   },
   "regions": [
     {
@@ -6118,6 +6118,126 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Buried City",
+      "start": 1797336000000,
+      "end": 1797339600000,
+      "times": {
+        "europe": [
+          1797336000000,
+          1797339600000
+        ],
+        "north-america": [
+          1797361200000,
+          1797364800000
+        ],
+        "south-america": [
+          1797357600000,
+          1797361200000
+        ],
+        "asia": [
+          1797318000000,
+          1797321600000
+        ],
+        "oceania": [
+          1797303600000,
+          1797307200000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Dam Battlegrounds",
+      "start": 1797336000000,
+      "end": 1797339600000,
+      "times": {
+        "europe": [
+          1797336000000,
+          1797339600000
+        ],
+        "north-america": [
+          1797361200000,
+          1797364800000
+        ],
+        "south-america": [
+          1797357600000,
+          1797361200000
+        ],
+        "asia": [
+          1797318000000,
+          1797321600000
+        ],
+        "oceania": [
+          1797303600000,
+          1797307200000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Pendola Pass",
+      "start": 1797336000000,
+      "end": 1797339600000,
+      "times": {
+        "europe": [
+          1797336000000,
+          1797339600000
+        ],
+        "north-america": [
+          1797361200000,
+          1797364800000
+        ],
+        "south-america": [
+          1797357600000,
+          1797361200000
+        ],
+        "asia": [
+          1797318000000,
+          1797321600000
+        ],
+        "oceania": [
+          1797303600000,
+          1797307200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1797336000000,
+      "end": 1797339600000,
+      "times": {
+        "europe": [
+          1797336000000,
+          1797339600000
+        ],
+        "north-america": [
+          1797361200000,
+          1797364800000
+        ],
+        "south-america": [
+          1797357600000,
+          1797361200000
+        ],
+        "asia": [
+          1797318000000,
+          1797321600000
+        ],
+        "oceania": [
+          1797303600000,
+          1797307200000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
