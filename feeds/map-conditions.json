@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14T18:02:14.982Z",
+  "generatedAt": "2026-12-14T18:17:17.633Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-16T04:00:00.000Z",
+  "horizonEnd": "2026-12-16T05:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-16T04:00:00.000Z",
-    "north-america": "2026-12-16T11:00:00.000Z",
-    "south-america": "2026-12-16T10:00:00.000Z",
-    "asia": "2026-12-15T23:00:00.000Z",
-    "oceania": "2026-12-15T19:00:00.000Z"
+    "europe": "2026-12-16T05:00:00.000Z",
+    "north-america": "2026-12-16T12:00:00.000Z",
+    "south-america": "2026-12-16T11:00:00.000Z",
+    "asia": "2026-12-16T00:00:00.000Z",
+    "oceania": "2026-12-15T20:00:00.000Z"
   },
   "regions": [
     {
@@ -6058,6 +6058,156 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1797393600000,
+      "end": 1797397200000,
+      "times": {
+        "europe": [
+          1797393600000,
+          1797397200000
+        ],
+        "north-america": [
+          1797418800000,
+          1797422400000
+        ],
+        "south-america": [
+          1797415200000,
+          1797418800000
+        ],
+        "asia": [
+          1797375600000,
+          1797379200000
+        ],
+        "oceania": [
+          1797361200000,
+          1797364800000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Buried City",
+      "start": 1797393600000,
+      "end": 1797397200000,
+      "times": {
+        "europe": [
+          1797393600000,
+          1797397200000
+        ],
+        "north-america": [
+          1797418800000,
+          1797422400000
+        ],
+        "south-america": [
+          1797415200000,
+          1797418800000
+        ],
+        "asia": [
+          1797375600000,
+          1797379200000
+        ],
+        "oceania": [
+          1797361200000,
+          1797364800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Close Scrutiny",
+      "map": "Dam Battlegrounds",
+      "start": 1797393600000,
+      "end": 1797397200000,
+      "times": {
+        "europe": [
+          1797393600000,
+          1797397200000
+        ],
+        "north-america": [
+          1797418800000,
+          1797422400000
+        ],
+        "south-america": [
+          1797415200000,
+          1797418800000
+        ],
+        "asia": [
+          1797375600000,
+          1797379200000
+        ],
+        "oceania": [
+          1797361200000,
+          1797364800000
+        ]
+      },
+      "type": "major",
+      "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1797393600000,
+      "end": 1797397200000,
+      "times": {
+        "europe": [
+          1797393600000,
+          1797397200000
+        ],
+        "north-america": [
+          1797418800000,
+          1797422400000
+        ],
+        "south-america": [
+          1797415200000,
+          1797418800000
+        ],
+        "asia": [
+          1797375600000,
+          1797379200000
+        ],
+        "oceania": [
+          1797361200000,
+          1797364800000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1797393600000,
+      "end": 1797397200000,
+      "times": {
+        "europe": [
+          1797393600000,
+          1797397200000
+        ],
+        "north-america": [
+          1797418800000,
+          1797422400000
+        ],
+        "south-america": [
+          1797415200000,
+          1797418800000
+        ],
+        "asia": [
+          1797375600000,
+          1797379200000
+        ],
+        "oceania": [
+          1797361200000,
+          1797364800000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
     }
   ]
 }
