@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14T17:02:14.273Z",
+  "generatedAt": "2026-12-14T17:32:16.549Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-16T03:00:00.000Z",
+  "horizonEnd": "2026-12-16T04:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-16T03:00:00.000Z",
-    "north-america": "2026-12-16T10:00:00.000Z",
-    "south-america": "2026-12-16T09:00:00.000Z",
-    "asia": "2026-12-15T22:00:00.000Z",
-    "oceania": "2026-12-15T18:00:00.000Z"
+    "europe": "2026-12-16T04:00:00.000Z",
+    "north-america": "2026-12-16T11:00:00.000Z",
+    "south-america": "2026-12-16T10:00:00.000Z",
+    "asia": "2026-12-15T23:00:00.000Z",
+    "oceania": "2026-12-15T19:00:00.000Z"
   },
   "regions": [
     {
@@ -4770,6 +4770,20 @@
       "icon": "harvester.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797357600000,
+      "end": 1797361200000,
+      "times": {
+        "europe": [
+          1797357600000,
+          1797361200000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Ceasefire",
       "map": "Spaceport",
       "start": 1797357600000,
@@ -6058,6 +6072,156 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Buried City",
+      "start": 1797390000000,
+      "end": 1797393600000,
+      "times": {
+        "europe": [
+          1797390000000,
+          1797393600000
+        ],
+        "north-america": [
+          1797415200000,
+          1797418800000
+        ],
+        "south-america": [
+          1797411600000,
+          1797415200000
+        ],
+        "asia": [
+          1797372000000,
+          1797375600000
+        ],
+        "oceania": [
+          1797357600000,
+          1797361200000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1797390000000,
+      "end": 1797393600000,
+      "times": {
+        "europe": [
+          1797390000000,
+          1797393600000
+        ],
+        "north-america": [
+          1797415200000,
+          1797418800000
+        ],
+        "south-america": [
+          1797411600000,
+          1797415200000
+        ],
+        "asia": [
+          1797372000000,
+          1797375600000
+        ],
+        "oceania": [
+          1797357600000,
+          1797361200000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Launch Tower Loot",
+      "map": "Spaceport",
+      "start": 1797390000000,
+      "end": 1797393600000,
+      "times": {
+        "europe": [
+          1797390000000,
+          1797393600000
+        ],
+        "north-america": [
+          1797415200000,
+          1797418800000
+        ],
+        "south-america": [
+          1797411600000,
+          1797415200000
+        ],
+        "asia": [
+          1797372000000,
+          1797375600000
+        ],
+        "oceania": [
+          1797357600000,
+          1797361200000
+        ]
+      },
+      "type": "minor",
+      "icon": "launch_tower_loot.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Stella Montis",
+      "start": 1797390000000,
+      "end": 1797393600000,
+      "times": {
+        "europe": [
+          1797390000000,
+          1797393600000
+        ],
+        "north-america": [
+          1797415200000,
+          1797418800000
+        ],
+        "south-america": [
+          1797411600000,
+          1797415200000
+        ],
+        "asia": [
+          1797372000000,
+          1797375600000
+        ],
+        "oceania": [
+          1797357600000,
+          1797361200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "The Blue Gate",
+      "start": 1797390000000,
+      "end": 1797393600000,
+      "times": {
+        "europe": [
+          1797390000000,
+          1797393600000
+        ],
+        "north-america": [
+          1797415200000,
+          1797418800000
+        ],
+        "south-america": [
+          1797411600000,
+          1797415200000
+        ],
+        "asia": [
+          1797372000000,
+          1797375600000
+        ],
+        "oceania": [
+          1797357600000,
+          1797361200000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
