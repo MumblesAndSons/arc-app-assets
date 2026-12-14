@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14T12:02:18.114Z",
+  "generatedAt": "2026-12-14T12:17:21.861Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-15T22:00:00.000Z",
+  "horizonEnd": "2026-12-15T23:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-15T22:00:00.000Z",
-    "north-america": "2026-12-16T05:00:00.000Z",
-    "south-america": "2026-12-16T04:00:00.000Z",
-    "asia": "2026-12-15T17:00:00.000Z",
-    "oceania": "2026-12-15T13:00:00.000Z"
+    "europe": "2026-12-15T23:00:00.000Z",
+    "north-america": "2026-12-16T06:00:00.000Z",
+    "south-america": "2026-12-16T05:00:00.000Z",
+    "asia": "2026-12-15T18:00:00.000Z",
+    "oceania": "2026-12-15T14:00:00.000Z"
   },
   "regions": [
     {
@@ -6024,6 +6024,156 @@
         "oceania": [
           1797336000000,
           1797339600000
+        ]
+      },
+      "type": "major",
+      "icon": "locked_gate.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1797372000000,
+      "end": 1797375600000,
+      "times": {
+        "europe": [
+          1797372000000,
+          1797375600000
+        ],
+        "north-america": [
+          1797397200000,
+          1797400800000
+        ],
+        "south-america": [
+          1797393600000,
+          1797397200000
+        ],
+        "asia": [
+          1797354000000,
+          1797357600000
+        ],
+        "oceania": [
+          1797339600000,
+          1797343200000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Riven Tides",
+      "start": 1797372000000,
+      "end": 1797375600000,
+      "times": {
+        "europe": [
+          1797372000000,
+          1797375600000
+        ],
+        "north-america": [
+          1797397200000,
+          1797400800000
+        ],
+        "south-america": [
+          1797393600000,
+          1797397200000
+        ],
+        "asia": [
+          1797354000000,
+          1797357600000
+        ],
+        "oceania": [
+          1797339600000,
+          1797343200000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Spaceport",
+      "start": 1797372000000,
+      "end": 1797375600000,
+      "times": {
+        "europe": [
+          1797372000000,
+          1797375600000
+        ],
+        "north-america": [
+          1797397200000,
+          1797400800000
+        ],
+        "south-america": [
+          1797393600000,
+          1797397200000
+        ],
+        "asia": [
+          1797354000000,
+          1797357600000
+        ],
+        "oceania": [
+          1797339600000,
+          1797343200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1797372000000,
+      "end": 1797375600000,
+      "times": {
+        "europe": [
+          1797372000000,
+          1797375600000
+        ],
+        "north-america": [
+          1797397200000,
+          1797400800000
+        ],
+        "south-america": [
+          1797393600000,
+          1797397200000
+        ],
+        "asia": [
+          1797354000000,
+          1797357600000
+        ],
+        "oceania": [
+          1797339600000,
+          1797343200000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Locked Gate",
+      "map": "The Blue Gate",
+      "start": 1797372000000,
+      "end": 1797375600000,
+      "times": {
+        "europe": [
+          1797372000000,
+          1797375600000
+        ],
+        "north-america": [
+          1797397200000,
+          1797400800000
+        ],
+        "south-america": [
+          1797393600000,
+          1797397200000
+        ],
+        "asia": [
+          1797354000000,
+          1797357600000
+        ],
+        "oceania": [
+          1797339600000,
+          1797343200000
         ]
       },
       "type": "major",
