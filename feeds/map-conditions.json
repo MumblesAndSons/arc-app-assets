@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-15T13:02:16.525Z",
+  "generatedAt": "2026-12-15T13:17:15.306Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-16T23:00:00.000Z",
+  "horizonEnd": "2026-12-17T00:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-16T23:00:00.000Z",
-    "north-america": "2026-12-17T06:00:00.000Z",
-    "south-america": "2026-12-17T05:00:00.000Z",
-    "asia": "2026-12-16T18:00:00.000Z",
-    "oceania": "2026-12-16T14:00:00.000Z"
+    "europe": "2026-12-17T00:00:00.000Z",
+    "north-america": "2026-12-17T07:00:00.000Z",
+    "south-america": "2026-12-17T06:00:00.000Z",
+    "asia": "2026-12-16T19:00:00.000Z",
+    "oceania": "2026-12-16T15:00:00.000Z"
   },
   "regions": [
     {
@@ -4987,6 +4987,20 @@
       "icon": "night_raid.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Dam Battlegrounds",
+      "start": 1797429600000,
+      "end": 1797433200000,
+      "times": {
+        "europe": [
+          1797429600000,
+          1797433200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Close Scrutiny",
       "map": "Dam Battlegrounds",
       "start": 1797429600000,
@@ -5045,6 +5059,20 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1797429600000,
+      "end": 1797433200000,
+      "times": {
+        "europe": [
+          1797429600000,
+          1797433200000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
     },
     {
       "condition": "Ceasefire",
@@ -5703,10 +5731,6 @@
         "asia": [
           1797429600000,
           1797433200000
-        ],
-        "oceania": [
-          1797415200000,
-          1797418800000
         ]
       },
       "type": "major",
@@ -5733,10 +5757,6 @@
         "asia": [
           1797429600000,
           1797433200000
-        ],
-        "oceania": [
-          1797415200000,
-          1797418800000
         ]
       },
       "type": "minor",
@@ -6131,6 +6151,96 @@
       },
       "type": "major",
       "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1797462000000,
+      "end": 1797465600000,
+      "times": {
+        "europe": [
+          1797462000000,
+          1797465600000
+        ],
+        "north-america": [
+          1797487200000,
+          1797490800000
+        ],
+        "south-america": [
+          1797483600000,
+          1797487200000
+        ],
+        "asia": [
+          1797444000000,
+          1797447600000
+        ],
+        "oceania": [
+          1797429600000,
+          1797433200000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1797462000000,
+      "end": 1797465600000,
+      "times": {
+        "europe": [
+          1797462000000,
+          1797465600000
+        ],
+        "north-america": [
+          1797487200000,
+          1797490800000
+        ],
+        "south-america": [
+          1797483600000,
+          1797487200000
+        ],
+        "asia": [
+          1797444000000,
+          1797447600000
+        ],
+        "oceania": [
+          1797429600000,
+          1797433200000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Locked Gate",
+      "map": "The Blue Gate",
+      "start": 1797462000000,
+      "end": 1797465600000,
+      "times": {
+        "europe": [
+          1797462000000,
+          1797465600000
+        ],
+        "north-america": [
+          1797487200000,
+          1797490800000
+        ],
+        "south-america": [
+          1797483600000,
+          1797487200000
+        ],
+        "asia": [
+          1797444000000,
+          1797447600000
+        ],
+        "oceania": [
+          1797429600000,
+          1797433200000
+        ]
+      },
+      "type": "major",
+      "icon": "locked_gate.png"
     }
   ]
 }
