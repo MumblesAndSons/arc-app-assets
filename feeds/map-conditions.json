@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:17:18.208Z",
+  "generatedAt": "2026-12-15T20:02:14.172Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-17T06:00:00.000Z",
@@ -130,122 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Cold Snap",
-      "map": "Buried City",
-      "start": 1797336000000,
-      "end": 1797339600000,
-      "times": {
-        "europe": [
-          1797336000000,
-          1797339600000
-        ],
-        "north-america": [
-          1797361200000,
-          1797364800000
-        ],
-        "south-america": [
-          1797357600000,
-          1797361200000
-        ],
-        "asia": [
-          1797318000000,
-          1797321600000
-        ],
-        "oceania": [
-          1797303600000,
-          1797307200000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "ARC Frigate",
-      "map": "Dam Battlegrounds",
-      "start": 1797336000000,
-      "end": 1797339600000,
-      "times": {
-        "europe": [
-          1797336000000,
-          1797339600000
-        ],
-        "north-america": [
-          1797361200000,
-          1797364800000
-        ],
-        "south-america": [
-          1797357600000,
-          1797361200000
-        ],
-        "asia": [
-          1797318000000,
-          1797321600000
-        ],
-        "oceania": [
-          1797303600000,
-          1797307200000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Pendola Pass",
-      "start": 1797336000000,
-      "end": 1797339600000,
-      "times": {
-        "europe": [
-          1797336000000,
-          1797339600000
-        ],
-        "north-america": [
-          1797361200000,
-          1797364800000
-        ],
-        "south-america": [
-          1797357600000,
-          1797361200000
-        ],
-        "asia": [
-          1797318000000,
-          1797321600000
-        ],
-        "oceania": [
-          1797303600000,
-          1797307200000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Spaceport",
-      "start": 1797336000000,
-      "end": 1797339600000,
-      "times": {
-        "europe": [
-          1797336000000,
-          1797339600000
-        ],
-        "north-america": [
-          1797361200000,
-          1797364800000
-        ],
-        "south-america": [
-          1797357600000,
-          1797361200000
-        ],
-        "asia": [
-          1797318000000,
-          1797321600000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1173,20 +1057,6 @@
       },
       "type": "major",
       "icon": "snowblind.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Spaceport",
-      "start": 1797361200000,
-      "end": 1797364800000,
-      "times": {
-        "europe": [
-          1797361200000,
-          1797364800000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
     },
     {
       "condition": "Night Raid",
