@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:02:21.393Z",
+  "generatedAt": "2026-12-15T18:02:17.282Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-17T04:00:00.000Z",
@@ -130,148 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Ceasefire",
-      "map": "Buried City",
-      "start": 1797328800000,
-      "end": 1797332400000,
-      "times": {
-        "europe": [
-          1797328800000,
-          1797332400000
-        ],
-        "north-america": [
-          1797354000000,
-          1797357600000
-        ],
-        "south-america": [
-          1797350400000,
-          1797354000000
-        ],
-        "asia": [
-          1797310800000,
-          1797314400000
-        ],
-        "oceania": [
-          1797296400000,
-          1797300000000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Dam Battlegrounds",
-      "start": 1797328800000,
-      "end": 1797332400000,
-      "times": {
-        "europe": [
-          1797328800000,
-          1797332400000
-        ],
-        "north-america": [
-          1797354000000,
-          1797357600000
-        ],
-        "south-america": [
-          1797350400000,
-          1797354000000
-        ],
-        "asia": [
-          1797310800000,
-          1797314400000
-        ],
-        "oceania": [
-          1797296400000,
-          1797300000000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
-      "condition": "ARC Frigate",
-      "map": "Pendola Pass",
-      "start": 1797328800000,
-      "end": 1797332400000,
-      "times": {
-        "europe": [
-          1797328800000,
-          1797332400000
-        ],
-        "north-america": [
-          1797354000000,
-          1797357600000
-        ],
-        "south-america": [
-          1797350400000,
-          1797354000000
-        ],
-        "asia": [
-          1797310800000,
-          1797314400000
-        ],
-        "oceania": [
-          1797296400000,
-          1797300000000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Cold Snap",
-      "map": "Spaceport",
-      "start": 1797328800000,
-      "end": 1797332400000,
-      "times": {
-        "europe": [
-          1797328800000,
-          1797332400000
-        ],
-        "north-america": [
-          1797354000000,
-          1797357600000
-        ],
-        "south-america": [
-          1797350400000,
-          1797354000000
-        ],
-        "asia": [
-          1797310800000,
-          1797314400000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "Launch Tower Loot",
-      "map": "Spaceport",
-      "start": 1797328800000,
-      "end": 1797332400000,
-      "times": {
-        "europe": [
-          1797328800000,
-          1797332400000
-        ],
-        "north-america": [
-          1797354000000,
-          1797357600000
-        ],
-        "south-america": [
-          1797350400000,
-          1797354000000
-        ],
-        "asia": [
-          1797310800000,
-          1797314400000
-        ]
-      },
-      "type": "minor",
-      "icon": "launch_tower_loot.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1113,34 +971,6 @@
       },
       "type": "minor",
       "icon": "bird_city.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Buried City",
-      "start": 1797354000000,
-      "end": 1797357600000,
-      "times": {
-        "europe": [
-          1797354000000,
-          1797357600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Dam Battlegrounds",
-      "start": 1797354000000,
-      "end": 1797357600000,
-      "times": {
-        "europe": [
-          1797354000000,
-          1797357600000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
     },
     {
       "condition": "Night Raid",
