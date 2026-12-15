@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-15T13:17:15.306Z",
+  "generatedAt": "2026-12-15T14:02:15.338Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-17T00:00:00.000Z",
+  "horizonEnd": "2026-12-17T01:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-17T00:00:00.000Z",
-    "north-america": "2026-12-17T07:00:00.000Z",
-    "south-america": "2026-12-17T06:00:00.000Z",
-    "asia": "2026-12-16T19:00:00.000Z",
-    "oceania": "2026-12-16T15:00:00.000Z"
+    "europe": "2026-12-17T01:00:00.000Z",
+    "north-america": "2026-12-17T08:00:00.000Z",
+    "south-america": "2026-12-17T07:00:00.000Z",
+    "asia": "2026-12-16T20:00:00.000Z",
+    "oceania": "2026-12-16T16:00:00.000Z"
   },
   "regions": [
     {
@@ -131,156 +131,6 @@
   ],
   "entries": [
     {
-      "condition": "Cold Snap",
-      "map": "Dam Battlegrounds",
-      "start": 1797314400000,
-      "end": 1797318000000,
-      "times": {
-        "europe": [
-          1797314400000,
-          1797318000000
-        ],
-        "north-america": [
-          1797339600000,
-          1797343200000
-        ],
-        "south-america": [
-          1797336000000,
-          1797339600000
-        ],
-        "asia": [
-          1797296400000,
-          1797300000000
-        ],
-        "oceania": [
-          1797282000000,
-          1797285600000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Dam Battlegrounds",
-      "start": 1797314400000,
-      "end": 1797318000000,
-      "times": {
-        "europe": [
-          1797314400000,
-          1797318000000
-        ],
-        "north-america": [
-          1797339600000,
-          1797343200000
-        ],
-        "south-america": [
-          1797336000000,
-          1797339600000
-        ],
-        "asia": [
-          1797296400000,
-          1797300000000
-        ],
-        "oceania": [
-          1797282000000,
-          1797285600000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
-      "condition": "Snowblind",
-      "map": "Pendola Pass",
-      "start": 1797314400000,
-      "end": 1797318000000,
-      "times": {
-        "europe": [
-          1797314400000,
-          1797318000000
-        ],
-        "north-america": [
-          1797339600000,
-          1797343200000
-        ],
-        "south-america": [
-          1797336000000,
-          1797339600000
-        ],
-        "asia": [
-          1797296400000,
-          1797300000000
-        ],
-        "oceania": [
-          1797282000000,
-          1797285600000
-        ]
-      },
-      "type": "major",
-      "icon": "snowblind.png"
-    },
-    {
-      "condition": "Prospecting Probes",
-      "map": "Riven Tides",
-      "start": 1797314400000,
-      "end": 1797318000000,
-      "times": {
-        "europe": [
-          1797314400000,
-          1797318000000
-        ],
-        "north-america": [
-          1797339600000,
-          1797343200000
-        ],
-        "south-america": [
-          1797336000000,
-          1797339600000
-        ],
-        "asia": [
-          1797296400000,
-          1797300000000
-        ],
-        "oceania": [
-          1797282000000,
-          1797285600000
-        ]
-      },
-      "type": "minor",
-      "icon": "prospecting_probes.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Spaceport",
-      "start": 1797314400000,
-      "end": 1797318000000,
-      "times": {
-        "europe": [
-          1797314400000,
-          1797318000000
-        ],
-        "north-america": [
-          1797339600000,
-          1797343200000
-        ],
-        "south-america": [
-          1797336000000,
-          1797339600000
-        ],
-        "asia": [
-          1797296400000,
-          1797300000000
-        ],
-        "oceania": [
-          1797282000000,
-          1797285600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
       "condition": "Bird City",
       "map": "Buried City",
       "start": 1797318000000,
@@ -1191,24 +1041,26 @@
         "europe": [
           1797339600000,
           1797343200000
+        ],
+        "north-america": [
+          1797364800000,
+          1797368400000
+        ],
+        "south-america": [
+          1797361200000,
+          1797364800000
+        ],
+        "asia": [
+          1797321600000,
+          1797325200000
+        ],
+        "oceania": [
+          1797307200000,
+          1797310800000
         ]
       },
       "type": "minor",
       "icon": "harvester.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Stella Montis",
-      "start": 1797339600000,
-      "end": 1797343200000,
-      "times": {
-        "europe": [
-          1797339600000,
-          1797343200000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
     },
     {
       "condition": "Ceasefire",
@@ -5131,6 +4983,20 @@
       "icon": "electromagnetic_storm.png"
     },
     {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1797433200000,
+      "end": 1797436800000,
+      "times": {
+        "europe": [
+          1797433200000,
+          1797436800000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
       "condition": "Ceasefire",
       "map": "Pendola Pass",
       "start": 1797433200000,
@@ -5155,6 +5021,20 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797433200000,
+      "end": 1797436800000,
+      "times": {
+        "europe": [
+          1797433200000,
+          1797436800000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
     },
     {
       "condition": "Prospecting Probes",
@@ -5211,6 +5091,20 @@
       },
       "type": "major",
       "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "The Blue Gate",
+      "start": 1797433200000,
+      "end": 1797436800000,
+      "times": {
+        "europe": [
+          1797433200000,
+          1797436800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
     },
     {
       "condition": "Matriarch",
@@ -6241,6 +6135,96 @@
       },
       "type": "major",
       "icon": "locked_gate.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Dam Battlegrounds",
+      "start": 1797465600000,
+      "end": 1797469200000,
+      "times": {
+        "europe": [
+          1797465600000,
+          1797469200000
+        ],
+        "north-america": [
+          1797490800000,
+          1797494400000
+        ],
+        "south-america": [
+          1797487200000,
+          1797490800000
+        ],
+        "asia": [
+          1797447600000,
+          1797451200000
+        ],
+        "oceania": [
+          1797433200000,
+          1797436800000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1797465600000,
+      "end": 1797469200000,
+      "times": {
+        "europe": [
+          1797465600000,
+          1797469200000
+        ],
+        "north-america": [
+          1797490800000,
+          1797494400000
+        ],
+        "south-america": [
+          1797487200000,
+          1797490800000
+        ],
+        "asia": [
+          1797447600000,
+          1797451200000
+        ],
+        "oceania": [
+          1797433200000,
+          1797436800000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Prospecting Probes",
+      "map": "The Blue Gate",
+      "start": 1797465600000,
+      "end": 1797469200000,
+      "times": {
+        "europe": [
+          1797465600000,
+          1797469200000
+        ],
+        "north-america": [
+          1797490800000,
+          1797494400000
+        ],
+        "south-america": [
+          1797487200000,
+          1797490800000
+        ],
+        "asia": [
+          1797447600000,
+          1797451200000
+        ],
+        "oceania": [
+          1797433200000,
+          1797436800000
+        ]
+      },
+      "type": "minor",
+      "icon": "prospecting_probes.png"
     }
   ]
 }
