@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-15T19:02:13.459Z",
+  "generatedAt": "2026-12-15T19:17:18.208Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-17T05:00:00.000Z",
+  "horizonEnd": "2026-12-17T06:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-17T05:00:00.000Z",
-    "north-america": "2026-12-17T12:00:00.000Z",
-    "south-america": "2026-12-17T11:00:00.000Z",
-    "asia": "2026-12-17T00:00:00.000Z",
-    "oceania": "2026-12-16T20:00:00.000Z"
+    "europe": "2026-12-17T06:00:00.000Z",
+    "north-america": "2026-12-17T13:00:00.000Z",
+    "south-america": "2026-12-17T12:00:00.000Z",
+    "asia": "2026-12-17T01:00:00.000Z",
+    "oceania": "2026-12-16T21:00:00.000Z"
   },
   "regions": [
     {
@@ -5067,6 +5067,20 @@
       "icon": "snowblind.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1797451200000,
+      "end": 1797454800000,
+      "times": {
+        "europe": [
+          1797451200000,
+          1797454800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Night Raid",
       "map": "Stella Montis",
       "start": 1797451200000,
@@ -5095,6 +5109,20 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1797451200000,
+      "end": 1797454800000,
+      "times": {
+        "europe": [
+          1797451200000,
+          1797454800000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     },
     {
       "condition": "Cold Snap",
@@ -5631,6 +5659,32 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Dam Battlegrounds",
+      "start": 1797469200000,
+      "end": 1797472800000,
+      "times": {
+        "europe": [
+          1797469200000,
+          1797472800000
+        ],
+        "north-america": [
+          1797494400000,
+          1797498000000
+        ],
+        "south-america": [
+          1797490800000,
+          1797494400000
+        ],
+        "asia": [
+          1797451200000,
+          1797454800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Harvester",
       "map": "Dam Battlegrounds",
       "start": 1797469200000,
@@ -6079,6 +6133,66 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Close Scrutiny",
+      "map": "Dam Battlegrounds",
+      "start": 1797483600000,
+      "end": 1797487200000,
+      "times": {
+        "europe": [
+          1797483600000,
+          1797487200000
+        ],
+        "north-america": [
+          1797508800000,
+          1797512400000
+        ],
+        "south-america": [
+          1797505200000,
+          1797508800000
+        ],
+        "asia": [
+          1797465600000,
+          1797469200000
+        ],
+        "oceania": [
+          1797451200000,
+          1797454800000
+        ]
+      },
+      "type": "major",
+      "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1797483600000,
+      "end": 1797487200000,
+      "times": {
+        "europe": [
+          1797483600000,
+          1797487200000
+        ],
+        "north-america": [
+          1797508800000,
+          1797512400000
+        ],
+        "south-america": [
+          1797505200000,
+          1797508800000
+        ],
+        "asia": [
+          1797465600000,
+          1797469200000
+        ],
+        "oceania": [
+          1797451200000,
+          1797454800000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
     }
   ]
 }
