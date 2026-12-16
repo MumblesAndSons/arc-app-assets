@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T12:02:23.545Z",
+  "generatedAt": "2026-12-16T12:32:14.811Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-17T21:00:00.000Z",
+  "horizonEnd": "2026-12-17T23:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-17T21:00:00.000Z",
-    "north-america": "2026-12-18T04:00:00.000Z",
-    "south-america": "2026-12-18T03:00:00.000Z",
-    "asia": "2026-12-17T16:00:00.000Z",
-    "oceania": "2026-12-17T12:00:00.000Z"
+    "europe": "2026-12-17T23:00:00.000Z",
+    "north-america": "2026-12-18T06:00:00.000Z",
+    "south-america": "2026-12-18T05:00:00.000Z",
+    "asia": "2026-12-17T18:00:00.000Z",
+    "oceania": "2026-12-17T14:00:00.000Z"
   },
   "regions": [
     {
@@ -5097,6 +5097,20 @@
       "icon": "snowblind.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1797512400000,
+      "end": 1797516000000,
+      "times": {
+        "europe": [
+          1797512400000,
+          1797516000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Night Raid",
       "map": "Stella Montis",
       "start": 1797512400000,
@@ -5789,6 +5803,32 @@
       "icon": "launch_tower_loot.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Stella Montis",
+      "start": 1797530400000,
+      "end": 1797534000000,
+      "times": {
+        "europe": [
+          1797530400000,
+          1797534000000
+        ],
+        "north-america": [
+          1797555600000,
+          1797559200000
+        ],
+        "south-america": [
+          1797552000000,
+          1797555600000
+        ],
+        "asia": [
+          1797512400000,
+          1797516000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Cold Snap",
       "map": "The Blue Gate",
       "start": 1797530400000,
@@ -5967,6 +6007,36 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1797544800000,
+      "end": 1797548400000,
+      "times": {
+        "europe": [
+          1797544800000,
+          1797548400000
+        ],
+        "north-america": [
+          1797570000000,
+          1797573600000
+        ],
+        "south-america": [
+          1797566400000,
+          1797570000000
+        ],
+        "asia": [
+          1797526800000,
+          1797530400000
+        ],
+        "oceania": [
+          1797512400000,
+          1797516000000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
     }
   ]
 }
