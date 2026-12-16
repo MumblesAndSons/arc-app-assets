@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T02:02:15.042Z",
+  "generatedAt": "2026-12-16T02:17:17.134Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-17T12:00:00.000Z",
+  "horizonEnd": "2026-12-17T13:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-17T12:00:00.000Z",
-    "north-america": "2026-12-17T19:00:00.000Z",
-    "south-america": "2026-12-17T18:00:00.000Z",
-    "asia": "2026-12-17T07:00:00.000Z",
-    "oceania": "2026-12-17T03:00:00.000Z"
+    "europe": "2026-12-17T13:00:00.000Z",
+    "north-america": "2026-12-17T20:00:00.000Z",
+    "south-america": "2026-12-17T19:00:00.000Z",
+    "asia": "2026-12-17T08:00:00.000Z",
+    "oceania": "2026-12-17T04:00:00.000Z"
   },
   "regions": [
     {
@@ -5085,6 +5085,20 @@
       "icon": "ceasefire.png"
     },
     {
+      "condition": "Cold Snap",
+      "map": "The Blue Gate",
+      "start": 1797476400000,
+      "end": 1797480000000,
+      "times": {
+        "europe": [
+          1797476400000,
+          1797480000000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
       "condition": "Harvester",
       "map": "The Blue Gate",
       "start": 1797476400000,
@@ -6113,6 +6127,96 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Buried City",
+      "start": 1797508800000,
+      "end": 1797512400000,
+      "times": {
+        "europe": [
+          1797508800000,
+          1797512400000
+        ],
+        "north-america": [
+          1797534000000,
+          1797537600000
+        ],
+        "south-america": [
+          1797530400000,
+          1797534000000
+        ],
+        "asia": [
+          1797490800000,
+          1797494400000
+        ],
+        "oceania": [
+          1797476400000,
+          1797480000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1797508800000,
+      "end": 1797512400000,
+      "times": {
+        "europe": [
+          1797508800000,
+          1797512400000
+        ],
+        "north-america": [
+          1797534000000,
+          1797537600000
+        ],
+        "south-america": [
+          1797530400000,
+          1797534000000
+        ],
+        "asia": [
+          1797490800000,
+          1797494400000
+        ],
+        "oceania": [
+          1797476400000,
+          1797480000000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Pendola Pass",
+      "start": 1797508800000,
+      "end": 1797512400000,
+      "times": {
+        "europe": [
+          1797508800000,
+          1797512400000
+        ],
+        "north-america": [
+          1797534000000,
+          1797537600000
+        ],
+        "south-america": [
+          1797530400000,
+          1797534000000
+        ],
+        "asia": [
+          1797490800000,
+          1797494400000
+        ],
+        "oceania": [
+          1797476400000,
+          1797480000000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
     }
   ]
 }
