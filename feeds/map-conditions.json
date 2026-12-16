@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:32:16.715Z",
+  "generatedAt": "2026-12-16T00:02:14.287Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-17T10:00:00.000Z",
@@ -130,122 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Matriarch",
-      "map": "Dam Battlegrounds",
-      "start": 1797350400000,
-      "end": 1797354000000,
-      "times": {
-        "europe": [
-          1797350400000,
-          1797354000000
-        ],
-        "north-america": [
-          1797375600000,
-          1797379200000
-        ],
-        "south-america": [
-          1797372000000,
-          1797375600000
-        ],
-        "asia": [
-          1797332400000,
-          1797336000000
-        ],
-        "oceania": [
-          1797318000000,
-          1797321600000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
-      "condition": "Launch Tower Loot",
-      "map": "Spaceport",
-      "start": 1797350400000,
-      "end": 1797354000000,
-      "times": {
-        "europe": [
-          1797350400000,
-          1797354000000
-        ],
-        "north-america": [
-          1797375600000,
-          1797379200000
-        ],
-        "south-america": [
-          1797372000000,
-          1797375600000
-        ],
-        "asia": [
-          1797332400000,
-          1797336000000
-        ],
-        "oceania": [
-          1797318000000,
-          1797321600000
-        ]
-      },
-      "type": "minor",
-      "icon": "launch_tower_loot.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Stella Montis",
-      "start": 1797350400000,
-      "end": 1797354000000,
-      "times": {
-        "europe": [
-          1797350400000,
-          1797354000000
-        ],
-        "north-america": [
-          1797375600000,
-          1797379200000
-        ],
-        "south-america": [
-          1797372000000,
-          1797375600000
-        ],
-        "asia": [
-          1797332400000,
-          1797336000000
-        ],
-        "oceania": [
-          1797318000000,
-          1797321600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Cold Snap",
-      "map": "The Blue Gate",
-      "start": 1797350400000,
-      "end": 1797354000000,
-      "times": {
-        "europe": [
-          1797350400000,
-          1797354000000
-        ],
-        "north-america": [
-          1797375600000,
-          1797379200000
-        ],
-        "south-america": [
-          1797372000000,
-          1797375600000
-        ],
-        "asia": [
-          1797332400000,
-          1797336000000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1105,20 +989,6 @@
       },
       "type": "major",
       "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Pendola Pass",
-      "start": 1797375600000,
-      "end": 1797379200000,
-      "times": {
-        "europe": [
-          1797375600000,
-          1797379200000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
     },
     {
       "condition": "Snowblind",
