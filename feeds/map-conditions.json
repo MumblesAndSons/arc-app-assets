@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T03:02:14.183Z",
+  "generatedAt": "2026-12-16T03:17:15.762Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-17T13:00:00.000Z",
+  "horizonEnd": "2026-12-17T14:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-17T13:00:00.000Z",
-    "north-america": "2026-12-17T20:00:00.000Z",
-    "south-america": "2026-12-17T19:00:00.000Z",
-    "asia": "2026-12-17T08:00:00.000Z",
-    "oceania": "2026-12-17T04:00:00.000Z"
+    "europe": "2026-12-17T14:00:00.000Z",
+    "north-america": "2026-12-17T21:00:00.000Z",
+    "south-america": "2026-12-17T20:00:00.000Z",
+    "asia": "2026-12-17T09:00:00.000Z",
+    "oceania": "2026-12-17T05:00:00.000Z"
   },
   "regions": [
     {
@@ -5025,6 +5025,34 @@
       "icon": "snowblind.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Spaceport",
+      "start": 1797480000000,
+      "end": 1797483600000,
+      "times": {
+        "europe": [
+          1797480000000,
+          1797483600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1797480000000,
+      "end": 1797483600000,
+      "times": {
+        "europe": [
+          1797480000000,
+          1797483600000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
       "condition": "Launch Tower Loot",
       "map": "Spaceport",
       "start": 1797480000000,
@@ -6053,6 +6081,96 @@
       },
       "type": "major",
       "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1797512400000,
+      "end": 1797516000000,
+      "times": {
+        "europe": [
+          1797512400000,
+          1797516000000
+        ],
+        "north-america": [
+          1797537600000,
+          1797541200000
+        ],
+        "south-america": [
+          1797534000000,
+          1797537600000
+        ],
+        "asia": [
+          1797494400000,
+          1797498000000
+        ],
+        "oceania": [
+          1797480000000,
+          1797483600000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1797512400000,
+      "end": 1797516000000,
+      "times": {
+        "europe": [
+          1797512400000,
+          1797516000000
+        ],
+        "north-america": [
+          1797537600000,
+          1797541200000
+        ],
+        "south-america": [
+          1797534000000,
+          1797537600000
+        ],
+        "asia": [
+          1797494400000,
+          1797498000000
+        ],
+        "oceania": [
+          1797480000000,
+          1797483600000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1797512400000,
+      "end": 1797516000000,
+      "times": {
+        "europe": [
+          1797512400000,
+          1797516000000
+        ],
+        "north-america": [
+          1797537600000,
+          1797541200000
+        ],
+        "south-america": [
+          1797534000000,
+          1797537600000
+        ],
+        "asia": [
+          1797494400000,
+          1797498000000
+        ],
+        "oceania": [
+          1797480000000,
+          1797483600000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
     }
   ]
 }
