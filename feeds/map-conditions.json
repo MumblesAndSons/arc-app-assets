@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:32:17.144Z",
+  "generatedAt": "2026-12-16T06:02:17.036Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-17T16:00:00.000Z",
@@ -130,144 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1797372000000,
-      "end": 1797375600000,
-      "times": {
-        "europe": [
-          1797372000000,
-          1797375600000
-        ],
-        "north-america": [
-          1797397200000,
-          1797400800000
-        ],
-        "south-america": [
-          1797393600000,
-          1797397200000
-        ],
-        "asia": [
-          1797354000000,
-          1797357600000
-        ],
-        "oceania": [
-          1797339600000,
-          1797343200000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Riven Tides",
-      "start": 1797372000000,
-      "end": 1797375600000,
-      "times": {
-        "europe": [
-          1797372000000,
-          1797375600000
-        ],
-        "north-america": [
-          1797397200000,
-          1797400800000
-        ],
-        "south-america": [
-          1797393600000,
-          1797397200000
-        ],
-        "asia": [
-          1797354000000,
-          1797357600000
-        ],
-        "oceania": [
-          1797339600000,
-          1797343200000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Spaceport",
-      "start": 1797372000000,
-      "end": 1797375600000,
-      "times": {
-        "europe": [
-          1797372000000,
-          1797375600000
-        ],
-        "north-america": [
-          1797397200000,
-          1797400800000
-        ],
-        "south-america": [
-          1797393600000,
-          1797397200000
-        ],
-        "asia": [
-          1797354000000,
-          1797357600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Spaceport",
-      "start": 1797372000000,
-      "end": 1797375600000,
-      "times": {
-        "europe": [
-          1797372000000,
-          1797375600000
-        ],
-        "north-america": [
-          1797397200000,
-          1797400800000
-        ],
-        "south-america": [
-          1797393600000,
-          1797397200000
-        ],
-        "asia": [
-          1797354000000,
-          1797357600000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
-      "condition": "Locked Gate",
-      "map": "The Blue Gate",
-      "start": 1797372000000,
-      "end": 1797375600000,
-      "times": {
-        "europe": [
-          1797372000000,
-          1797375600000
-        ],
-        "north-america": [
-          1797397200000,
-          1797400800000
-        ],
-        "south-america": [
-          1797393600000,
-          1797397200000
-        ],
-        "asia": [
-          1797354000000,
-          1797357600000
-        ]
-      },
-      "type": "major",
-      "icon": "locked_gate.png"
-    },
     {
       "condition": "Ceasefire",
       "map": "Buried City",
@@ -1213,6 +1075,22 @@
         "europe": [
           1797397200000,
           1797400800000
+        ],
+        "north-america": [
+          1797422400000,
+          1797426000000
+        ],
+        "south-america": [
+          1797418800000,
+          1797422400000
+        ],
+        "asia": [
+          1797379200000,
+          1797382800000
+        ],
+        "oceania": [
+          1797364800000,
+          1797368400000
         ]
       },
       "type": "major",
@@ -1243,20 +1121,6 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Stella Montis",
-      "start": 1797397200000,
-      "end": 1797400800000,
-      "times": {
-        "europe": [
-          1797397200000,
-          1797400800000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
     },
     {
       "condition": "Bird City",
