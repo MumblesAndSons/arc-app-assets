@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:32:17.398Z",
+  "generatedAt": "2026-12-16T15:02:20.946Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-18T01:00:00.000Z",
@@ -130,148 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Cold Snap",
-      "map": "Dam Battlegrounds",
-      "start": 1797404400000,
-      "end": 1797408000000,
-      "times": {
-        "europe": [
-          1797404400000,
-          1797408000000
-        ],
-        "north-america": [
-          1797429600000,
-          1797433200000
-        ],
-        "south-america": [
-          1797426000000,
-          1797429600000
-        ],
-        "asia": [
-          1797386400000,
-          1797390000000
-        ],
-        "oceania": [
-          1797372000000,
-          1797375600000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Dam Battlegrounds",
-      "start": 1797404400000,
-      "end": 1797408000000,
-      "times": {
-        "europe": [
-          1797404400000,
-          1797408000000
-        ],
-        "north-america": [
-          1797429600000,
-          1797433200000
-        ],
-        "south-america": [
-          1797426000000,
-          1797429600000
-        ],
-        "asia": [
-          1797386400000,
-          1797390000000
-        ],
-        "oceania": [
-          1797372000000,
-          1797375600000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
-      "condition": "Snowblind",
-      "map": "Pendola Pass",
-      "start": 1797404400000,
-      "end": 1797408000000,
-      "times": {
-        "europe": [
-          1797404400000,
-          1797408000000
-        ],
-        "north-america": [
-          1797429600000,
-          1797433200000
-        ],
-        "south-america": [
-          1797426000000,
-          1797429600000
-        ],
-        "asia": [
-          1797386400000,
-          1797390000000
-        ],
-        "oceania": [
-          1797372000000,
-          1797375600000
-        ]
-      },
-      "type": "major",
-      "icon": "snowblind.png"
-    },
-    {
-      "condition": "Prospecting Probes",
-      "map": "Riven Tides",
-      "start": 1797404400000,
-      "end": 1797408000000,
-      "times": {
-        "europe": [
-          1797404400000,
-          1797408000000
-        ],
-        "north-america": [
-          1797429600000,
-          1797433200000
-        ],
-        "south-america": [
-          1797426000000,
-          1797429600000
-        ],
-        "asia": [
-          1797386400000,
-          1797390000000
-        ]
-      },
-      "type": "minor",
-      "icon": "prospecting_probes.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Spaceport",
-      "start": 1797404400000,
-      "end": 1797408000000,
-      "times": {
-        "europe": [
-          1797404400000,
-          1797408000000
-        ],
-        "north-america": [
-          1797429600000,
-          1797433200000
-        ],
-        "south-america": [
-          1797426000000,
-          1797429600000
-        ],
-        "asia": [
-          1797386400000,
-          1797390000000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1141,20 +999,6 @@
       "icon": "night_raid.png"
     },
     {
-      "condition": "Ceasefire",
-      "map": "Dam Battlegrounds",
-      "start": 1797429600000,
-      "end": 1797433200000,
-      "times": {
-        "europe": [
-          1797429600000,
-          1797433200000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
       "condition": "Close Scrutiny",
       "map": "Dam Battlegrounds",
       "start": 1797429600000,
@@ -1213,20 +1057,6 @@
       },
       "type": "minor",
       "icon": "harvester.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Stella Montis",
-      "start": 1797429600000,
-      "end": 1797433200000,
-      "times": {
-        "europe": [
-          1797429600000,
-          1797433200000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
     },
     {
       "condition": "Ceasefire",
