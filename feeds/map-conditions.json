@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T14:02:22.387Z",
+  "generatedAt": "2026-12-16T14:32:17.398Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-18T00:00:00.000Z",
+  "horizonEnd": "2026-12-18T01:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-18T00:00:00.000Z",
-    "north-america": "2026-12-18T07:00:00.000Z",
-    "south-america": "2026-12-18T06:00:00.000Z",
-    "asia": "2026-12-17T19:00:00.000Z",
-    "oceania": "2026-12-17T15:00:00.000Z"
+    "europe": "2026-12-18T01:00:00.000Z",
+    "north-america": "2026-12-18T08:00:00.000Z",
+    "south-america": "2026-12-18T07:00:00.000Z",
+    "asia": "2026-12-17T20:00:00.000Z",
+    "oceania": "2026-12-17T16:00:00.000Z"
   },
   "regions": [
     {
@@ -5118,6 +5118,20 @@
     },
     {
       "condition": "Ceasefire",
+      "map": "Pendola Pass",
+      "start": 1797519600000,
+      "end": 1797523200000,
+      "times": {
+        "europe": [
+          1797519600000,
+          1797523200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Ceasefire",
       "map": "The Blue Gate",
       "start": 1797519600000,
       "end": 1797523200000,
@@ -5145,6 +5159,20 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1797519600000,
+      "end": 1797523200000,
+      "times": {
+        "europe": [
+          1797519600000,
+          1797523200000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     },
     {
       "condition": "Electromagnetic Storm",
@@ -5693,6 +5721,58 @@
       "icon": "harvester.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Spaceport",
+      "start": 1797537600000,
+      "end": 1797541200000,
+      "times": {
+        "europe": [
+          1797537600000,
+          1797541200000
+        ],
+        "north-america": [
+          1797562800000,
+          1797566400000
+        ],
+        "south-america": [
+          1797559200000,
+          1797562800000
+        ],
+        "asia": [
+          1797519600000,
+          1797523200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Launch Tower Loot",
+      "map": "Spaceport",
+      "start": 1797537600000,
+      "end": 1797541200000,
+      "times": {
+        "europe": [
+          1797537600000,
+          1797541200000
+        ],
+        "north-america": [
+          1797562800000,
+          1797566400000
+        ],
+        "south-america": [
+          1797559200000,
+          1797562800000
+        ],
+        "asia": [
+          1797519600000,
+          1797523200000
+        ]
+      },
+      "type": "minor",
+      "icon": "launch_tower_loot.png"
+    },
+    {
       "condition": "ARC Frigate",
       "map": "The Blue Gate",
       "start": 1797537600000,
@@ -5871,6 +5951,66 @@
       },
       "type": "major",
       "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Riven Tides",
+      "start": 1797552000000,
+      "end": 1797555600000,
+      "times": {
+        "europe": [
+          1797552000000,
+          1797555600000
+        ],
+        "north-america": [
+          1797577200000,
+          1797580800000
+        ],
+        "south-america": [
+          1797573600000,
+          1797577200000
+        ],
+        "asia": [
+          1797534000000,
+          1797537600000
+        ],
+        "oceania": [
+          1797519600000,
+          1797523200000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Locked Gate",
+      "map": "The Blue Gate",
+      "start": 1797552000000,
+      "end": 1797555600000,
+      "times": {
+        "europe": [
+          1797552000000,
+          1797555600000
+        ],
+        "north-america": [
+          1797577200000,
+          1797580800000
+        ],
+        "south-america": [
+          1797573600000,
+          1797577200000
+        ],
+        "asia": [
+          1797534000000,
+          1797537600000
+        ],
+        "oceania": [
+          1797519600000,
+          1797523200000
+        ]
+      },
+      "type": "major",
+      "icon": "locked_gate.png"
     }
   ]
 }
