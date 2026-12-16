@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T08:02:19.205Z",
+  "generatedAt": "2026-12-16T08:32:19.662Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-17T18:00:00.000Z",
+  "horizonEnd": "2026-12-17T19:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-17T18:00:00.000Z",
-    "north-america": "2026-12-18T01:00:00.000Z",
-    "south-america": "2026-12-18T00:00:00.000Z",
-    "asia": "2026-12-17T13:00:00.000Z",
-    "oceania": "2026-12-17T09:00:00.000Z"
+    "europe": "2026-12-17T19:00:00.000Z",
+    "north-america": "2026-12-18T02:00:00.000Z",
+    "south-america": "2026-12-18T01:00:00.000Z",
+    "asia": "2026-12-17T14:00:00.000Z",
+    "oceania": "2026-12-17T10:00:00.000Z"
   },
   "regions": [
     {
@@ -5073,22 +5073,6 @@
         "europe": [
           1797498000000,
           1797501600000
-        ],
-        "north-america": [
-          1797523200000,
-          1797526800000
-        ],
-        "south-america": [
-          1797519600000,
-          1797523200000
-        ],
-        "asia": [
-          1797480000000,
-          1797483600000
-        ],
-        "oceania": [
-          1797465600000,
-          1797469200000
         ]
       },
       "type": "major",
@@ -5723,6 +5707,32 @@
       "icon": "harvester.png"
     },
     {
+      "condition": "Cold Snap",
+      "map": "Buried City",
+      "start": 1797516000000,
+      "end": 1797519600000,
+      "times": {
+        "europe": [
+          1797516000000,
+          1797519600000
+        ],
+        "north-america": [
+          1797541200000,
+          1797544800000
+        ],
+        "south-america": [
+          1797537600000,
+          1797541200000
+        ],
+        "asia": [
+          1797498000000,
+          1797501600000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
       "condition": "ARC Frigate",
       "map": "Dam Battlegrounds",
       "start": 1797516000000,
@@ -5781,6 +5791,32 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1797516000000,
+      "end": 1797519600000,
+      "times": {
+        "europe": [
+          1797516000000,
+          1797519600000
+        ],
+        "north-america": [
+          1797541200000,
+          1797544800000
+        ],
+        "south-america": [
+          1797537600000,
+          1797541200000
+        ],
+        "asia": [
+          1797498000000,
+          1797501600000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     },
     {
       "condition": "Bird City",
@@ -6141,6 +6177,96 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1797530400000,
+      "end": 1797534000000,
+      "times": {
+        "europe": [
+          1797530400000,
+          1797534000000
+        ],
+        "north-america": [
+          1797555600000,
+          1797559200000
+        ],
+        "south-america": [
+          1797552000000,
+          1797555600000
+        ],
+        "asia": [
+          1797512400000,
+          1797516000000
+        ],
+        "oceania": [
+          1797498000000,
+          1797501600000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Launch Tower Loot",
+      "map": "Spaceport",
+      "start": 1797530400000,
+      "end": 1797534000000,
+      "times": {
+        "europe": [
+          1797530400000,
+          1797534000000
+        ],
+        "north-america": [
+          1797555600000,
+          1797559200000
+        ],
+        "south-america": [
+          1797552000000,
+          1797555600000
+        ],
+        "asia": [
+          1797512400000,
+          1797516000000
+        ],
+        "oceania": [
+          1797498000000,
+          1797501600000
+        ]
+      },
+      "type": "minor",
+      "icon": "launch_tower_loot.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "The Blue Gate",
+      "start": 1797530400000,
+      "end": 1797534000000,
+      "times": {
+        "europe": [
+          1797530400000,
+          1797534000000
+        ],
+        "north-america": [
+          1797555600000,
+          1797559200000
+        ],
+        "south-america": [
+          1797552000000,
+          1797555600000
+        ],
+        "asia": [
+          1797512400000,
+          1797516000000
+        ],
+        "oceania": [
+          1797498000000,
+          1797501600000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
     }
   ]
 }
