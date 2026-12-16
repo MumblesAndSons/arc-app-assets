@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:17:21.899Z",
+  "generatedAt": "2026-12-16T16:02:21.886Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-18T02:00:00.000Z",
@@ -130,118 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1797408000000,
-      "end": 1797411600000,
-      "times": {
-        "europe": [
-          1797408000000,
-          1797411600000
-        ],
-        "north-america": [
-          1797433200000,
-          1797436800000
-        ],
-        "south-america": [
-          1797429600000,
-          1797433200000
-        ],
-        "asia": [
-          1797390000000,
-          1797393600000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Dam Battlegrounds",
-      "start": 1797408000000,
-      "end": 1797411600000,
-      "times": {
-        "europe": [
-          1797408000000,
-          1797411600000
-        ],
-        "north-america": [
-          1797433200000,
-          1797436800000
-        ],
-        "south-america": [
-          1797429600000,
-          1797433200000
-        ],
-        "asia": [
-          1797390000000,
-          1797393600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Dam Battlegrounds",
-      "start": 1797408000000,
-      "end": 1797411600000,
-      "times": {
-        "europe": [
-          1797408000000,
-          1797411600000
-        ],
-        "north-america": [
-          1797433200000,
-          1797436800000
-        ],
-        "south-america": [
-          1797429600000,
-          1797433200000
-        ],
-        "asia": [
-          1797390000000,
-          1797393600000
-        ],
-        "oceania": [
-          1797375600000,
-          1797379200000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Stella Montis",
-      "start": 1797408000000,
-      "end": 1797411600000,
-      "times": {
-        "europe": [
-          1797408000000,
-          1797411600000
-        ],
-        "north-america": [
-          1797433200000,
-          1797436800000
-        ],
-        "south-america": [
-          1797429600000,
-          1797433200000
-        ],
-        "asia": [
-          1797390000000,
-          1797393600000
-        ],
-        "oceania": [
-          1797375600000,
-          1797379200000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
     {
       "condition": "ARC Frigate",
       "map": "Buried City",
@@ -1115,20 +1003,6 @@
       "icon": "electromagnetic_storm.png"
     },
     {
-      "condition": "Matriarch",
-      "map": "Dam Battlegrounds",
-      "start": 1797433200000,
-      "end": 1797436800000,
-      "times": {
-        "europe": [
-          1797433200000,
-          1797436800000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
       "condition": "Ceasefire",
       "map": "Pendola Pass",
       "start": 1797433200000,
@@ -1153,20 +1027,6 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1797433200000,
-      "end": 1797436800000,
-      "times": {
-        "europe": [
-          1797433200000,
-          1797436800000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Prospecting Probes",
@@ -1223,20 +1083,6 @@
       },
       "type": "major",
       "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "The Blue Gate",
-      "start": 1797433200000,
-      "end": 1797436800000,
-      "times": {
-        "europe": [
-          1797433200000,
-          1797436800000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
     },
     {
       "condition": "Matriarch",
