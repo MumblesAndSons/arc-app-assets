@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T23:02:16.359Z",
+  "generatedAt": "2026-12-17T23:45:03.677Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-19T09:00:00.000Z",
+  "horizonEnd": "2026-12-19T10:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-19T09:00:00.000Z",
-    "north-america": "2026-12-19T16:00:00.000Z",
-    "south-america": "2026-12-19T15:00:00.000Z",
-    "asia": "2026-12-19T04:00:00.000Z",
-    "oceania": "2026-12-19T00:00:00.000Z"
+    "europe": "2026-12-19T10:00:00.000Z",
+    "north-america": "2026-12-19T17:00:00.000Z",
+    "south-america": "2026-12-19T16:00:00.000Z",
+    "asia": "2026-12-19T05:00:00.000Z",
+    "oceania": "2026-12-19T01:00:00.000Z"
   },
   "regions": [
     {
@@ -4836,6 +4836,34 @@
     },
     {
       "condition": "Ceasefire",
+      "map": "Pendola Pass",
+      "start": 1797638400000,
+      "end": 1797642000000,
+      "times": {
+        "europe": [
+          1797638400000,
+          1797642000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797638400000,
+      "end": 1797642000000,
+      "times": {
+        "europe": [
+          1797638400000,
+          1797642000000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
+      "condition": "Ceasefire",
       "map": "Riven Tides",
       "start": 1797638400000,
       "end": 1797642000000,
@@ -5475,6 +5503,32 @@
       "icon": "uncovered_caches.png"
     },
     {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1797656400000,
+      "end": 1797660000000,
+      "times": {
+        "europe": [
+          1797656400000,
+          1797660000000
+        ],
+        "north-america": [
+          1797681600000,
+          1797685200000
+        ],
+        "south-america": [
+          1797678000000,
+          1797681600000
+        ],
+        "asia": [
+          1797638400000,
+          1797642000000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
       "condition": "Night Raid",
       "map": "Dam Battlegrounds",
       "start": 1797656400000,
@@ -5533,6 +5587,32 @@
       },
       "type": "major",
       "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Spaceport",
+      "start": 1797656400000,
+      "end": 1797660000000,
+      "times": {
+        "europe": [
+          1797656400000,
+          1797660000000
+        ],
+        "north-america": [
+          1797681600000,
+          1797685200000
+        ],
+        "south-america": [
+          1797678000000,
+          1797681600000
+        ],
+        "asia": [
+          1797638400000,
+          1797642000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
     },
     {
       "condition": "Harvester",
@@ -5923,6 +6003,126 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1797670800000,
+      "end": 1797674400000,
+      "times": {
+        "europe": [
+          1797670800000,
+          1797674400000
+        ],
+        "north-america": [
+          1797696000000,
+          1797699600000
+        ],
+        "south-america": [
+          1797692400000,
+          1797696000000
+        ],
+        "asia": [
+          1797652800000,
+          1797656400000
+        ],
+        "oceania": [
+          1797638400000,
+          1797642000000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Buried City",
+      "start": 1797670800000,
+      "end": 1797674400000,
+      "times": {
+        "europe": [
+          1797670800000,
+          1797674400000
+        ],
+        "north-america": [
+          1797696000000,
+          1797699600000
+        ],
+        "south-america": [
+          1797692400000,
+          1797696000000
+        ],
+        "asia": [
+          1797652800000,
+          1797656400000
+        ],
+        "oceania": [
+          1797638400000,
+          1797642000000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Hurricane",
+      "map": "Dam Battlegrounds",
+      "start": 1797670800000,
+      "end": 1797674400000,
+      "times": {
+        "europe": [
+          1797670800000,
+          1797674400000
+        ],
+        "north-america": [
+          1797696000000,
+          1797699600000
+        ],
+        "south-america": [
+          1797692400000,
+          1797696000000
+        ],
+        "asia": [
+          1797652800000,
+          1797656400000
+        ],
+        "oceania": [
+          1797638400000,
+          1797642000000
+        ]
+      },
+      "type": "major",
+      "icon": "hurricane.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1797670800000,
+      "end": 1797674400000,
+      "times": {
+        "europe": [
+          1797670800000,
+          1797674400000
+        ],
+        "north-america": [
+          1797696000000,
+          1797699600000
+        ],
+        "south-america": [
+          1797692400000,
+          1797696000000
+        ],
+        "asia": [
+          1797652800000,
+          1797656400000
+        ],
+        "oceania": [
+          1797638400000,
+          1797642000000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     }
   ]
 }
