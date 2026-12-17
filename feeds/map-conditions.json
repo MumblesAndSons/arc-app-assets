@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:17:16.072Z",
+  "generatedAt": "2026-12-17T02:02:15.669Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-18T12:00:00.000Z",
@@ -130,152 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1797444000000,
-      "end": 1797447600000,
-      "times": {
-        "europe": [
-          1797444000000,
-          1797447600000
-        ],
-        "north-america": [
-          1797469200000,
-          1797472800000
-        ],
-        "south-america": [
-          1797465600000,
-          1797469200000
-        ],
-        "asia": [
-          1797426000000,
-          1797429600000
-        ],
-        "oceania": [
-          1797411600000,
-          1797415200000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Dam Battlegrounds",
-      "start": 1797444000000,
-      "end": 1797447600000,
-      "times": {
-        "europe": [
-          1797444000000,
-          1797447600000
-        ],
-        "north-america": [
-          1797469200000,
-          1797472800000
-        ],
-        "south-america": [
-          1797465600000,
-          1797469200000
-        ],
-        "asia": [
-          1797426000000,
-          1797429600000
-        ],
-        "oceania": [
-          1797411600000,
-          1797415200000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Riven Tides",
-      "start": 1797444000000,
-      "end": 1797447600000,
-      "times": {
-        "europe": [
-          1797444000000,
-          1797447600000
-        ],
-        "north-america": [
-          1797469200000,
-          1797472800000
-        ],
-        "south-america": [
-          1797465600000,
-          1797469200000
-        ],
-        "asia": [
-          1797426000000,
-          1797429600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Hidden Bunker",
-      "map": "Spaceport",
-      "start": 1797444000000,
-      "end": 1797447600000,
-      "times": {
-        "europe": [
-          1797444000000,
-          1797447600000
-        ],
-        "north-america": [
-          1797469200000,
-          1797472800000
-        ],
-        "south-america": [
-          1797465600000,
-          1797469200000
-        ],
-        "asia": [
-          1797426000000,
-          1797429600000
-        ],
-        "oceania": [
-          1797411600000,
-          1797415200000
-        ]
-      },
-      "type": "major",
-      "icon": "hidden_bunker.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "The Blue Gate",
-      "start": 1797444000000,
-      "end": 1797447600000,
-      "times": {
-        "europe": [
-          1797444000000,
-          1797447600000
-        ],
-        "north-america": [
-          1797469200000,
-          1797472800000
-        ],
-        "south-america": [
-          1797465600000,
-          1797469200000
-        ],
-        "asia": [
-          1797426000000,
-          1797429600000
-        ],
-        "oceania": [
-          1797411600000,
-          1797415200000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
     {
       "condition": "Ceasefire",
       "map": "Spaceport",
@@ -1073,20 +927,6 @@
       "icon": "bird_city.png"
     },
     {
-      "condition": "Uncovered Caches",
-      "map": "Buried City",
-      "start": 1797469200000,
-      "end": 1797472800000,
-      "times": {
-        "europe": [
-          1797469200000,
-          1797472800000
-        ]
-      },
-      "type": "minor",
-      "icon": "uncovered_caches.png"
-    },
-    {
       "condition": "Ceasefire",
       "map": "Dam Battlegrounds",
       "start": 1797469200000,
@@ -1141,20 +981,6 @@
       },
       "type": "minor",
       "icon": "harvester.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Dam Battlegrounds",
-      "start": 1797469200000,
-      "end": 1797472800000,
-      "times": {
-        "europe": [
-          1797469200000,
-          1797472800000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
     },
     {
       "condition": "Night Raid",
