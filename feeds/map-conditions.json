@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:32:15.097Z",
+  "generatedAt": "2026-12-17T06:02:13.887Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-18T16:00:00.000Z",
@@ -130,118 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Cold Snap",
-      "map": "Buried City",
-      "start": 1797458400000,
-      "end": 1797462000000,
-      "times": {
-        "europe": [
-          1797458400000,
-          1797462000000
-        ],
-        "north-america": [
-          1797483600000,
-          1797487200000
-        ],
-        "south-america": [
-          1797480000000,
-          1797483600000
-        ],
-        "asia": [
-          1797440400000,
-          1797444000000
-        ],
-        "oceania": [
-          1797426000000,
-          1797429600000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Dam Battlegrounds",
-      "start": 1797458400000,
-      "end": 1797462000000,
-      "times": {
-        "europe": [
-          1797458400000,
-          1797462000000
-        ],
-        "north-america": [
-          1797483600000,
-          1797487200000
-        ],
-        "south-america": [
-          1797480000000,
-          1797483600000
-        ],
-        "asia": [
-          1797440400000,
-          1797444000000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Riven Tides",
-      "start": 1797458400000,
-      "end": 1797462000000,
-      "times": {
-        "europe": [
-          1797458400000,
-          1797462000000
-        ],
-        "north-america": [
-          1797483600000,
-          1797487200000
-        ],
-        "south-america": [
-          1797480000000,
-          1797483600000
-        ],
-        "asia": [
-          1797440400000,
-          1797444000000
-        ],
-        "oceania": [
-          1797426000000,
-          1797429600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Close Scrutiny",
-      "map": "Spaceport",
-      "start": 1797458400000,
-      "end": 1797462000000,
-      "times": {
-        "europe": [
-          1797458400000,
-          1797462000000
-        ],
-        "north-america": [
-          1797483600000,
-          1797487200000
-        ],
-        "south-america": [
-          1797480000000,
-          1797483600000
-        ],
-        "asia": [
-          1797440400000,
-          1797444000000
-        ]
-      },
-      "type": "major",
-      "icon": "close_scrutiny.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1247,34 +1135,6 @@
       },
       "type": "major",
       "icon": "night_raid.png"
-    },
-    {
-      "condition": "Cold Snap",
-      "map": "The Blue Gate",
-      "start": 1797483600000,
-      "end": 1797487200000,
-      "times": {
-        "europe": [
-          1797483600000,
-          1797487200000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "The Blue Gate",
-      "start": 1797483600000,
-      "end": 1797487200000,
-      "times": {
-        "europe": [
-          1797483600000,
-          1797487200000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
     },
     {
       "condition": "Electromagnetic Storm",
