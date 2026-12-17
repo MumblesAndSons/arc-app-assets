@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T03:02:13.172Z",
+  "generatedAt": "2026-12-17T03:17:17.721Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-18T13:00:00.000Z",
+  "horizonEnd": "2026-12-18T14:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-18T13:00:00.000Z",
-    "north-america": "2026-12-18T20:00:00.000Z",
-    "south-america": "2026-12-18T19:00:00.000Z",
-    "asia": "2026-12-18T08:00:00.000Z",
-    "oceania": "2026-12-18T04:00:00.000Z"
+    "europe": "2026-12-18T14:00:00.000Z",
+    "north-america": "2026-12-18T21:00:00.000Z",
+    "south-america": "2026-12-18T20:00:00.000Z",
+    "asia": "2026-12-18T09:00:00.000Z",
+    "oceania": "2026-12-18T05:00:00.000Z"
   },
   "regions": [
     {
@@ -5795,6 +5795,32 @@
       "icon": "snowblind.png"
     },
     {
+      "condition": "Prospecting Probes",
+      "map": "Riven Tides",
+      "start": 1797584400000,
+      "end": 1797588000000,
+      "times": {
+        "europe": [
+          1797584400000,
+          1797588000000
+        ],
+        "north-america": [
+          1797609600000,
+          1797613200000
+        ],
+        "south-america": [
+          1797606000000,
+          1797609600000
+        ],
+        "asia": [
+          1797566400000,
+          1797570000000
+        ]
+      },
+      "type": "minor",
+      "icon": "prospecting_probes.png"
+    },
+    {
       "condition": "Ceasefire",
       "map": "Spaceport",
       "start": 1797584400000,
@@ -6063,6 +6089,156 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Buried City",
+      "start": 1797598800000,
+      "end": 1797602400000,
+      "times": {
+        "europe": [
+          1797598800000,
+          1797602400000
+        ],
+        "north-america": [
+          1797624000000,
+          1797627600000
+        ],
+        "south-america": [
+          1797620400000,
+          1797624000000
+        ],
+        "asia": [
+          1797580800000,
+          1797584400000
+        ],
+        "oceania": [
+          1797566400000,
+          1797570000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1797598800000,
+      "end": 1797602400000,
+      "times": {
+        "europe": [
+          1797598800000,
+          1797602400000
+        ],
+        "north-america": [
+          1797624000000,
+          1797627600000
+        ],
+        "south-america": [
+          1797620400000,
+          1797624000000
+        ],
+        "asia": [
+          1797580800000,
+          1797584400000
+        ],
+        "oceania": [
+          1797566400000,
+          1797570000000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Pendola Pass",
+      "start": 1797598800000,
+      "end": 1797602400000,
+      "times": {
+        "europe": [
+          1797598800000,
+          1797602400000
+        ],
+        "north-america": [
+          1797624000000,
+          1797627600000
+        ],
+        "south-america": [
+          1797620400000,
+          1797624000000
+        ],
+        "asia": [
+          1797580800000,
+          1797584400000
+        ],
+        "oceania": [
+          1797566400000,
+          1797570000000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Spaceport",
+      "start": 1797598800000,
+      "end": 1797602400000,
+      "times": {
+        "europe": [
+          1797598800000,
+          1797602400000
+        ],
+        "north-america": [
+          1797624000000,
+          1797627600000
+        ],
+        "south-america": [
+          1797620400000,
+          1797624000000
+        ],
+        "asia": [
+          1797580800000,
+          1797584400000
+        ],
+        "oceania": [
+          1797566400000,
+          1797570000000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Launch Tower Loot",
+      "map": "Spaceport",
+      "start": 1797598800000,
+      "end": 1797602400000,
+      "times": {
+        "europe": [
+          1797598800000,
+          1797602400000
+        ],
+        "north-america": [
+          1797624000000,
+          1797627600000
+        ],
+        "south-america": [
+          1797620400000,
+          1797624000000
+        ],
+        "asia": [
+          1797580800000,
+          1797584400000
+        ],
+        "oceania": [
+          1797566400000,
+          1797570000000
+        ]
+      },
+      "type": "minor",
+      "icon": "launch_tower_loot.png"
     }
   ]
 }
