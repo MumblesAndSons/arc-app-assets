@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T22:02:37.074Z",
+  "generatedAt": "2026-12-17T22:32:19.433Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-19T08:00:00.000Z",
+  "horizonEnd": "2026-12-19T09:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-19T08:00:00.000Z",
-    "north-america": "2026-12-19T15:00:00.000Z",
-    "south-america": "2026-12-19T14:00:00.000Z",
-    "asia": "2026-12-19T03:00:00.000Z",
-    "oceania": "2026-12-18T23:00:00.000Z"
+    "europe": "2026-12-19T09:00:00.000Z",
+    "north-america": "2026-12-19T16:00:00.000Z",
+    "south-america": "2026-12-19T15:00:00.000Z",
+    "asia": "2026-12-19T04:00:00.000Z",
+    "oceania": "2026-12-19T00:00:00.000Z"
   },
   "regions": [
     {
@@ -4897,6 +4897,20 @@
       "icon": "harvester.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797634800000,
+      "end": 1797638400000,
+      "times": {
+        "europe": [
+          1797634800000,
+          1797638400000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Snowblind",
       "map": "Pendola Pass",
       "start": 1797634800000,
@@ -5981,6 +5995,126 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "Electromagnetic Storm",
+      "map": "Dam Battlegrounds",
+      "start": 1797667200000,
+      "end": 1797670800000,
+      "times": {
+        "europe": [
+          1797667200000,
+          1797670800000
+        ],
+        "north-america": [
+          1797692400000,
+          1797696000000
+        ],
+        "south-america": [
+          1797688800000,
+          1797692400000
+        ],
+        "asia": [
+          1797649200000,
+          1797652800000
+        ],
+        "oceania": [
+          1797634800000,
+          1797638400000
+        ]
+      },
+      "type": "major",
+      "icon": "electromagnetic_storm.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1797667200000,
+      "end": 1797670800000,
+      "times": {
+        "europe": [
+          1797667200000,
+          1797670800000
+        ],
+        "north-america": [
+          1797692400000,
+          1797696000000
+        ],
+        "south-america": [
+          1797688800000,
+          1797692400000
+        ],
+        "asia": [
+          1797649200000,
+          1797652800000
+        ],
+        "oceania": [
+          1797634800000,
+          1797638400000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1797667200000,
+      "end": 1797670800000,
+      "times": {
+        "europe": [
+          1797667200000,
+          1797670800000
+        ],
+        "north-america": [
+          1797692400000,
+          1797696000000
+        ],
+        "south-america": [
+          1797688800000,
+          1797692400000
+        ],
+        "asia": [
+          1797649200000,
+          1797652800000
+        ],
+        "oceania": [
+          1797634800000,
+          1797638400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1797667200000,
+      "end": 1797670800000,
+      "times": {
+        "europe": [
+          1797667200000,
+          1797670800000
+        ],
+        "north-america": [
+          1797692400000,
+          1797696000000
+        ],
+        "south-america": [
+          1797688800000,
+          1797692400000
+        ],
+        "asia": [
+          1797649200000,
+          1797652800000
+        ],
+        "oceania": [
+          1797634800000,
+          1797638400000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
