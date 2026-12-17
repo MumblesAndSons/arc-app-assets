@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:32:16.208Z",
+  "generatedAt": "2026-12-17T05:02:11.978Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-18T15:00:00.000Z",
@@ -130,114 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Cold Snap",
-      "map": "Buried City",
-      "start": 1797454800000,
-      "end": 1797458400000,
-      "times": {
-        "europe": [
-          1797454800000,
-          1797458400000
-        ],
-        "north-america": [
-          1797480000000,
-          1797483600000
-        ],
-        "south-america": [
-          1797476400000,
-          1797480000000
-        ],
-        "asia": [
-          1797436800000,
-          1797440400000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Dam Battlegrounds",
-      "start": 1797454800000,
-      "end": 1797458400000,
-      "times": {
-        "europe": [
-          1797454800000,
-          1797458400000
-        ],
-        "north-america": [
-          1797480000000,
-          1797483600000
-        ],
-        "south-america": [
-          1797476400000,
-          1797480000000
-        ],
-        "asia": [
-          1797436800000,
-          1797440400000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Riven Tides",
-      "start": 1797454800000,
-      "end": 1797458400000,
-      "times": {
-        "europe": [
-          1797454800000,
-          1797458400000
-        ],
-        "north-america": [
-          1797480000000,
-          1797483600000
-        ],
-        "south-america": [
-          1797476400000,
-          1797480000000
-        ],
-        "asia": [
-          1797436800000,
-          1797440400000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Close Scrutiny",
-      "map": "Spaceport",
-      "start": 1797454800000,
-      "end": 1797458400000,
-      "times": {
-        "europe": [
-          1797454800000,
-          1797458400000
-        ],
-        "north-america": [
-          1797480000000,
-          1797483600000
-        ],
-        "south-america": [
-          1797476400000,
-          1797480000000
-        ],
-        "asia": [
-          1797436800000,
-          1797440400000
-        ],
-        "oceania": [
-          1797422400000,
-          1797426000000
-        ]
-      },
-      "type": "major",
-      "icon": "close_scrutiny.png"
-    },
     {
       "condition": "Cold Snap",
       "map": "Buried City",
@@ -1131,34 +1023,6 @@
       },
       "type": "major",
       "icon": "snowblind.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Spaceport",
-      "start": 1797480000000,
-      "end": 1797483600000,
-      "times": {
-        "europe": [
-          1797480000000,
-          1797483600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Spaceport",
-      "start": 1797480000000,
-      "end": 1797483600000,
-      "times": {
-        "europe": [
-          1797480000000,
-          1797483600000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
     },
     {
       "condition": "Launch Tower Loot",
