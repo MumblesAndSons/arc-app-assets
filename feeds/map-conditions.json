@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T04:02:17.284Z",
+  "generatedAt": "2026-12-17T04:32:16.208Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-18T14:00:00.000Z",
+  "horizonEnd": "2026-12-18T15:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-18T14:00:00.000Z",
-    "north-america": "2026-12-18T21:00:00.000Z",
-    "south-america": "2026-12-18T20:00:00.000Z",
-    "asia": "2026-12-18T09:00:00.000Z",
-    "oceania": "2026-12-18T05:00:00.000Z"
+    "europe": "2026-12-18T15:00:00.000Z",
+    "north-america": "2026-12-18T22:00:00.000Z",
+    "south-america": "2026-12-18T21:00:00.000Z",
+    "asia": "2026-12-18T10:00:00.000Z",
+    "oceania": "2026-12-18T06:00:00.000Z"
   },
   "regions": [
     {
@@ -5717,6 +5717,32 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Dam Battlegrounds",
+      "start": 1797588000000,
+      "end": 1797591600000,
+      "times": {
+        "europe": [
+          1797588000000,
+          1797591600000
+        ],
+        "north-america": [
+          1797613200000,
+          1797616800000
+        ],
+        "south-america": [
+          1797609600000,
+          1797613200000
+        ],
+        "asia": [
+          1797570000000,
+          1797573600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Harvester",
       "map": "Dam Battlegrounds",
       "start": 1797588000000,
@@ -6075,6 +6101,126 @@
       },
       "type": "minor",
       "icon": "launch_tower_loot.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1797602400000,
+      "end": 1797606000000,
+      "times": {
+        "europe": [
+          1797602400000,
+          1797606000000
+        ],
+        "north-america": [
+          1797627600000,
+          1797631200000
+        ],
+        "south-america": [
+          1797624000000,
+          1797627600000
+        ],
+        "asia": [
+          1797584400000,
+          1797588000000
+        ],
+        "oceania": [
+          1797570000000,
+          1797573600000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1797602400000,
+      "end": 1797606000000,
+      "times": {
+        "europe": [
+          1797602400000,
+          1797606000000
+        ],
+        "north-america": [
+          1797627600000,
+          1797631200000
+        ],
+        "south-america": [
+          1797624000000,
+          1797627600000
+        ],
+        "asia": [
+          1797584400000,
+          1797588000000
+        ],
+        "oceania": [
+          1797570000000,
+          1797573600000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "The Blue Gate",
+      "start": 1797602400000,
+      "end": 1797606000000,
+      "times": {
+        "europe": [
+          1797602400000,
+          1797606000000
+        ],
+        "north-america": [
+          1797627600000,
+          1797631200000
+        ],
+        "south-america": [
+          1797624000000,
+          1797627600000
+        ],
+        "asia": [
+          1797584400000,
+          1797588000000
+        ],
+        "oceania": [
+          1797570000000,
+          1797573600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1797602400000,
+      "end": 1797606000000,
+      "times": {
+        "europe": [
+          1797602400000,
+          1797606000000
+        ],
+        "north-america": [
+          1797627600000,
+          1797631200000
+        ],
+        "south-america": [
+          1797624000000,
+          1797627600000
+        ],
+        "asia": [
+          1797584400000,
+          1797588000000
+        ],
+        "oceania": [
+          1797570000000,
+          1797573600000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     }
   ]
 }
