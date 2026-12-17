@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T19:02:24.575Z",
+  "generatedAt": "2026-12-17T19:32:14.296Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-19T05:00:00.000Z",
+  "horizonEnd": "2026-12-19T06:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-19T05:00:00.000Z",
-    "north-america": "2026-12-19T12:00:00.000Z",
-    "south-america": "2026-12-19T11:00:00.000Z",
-    "asia": "2026-12-19T00:00:00.000Z",
-    "oceania": "2026-12-18T20:00:00.000Z"
+    "europe": "2026-12-19T06:00:00.000Z",
+    "north-america": "2026-12-19T13:00:00.000Z",
+    "south-america": "2026-12-19T12:00:00.000Z",
+    "asia": "2026-12-19T01:00:00.000Z",
+    "oceania": "2026-12-18T21:00:00.000Z"
   },
   "regions": [
     {
@@ -4983,6 +4983,20 @@
       "icon": "hidden_bunker.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "The Blue Gate",
+      "start": 1797624000000,
+      "end": 1797627600000,
+      "times": {
+        "europe": [
+          1797624000000,
+          1797627600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Harvester",
       "map": "The Blue Gate",
       "start": 1797624000000,
@@ -5525,6 +5539,58 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "Night Raid",
+      "map": "Riven Tides",
+      "start": 1797642000000,
+      "end": 1797645600000,
+      "times": {
+        "europe": [
+          1797642000000,
+          1797645600000
+        ],
+        "north-america": [
+          1797667200000,
+          1797670800000
+        ],
+        "south-america": [
+          1797663600000,
+          1797667200000
+        ],
+        "asia": [
+          1797624000000,
+          1797627600000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Spaceport",
+      "start": 1797642000000,
+      "end": 1797645600000,
+      "times": {
+        "europe": [
+          1797642000000,
+          1797645600000
+        ],
+        "north-america": [
+          1797667200000,
+          1797670800000
+        ],
+        "south-america": [
+          1797663600000,
+          1797667200000
+        ],
+        "asia": [
+          1797624000000,
+          1797627600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Harvester",
       "map": "Spaceport",
       "start": 1797642000000,
@@ -5973,6 +6039,96 @@
       },
       "type": "minor",
       "icon": "uncovered_caches.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Dam Battlegrounds",
+      "start": 1797656400000,
+      "end": 1797660000000,
+      "times": {
+        "europe": [
+          1797656400000,
+          1797660000000
+        ],
+        "north-america": [
+          1797681600000,
+          1797685200000
+        ],
+        "south-america": [
+          1797678000000,
+          1797681600000
+        ],
+        "asia": [
+          1797638400000,
+          1797642000000
+        ],
+        "oceania": [
+          1797624000000,
+          1797627600000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Riven Tides",
+      "start": 1797656400000,
+      "end": 1797660000000,
+      "times": {
+        "europe": [
+          1797656400000,
+          1797660000000
+        ],
+        "north-america": [
+          1797681600000,
+          1797685200000
+        ],
+        "south-america": [
+          1797678000000,
+          1797681600000
+        ],
+        "asia": [
+          1797638400000,
+          1797642000000
+        ],
+        "oceania": [
+          1797624000000,
+          1797627600000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1797656400000,
+      "end": 1797660000000,
+      "times": {
+        "europe": [
+          1797656400000,
+          1797660000000
+        ],
+        "north-america": [
+          1797681600000,
+          1797685200000
+        ],
+        "south-america": [
+          1797678000000,
+          1797681600000
+        ],
+        "asia": [
+          1797638400000,
+          1797642000000
+        ],
+        "oceania": [
+          1797624000000,
+          1797627600000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     }
   ]
 }
