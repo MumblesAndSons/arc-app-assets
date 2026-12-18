@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T13:02:22.073Z",
+  "generatedAt": "2026-12-18T13:17:18.177Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-19T23:00:00.000Z",
+  "horizonEnd": "2026-12-20T00:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-19T23:00:00.000Z",
-    "north-america": "2026-12-20T06:00:00.000Z",
-    "south-america": "2026-12-20T05:00:00.000Z",
-    "asia": "2026-12-19T18:00:00.000Z",
-    "oceania": "2026-12-19T14:00:00.000Z"
+    "europe": "2026-12-20T00:00:00.000Z",
+    "north-america": "2026-12-20T07:00:00.000Z",
+    "south-america": "2026-12-20T06:00:00.000Z",
+    "asia": "2026-12-19T19:00:00.000Z",
+    "oceania": "2026-12-19T15:00:00.000Z"
   },
   "regions": [
     {
@@ -5575,6 +5575,32 @@
       "icon": "snowblind.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1797706800000,
+      "end": 1797710400000,
+      "times": {
+        "europe": [
+          1797706800000,
+          1797710400000
+        ],
+        "north-america": [
+          1797732000000,
+          1797735600000
+        ],
+        "south-america": [
+          1797728400000,
+          1797732000000
+        ],
+        "asia": [
+          1797688800000,
+          1797692400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Harvester",
       "map": "Spaceport",
       "start": 1797706800000,
@@ -5843,6 +5869,126 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Spaceport",
+      "start": 1797721200000,
+      "end": 1797724800000,
+      "times": {
+        "europe": [
+          1797721200000,
+          1797724800000
+        ],
+        "north-america": [
+          1797746400000,
+          1797750000000
+        ],
+        "south-america": [
+          1797742800000,
+          1797746400000
+        ],
+        "asia": [
+          1797703200000,
+          1797706800000
+        ],
+        "oceania": [
+          1797688800000,
+          1797692400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Launch Tower Loot",
+      "map": "Spaceport",
+      "start": 1797721200000,
+      "end": 1797724800000,
+      "times": {
+        "europe": [
+          1797721200000,
+          1797724800000
+        ],
+        "north-america": [
+          1797746400000,
+          1797750000000
+        ],
+        "south-america": [
+          1797742800000,
+          1797746400000
+        ],
+        "asia": [
+          1797703200000,
+          1797706800000
+        ],
+        "oceania": [
+          1797688800000,
+          1797692400000
+        ]
+      },
+      "type": "minor",
+      "icon": "launch_tower_loot.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "The Blue Gate",
+      "start": 1797721200000,
+      "end": 1797724800000,
+      "times": {
+        "europe": [
+          1797721200000,
+          1797724800000
+        ],
+        "north-america": [
+          1797746400000,
+          1797750000000
+        ],
+        "south-america": [
+          1797742800000,
+          1797746400000
+        ],
+        "asia": [
+          1797703200000,
+          1797706800000
+        ],
+        "oceania": [
+          1797688800000,
+          1797692400000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "The Blue Gate",
+      "start": 1797721200000,
+      "end": 1797724800000,
+      "times": {
+        "europe": [
+          1797721200000,
+          1797724800000
+        ],
+        "north-america": [
+          1797746400000,
+          1797750000000
+        ],
+        "south-america": [
+          1797742800000,
+          1797746400000
+        ],
+        "asia": [
+          1797703200000,
+          1797706800000
+        ],
+        "oceania": [
+          1797688800000,
+          1797692400000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
