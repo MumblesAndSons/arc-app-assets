@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:17:21.349Z",
+  "generatedAt": "2026-12-18T22:02:22.465Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-20T08:00:00.000Z",
@@ -130,152 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1797602400000,
-      "end": 1797606000000,
-      "times": {
-        "europe": [
-          1797602400000,
-          1797606000000
-        ],
-        "north-america": [
-          1797627600000,
-          1797631200000
-        ],
-        "south-america": [
-          1797624000000,
-          1797627600000
-        ],
-        "asia": [
-          1797584400000,
-          1797588000000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "Snowblind",
-      "map": "Pendola Pass",
-      "start": 1797602400000,
-      "end": 1797606000000,
-      "times": {
-        "europe": [
-          1797602400000,
-          1797606000000
-        ],
-        "north-america": [
-          1797627600000,
-          1797631200000
-        ],
-        "south-america": [
-          1797624000000,
-          1797627600000
-        ],
-        "asia": [
-          1797584400000,
-          1797588000000
-        ],
-        "oceania": [
-          1797570000000,
-          1797573600000
-        ]
-      },
-      "type": "major",
-      "icon": "snowblind.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Stella Montis",
-      "start": 1797602400000,
-      "end": 1797606000000,
-      "times": {
-        "europe": [
-          1797602400000,
-          1797606000000
-        ],
-        "north-america": [
-          1797627600000,
-          1797631200000
-        ],
-        "south-america": [
-          1797624000000,
-          1797627600000
-        ],
-        "asia": [
-          1797584400000,
-          1797588000000
-        ],
-        "oceania": [
-          1797570000000,
-          1797573600000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "The Blue Gate",
-      "start": 1797602400000,
-      "end": 1797606000000,
-      "times": {
-        "europe": [
-          1797602400000,
-          1797606000000
-        ],
-        "north-america": [
-          1797627600000,
-          1797631200000
-        ],
-        "south-america": [
-          1797624000000,
-          1797627600000
-        ],
-        "asia": [
-          1797584400000,
-          1797588000000
-        ],
-        "oceania": [
-          1797570000000,
-          1797573600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "The Blue Gate",
-      "start": 1797602400000,
-      "end": 1797606000000,
-      "times": {
-        "europe": [
-          1797602400000,
-          1797606000000
-        ],
-        "north-america": [
-          1797627600000,
-          1797631200000
-        ],
-        "south-america": [
-          1797624000000,
-          1797627600000
-        ],
-        "asia": [
-          1797584400000,
-          1797588000000
-        ],
-        "oceania": [
-          1797570000000,
-          1797573600000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
     {
       "condition": "Cold Snap",
       "map": "Buried City",
@@ -1089,20 +943,6 @@
       "icon": "harvester.png"
     },
     {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1797627600000,
-      "end": 1797631200000,
-      "times": {
-        "europe": [
-          1797627600000,
-          1797631200000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
-    },
-    {
       "condition": "Ceasefire",
       "map": "Spaceport",
       "start": 1797627600000,
@@ -1111,6 +951,22 @@
         "europe": [
           1797627600000,
           1797631200000
+        ],
+        "north-america": [
+          1797652800000,
+          1797656400000
+        ],
+        "south-america": [
+          1797649200000,
+          1797652800000
+        ],
+        "asia": [
+          1797609600000,
+          1797613200000
+        ],
+        "oceania": [
+          1797595200000,
+          1797598800000
         ]
       },
       "type": "major",
