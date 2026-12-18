@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T10:02:20.772Z",
+  "generatedAt": "2026-12-18T10:32:21.577Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-19T20:00:00.000Z",
+  "horizonEnd": "2026-12-19T21:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-19T20:00:00.000Z",
-    "north-america": "2026-12-20T03:00:00.000Z",
-    "south-america": "2026-12-20T02:00:00.000Z",
-    "asia": "2026-12-19T15:00:00.000Z",
-    "oceania": "2026-12-19T11:00:00.000Z"
+    "europe": "2026-12-19T21:00:00.000Z",
+    "north-america": "2026-12-20T04:00:00.000Z",
+    "south-america": "2026-12-20T03:00:00.000Z",
+    "asia": "2026-12-19T16:00:00.000Z",
+    "oceania": "2026-12-19T12:00:00.000Z"
   },
   "regions": [
     {
@@ -6001,6 +6001,96 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1797710400000,
+      "end": 1797714000000,
+      "times": {
+        "europe": [
+          1797710400000,
+          1797714000000
+        ],
+        "north-america": [
+          1797735600000,
+          1797739200000
+        ],
+        "south-america": [
+          1797732000000,
+          1797735600000
+        ],
+        "asia": [
+          1797692400000,
+          1797696000000
+        ],
+        "oceania": [
+          1797678000000,
+          1797681600000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Stella Montis",
+      "start": 1797710400000,
+      "end": 1797714000000,
+      "times": {
+        "europe": [
+          1797710400000,
+          1797714000000
+        ],
+        "north-america": [
+          1797735600000,
+          1797739200000
+        ],
+        "south-america": [
+          1797732000000,
+          1797735600000
+        ],
+        "asia": [
+          1797692400000,
+          1797696000000
+        ],
+        "oceania": [
+          1797678000000,
+          1797681600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "The Blue Gate",
+      "start": 1797710400000,
+      "end": 1797714000000,
+      "times": {
+        "europe": [
+          1797710400000,
+          1797714000000
+        ],
+        "north-america": [
+          1797735600000,
+          1797739200000
+        ],
+        "south-america": [
+          1797732000000,
+          1797735600000
+        ],
+        "asia": [
+          1797692400000,
+          1797696000000
+        ],
+        "oceania": [
+          1797678000000,
+          1797681600000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
     }
   ]
 }
