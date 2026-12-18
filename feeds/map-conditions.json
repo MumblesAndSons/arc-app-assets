@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:32:18.448Z",
+  "generatedAt": "2026-12-18T03:02:20.834Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-19T13:00:00.000Z",
@@ -130,148 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1797534000000,
-      "end": 1797537600000,
-      "times": {
-        "europe": [
-          1797534000000,
-          1797537600000
-        ],
-        "north-america": [
-          1797559200000,
-          1797562800000
-        ],
-        "south-america": [
-          1797555600000,
-          1797559200000
-        ],
-        "asia": [
-          1797516000000,
-          1797519600000
-        ],
-        "oceania": [
-          1797501600000,
-          1797505200000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Dam Battlegrounds",
-      "start": 1797534000000,
-      "end": 1797537600000,
-      "times": {
-        "europe": [
-          1797534000000,
-          1797537600000
-        ],
-        "north-america": [
-          1797559200000,
-          1797562800000
-        ],
-        "south-america": [
-          1797555600000,
-          1797559200000
-        ],
-        "asia": [
-          1797516000000,
-          1797519600000
-        ],
-        "oceania": [
-          1797501600000,
-          1797505200000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Riven Tides",
-      "start": 1797534000000,
-      "end": 1797537600000,
-      "times": {
-        "europe": [
-          1797534000000,
-          1797537600000
-        ],
-        "north-america": [
-          1797559200000,
-          1797562800000
-        ],
-        "south-america": [
-          1797555600000,
-          1797559200000
-        ],
-        "asia": [
-          1797516000000,
-          1797519600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Hidden Bunker",
-      "map": "Spaceport",
-      "start": 1797534000000,
-      "end": 1797537600000,
-      "times": {
-        "europe": [
-          1797534000000,
-          1797537600000
-        ],
-        "north-america": [
-          1797559200000,
-          1797562800000
-        ],
-        "south-america": [
-          1797555600000,
-          1797559200000
-        ],
-        "asia": [
-          1797516000000,
-          1797519600000
-        ],
-        "oceania": [
-          1797501600000,
-          1797505200000
-        ]
-      },
-      "type": "major",
-      "icon": "hidden_bunker.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "The Blue Gate",
-      "start": 1797534000000,
-      "end": 1797537600000,
-      "times": {
-        "europe": [
-          1797534000000,
-          1797537600000
-        ],
-        "north-america": [
-          1797559200000,
-          1797562800000
-        ],
-        "south-america": [
-          1797555600000,
-          1797559200000
-        ],
-        "asia": [
-          1797516000000,
-          1797519600000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
     {
       "condition": "Ceasefire",
       "map": "Spaceport",
@@ -1083,20 +941,6 @@
       "icon": "bird_city.png"
     },
     {
-      "condition": "ARC Frigate",
-      "map": "Dam Battlegrounds",
-      "start": 1797559200000,
-      "end": 1797562800000,
-      "times": {
-        "europe": [
-          1797559200000,
-          1797562800000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
       "condition": "Ceasefire",
       "map": "Dam Battlegrounds",
       "start": 1797559200000,
@@ -1155,20 +999,6 @@
       },
       "type": "minor",
       "icon": "harvester.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Stella Montis",
-      "start": 1797559200000,
-      "end": 1797562800000,
-      "times": {
-        "europe": [
-          1797559200000,
-          1797562800000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
     },
     {
       "condition": "Night Raid",
