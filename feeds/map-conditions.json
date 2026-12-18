@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T06:02:21.785Z",
+  "generatedAt": "2026-12-18T06:17:13.439Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-19T16:00:00.000Z",
+  "horizonEnd": "2026-12-19T17:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-19T16:00:00.000Z",
-    "north-america": "2026-12-19T23:00:00.000Z",
-    "south-america": "2026-12-19T22:00:00.000Z",
-    "asia": "2026-12-19T11:00:00.000Z",
-    "oceania": "2026-12-19T07:00:00.000Z"
+    "europe": "2026-12-19T17:00:00.000Z",
+    "north-america": "2026-12-20T00:00:00.000Z",
+    "south-america": "2026-12-19T23:00:00.000Z",
+    "asia": "2026-12-19T12:00:00.000Z",
+    "oceania": "2026-12-19T08:00:00.000Z"
   },
   "regions": [
     {
@@ -5605,6 +5605,32 @@
       "icon": "snowblind.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1797681600000,
+      "end": 1797685200000,
+      "times": {
+        "europe": [
+          1797681600000,
+          1797685200000
+        ],
+        "north-america": [
+          1797706800000,
+          1797710400000
+        ],
+        "south-america": [
+          1797703200000,
+          1797706800000
+        ],
+        "asia": [
+          1797663600000,
+          1797667200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Matriarch",
       "map": "The Blue Gate",
       "start": 1797681600000,
@@ -5903,6 +5929,126 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Buried City",
+      "start": 1797696000000,
+      "end": 1797699600000,
+      "times": {
+        "europe": [
+          1797696000000,
+          1797699600000
+        ],
+        "north-america": [
+          1797721200000,
+          1797724800000
+        ],
+        "south-america": [
+          1797717600000,
+          1797721200000
+        ],
+        "asia": [
+          1797678000000,
+          1797681600000
+        ],
+        "oceania": [
+          1797663600000,
+          1797667200000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Dam Battlegrounds",
+      "start": 1797696000000,
+      "end": 1797699600000,
+      "times": {
+        "europe": [
+          1797696000000,
+          1797699600000
+        ],
+        "north-america": [
+          1797721200000,
+          1797724800000
+        ],
+        "south-america": [
+          1797717600000,
+          1797721200000
+        ],
+        "asia": [
+          1797678000000,
+          1797681600000
+        ],
+        "oceania": [
+          1797663600000,
+          1797667200000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Pendola Pass",
+      "start": 1797696000000,
+      "end": 1797699600000,
+      "times": {
+        "europe": [
+          1797696000000,
+          1797699600000
+        ],
+        "north-america": [
+          1797721200000,
+          1797724800000
+        ],
+        "south-america": [
+          1797717600000,
+          1797721200000
+        ],
+        "asia": [
+          1797678000000,
+          1797681600000
+        ],
+        "oceania": [
+          1797663600000,
+          1797667200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1797696000000,
+      "end": 1797699600000,
+      "times": {
+        "europe": [
+          1797696000000,
+          1797699600000
+        ],
+        "north-america": [
+          1797721200000,
+          1797724800000
+        ],
+        "south-america": [
+          1797717600000,
+          1797721200000
+        ],
+        "asia": [
+          1797678000000,
+          1797681600000
+        ],
+        "oceania": [
+          1797663600000,
+          1797667200000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
