@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T12:02:31.653Z",
+  "generatedAt": "2026-12-18T12:32:21.406Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-19T22:00:00.000Z",
+  "horizonEnd": "2026-12-19T23:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-19T22:00:00.000Z",
-    "north-america": "2026-12-20T05:00:00.000Z",
-    "south-america": "2026-12-20T04:00:00.000Z",
-    "asia": "2026-12-19T17:00:00.000Z",
-    "oceania": "2026-12-19T13:00:00.000Z"
+    "europe": "2026-12-19T23:00:00.000Z",
+    "north-america": "2026-12-20T06:00:00.000Z",
+    "south-america": "2026-12-20T05:00:00.000Z",
+    "asia": "2026-12-19T18:00:00.000Z",
+    "oceania": "2026-12-19T14:00:00.000Z"
   },
   "regions": [
     {
@@ -4831,6 +4831,34 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "Harvester",
+      "map": "Dam Battlegrounds",
+      "start": 1797685200000,
+      "end": 1797688800000,
+      "times": {
+        "europe": [
+          1797685200000,
+          1797688800000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797685200000,
+      "end": 1797688800000,
+      "times": {
+        "europe": [
+          1797685200000,
+          1797688800000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Night Raid",
       "map": "Riven Tides",
       "start": 1797685200000,
@@ -5527,6 +5555,58 @@
       "icon": "electromagnetic_storm.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Pendola Pass",
+      "start": 1797703200000,
+      "end": 1797706800000,
+      "times": {
+        "europe": [
+          1797703200000,
+          1797706800000
+        ],
+        "north-america": [
+          1797728400000,
+          1797732000000
+        ],
+        "south-america": [
+          1797724800000,
+          1797728400000
+        ],
+        "asia": [
+          1797685200000,
+          1797688800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Prospecting Probes",
+      "map": "Riven Tides",
+      "start": 1797703200000,
+      "end": 1797706800000,
+      "times": {
+        "europe": [
+          1797703200000,
+          1797706800000
+        ],
+        "north-america": [
+          1797728400000,
+          1797732000000
+        ],
+        "south-america": [
+          1797724800000,
+          1797728400000
+        ],
+        "asia": [
+          1797685200000,
+          1797688800000
+        ]
+      },
+      "type": "minor",
+      "icon": "prospecting_probes.png"
+    },
+    {
       "condition": "ARC Frigate",
       "map": "Spaceport",
       "start": 1797703200000,
@@ -5855,6 +5935,66 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1797717600000,
+      "end": 1797721200000,
+      "times": {
+        "europe": [
+          1797717600000,
+          1797721200000
+        ],
+        "north-america": [
+          1797742800000,
+          1797746400000
+        ],
+        "south-america": [
+          1797739200000,
+          1797742800000
+        ],
+        "asia": [
+          1797699600000,
+          1797703200000
+        ],
+        "oceania": [
+          1797685200000,
+          1797688800000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1797717600000,
+      "end": 1797721200000,
+      "times": {
+        "europe": [
+          1797717600000,
+          1797721200000
+        ],
+        "north-america": [
+          1797742800000,
+          1797746400000
+        ],
+        "south-america": [
+          1797739200000,
+          1797742800000
+        ],
+        "asia": [
+          1797699600000,
+          1797703200000
+        ],
+        "oceania": [
+          1797685200000,
+          1797688800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
     }
   ]
 }
