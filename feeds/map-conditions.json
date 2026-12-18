@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T22:02:22.465Z",
+  "generatedAt": "2026-12-18T22:17:21.676Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-20T08:00:00.000Z",
+  "horizonEnd": "2026-12-20T09:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-20T08:00:00.000Z",
-    "north-america": "2026-12-20T15:00:00.000Z",
-    "south-america": "2026-12-20T14:00:00.000Z",
-    "asia": "2026-12-20T03:00:00.000Z",
-    "oceania": "2026-12-19T23:00:00.000Z"
+    "europe": "2026-12-20T09:00:00.000Z",
+    "north-america": "2026-12-20T16:00:00.000Z",
+    "south-america": "2026-12-20T15:00:00.000Z",
+    "asia": "2026-12-20T04:00:00.000Z",
+    "oceania": "2026-12-20T00:00:00.000Z"
   },
   "regions": [
     {
@@ -4830,6 +4830,20 @@
     },
     {
       "condition": "Ceasefire",
+      "map": "Pendola Pass",
+      "start": 1797721200000,
+      "end": 1797724800000,
+      "times": {
+        "europe": [
+          1797721200000,
+          1797724800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Ceasefire",
       "map": "Spaceport",
       "start": 1797721200000,
       "end": 1797724800000,
@@ -6003,6 +6017,96 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Close Scrutiny",
+      "map": "Dam Battlegrounds",
+      "start": 1797753600000,
+      "end": 1797757200000,
+      "times": {
+        "europe": [
+          1797753600000,
+          1797757200000
+        ],
+        "north-america": [
+          1797778800000,
+          1797782400000
+        ],
+        "south-america": [
+          1797775200000,
+          1797778800000
+        ],
+        "asia": [
+          1797735600000,
+          1797739200000
+        ],
+        "oceania": [
+          1797721200000,
+          1797724800000
+        ]
+      },
+      "type": "major",
+      "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1797753600000,
+      "end": 1797757200000,
+      "times": {
+        "europe": [
+          1797753600000,
+          1797757200000
+        ],
+        "north-america": [
+          1797778800000,
+          1797782400000
+        ],
+        "south-america": [
+          1797775200000,
+          1797778800000
+        ],
+        "asia": [
+          1797735600000,
+          1797739200000
+        ],
+        "oceania": [
+          1797721200000,
+          1797724800000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1797753600000,
+      "end": 1797757200000,
+      "times": {
+        "europe": [
+          1797753600000,
+          1797757200000
+        ],
+        "north-america": [
+          1797778800000,
+          1797782400000
+        ],
+        "south-america": [
+          1797775200000,
+          1797778800000
+        ],
+        "asia": [
+          1797735600000,
+          1797739200000
+        ],
+        "oceania": [
+          1797721200000,
+          1797724800000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
     }
   ]
 }
