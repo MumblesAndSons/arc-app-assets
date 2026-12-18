@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T19:02:20.442Z",
+  "generatedAt": "2026-12-18T19:17:24.746Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-20T05:00:00.000Z",
+  "horizonEnd": "2026-12-20T06:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-20T05:00:00.000Z",
-    "north-america": "2026-12-20T12:00:00.000Z",
-    "south-america": "2026-12-20T11:00:00.000Z",
-    "asia": "2026-12-20T00:00:00.000Z",
-    "oceania": "2026-12-19T20:00:00.000Z"
+    "europe": "2026-12-20T06:00:00.000Z",
+    "north-america": "2026-12-20T13:00:00.000Z",
+    "south-america": "2026-12-20T12:00:00.000Z",
+    "asia": "2026-12-20T01:00:00.000Z",
+    "oceania": "2026-12-19T21:00:00.000Z"
   },
   "regions": [
     {
@@ -4841,6 +4841,20 @@
       "icon": "night_raid.png"
     },
     {
+      "condition": "Hurricane",
+      "map": "Dam Battlegrounds",
+      "start": 1797710400000,
+      "end": 1797714000000,
+      "times": {
+        "europe": [
+          1797710400000,
+          1797714000000
+        ]
+      },
+      "type": "major",
+      "icon": "hurricane.png"
+    },
+    {
       "condition": "Matriarch",
       "map": "Dam Battlegrounds",
       "start": 1797710400000,
@@ -4869,6 +4883,20 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1797710400000,
+      "end": 1797714000000,
+      "times": {
+        "europe": [
+          1797710400000,
+          1797714000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
     },
     {
       "condition": "Launch Tower Loot",
@@ -5553,6 +5581,32 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1797728400000,
+      "end": 1797732000000,
+      "times": {
+        "europe": [
+          1797728400000,
+          1797732000000
+        ],
+        "north-america": [
+          1797753600000,
+          1797757200000
+        ],
+        "south-america": [
+          1797750000000,
+          1797753600000
+        ],
+        "asia": [
+          1797710400000,
+          1797714000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
     },
     {
       "condition": "Close Scrutiny",
@@ -5943,6 +5997,96 @@
       },
       "type": "major",
       "icon": "locked_gate.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1797742800000,
+      "end": 1797746400000,
+      "times": {
+        "europe": [
+          1797742800000,
+          1797746400000
+        ],
+        "north-america": [
+          1797768000000,
+          1797771600000
+        ],
+        "south-america": [
+          1797764400000,
+          1797768000000
+        ],
+        "asia": [
+          1797724800000,
+          1797728400000
+        ],
+        "oceania": [
+          1797710400000,
+          1797714000000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "The Blue Gate",
+      "start": 1797742800000,
+      "end": 1797746400000,
+      "times": {
+        "europe": [
+          1797742800000,
+          1797746400000
+        ],
+        "north-america": [
+          1797768000000,
+          1797771600000
+        ],
+        "south-america": [
+          1797764400000,
+          1797768000000
+        ],
+        "asia": [
+          1797724800000,
+          1797728400000
+        ],
+        "oceania": [
+          1797710400000,
+          1797714000000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Uncovered Caches",
+      "map": "The Blue Gate",
+      "start": 1797742800000,
+      "end": 1797746400000,
+      "times": {
+        "europe": [
+          1797742800000,
+          1797746400000
+        ],
+        "north-america": [
+          1797768000000,
+          1797771600000
+        ],
+        "south-america": [
+          1797764400000,
+          1797768000000
+        ],
+        "asia": [
+          1797724800000,
+          1797728400000
+        ],
+        "oceania": [
+          1797710400000,
+          1797714000000
+        ]
+      },
+      "type": "minor",
+      "icon": "uncovered_caches.png"
     }
   ]
 }
