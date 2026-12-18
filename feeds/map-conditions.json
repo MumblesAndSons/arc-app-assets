@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T17:02:26.229Z",
+  "generatedAt": "2026-12-18T17:32:37.339Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-20T03:00:00.000Z",
+  "horizonEnd": "2026-12-20T04:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-20T03:00:00.000Z",
-    "north-america": "2026-12-20T10:00:00.000Z",
-    "south-america": "2026-12-20T09:00:00.000Z",
-    "asia": "2026-12-19T22:00:00.000Z",
-    "oceania": "2026-12-19T18:00:00.000Z"
+    "europe": "2026-12-20T04:00:00.000Z",
+    "north-america": "2026-12-20T11:00:00.000Z",
+    "south-america": "2026-12-20T10:00:00.000Z",
+    "asia": "2026-12-19T23:00:00.000Z",
+    "oceania": "2026-12-19T19:00:00.000Z"
   },
   "regions": [
     {
@@ -4865,6 +4865,20 @@
       "icon": "ceasefire.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797703200000,
+      "end": 1797706800000,
+      "times": {
+        "europe": [
+          1797703200000,
+          1797706800000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Prospecting Probes",
       "map": "Riven Tides",
       "start": 1797703200000,
@@ -5847,6 +5861,156 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Buried City",
+      "start": 1797735600000,
+      "end": 1797739200000,
+      "times": {
+        "europe": [
+          1797735600000,
+          1797739200000
+        ],
+        "north-america": [
+          1797760800000,
+          1797764400000
+        ],
+        "south-america": [
+          1797757200000,
+          1797760800000
+        ],
+        "asia": [
+          1797717600000,
+          1797721200000
+        ],
+        "oceania": [
+          1797703200000,
+          1797706800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Dam Battlegrounds",
+      "start": 1797735600000,
+      "end": 1797739200000,
+      "times": {
+        "europe": [
+          1797735600000,
+          1797739200000
+        ],
+        "north-america": [
+          1797760800000,
+          1797764400000
+        ],
+        "south-america": [
+          1797757200000,
+          1797760800000
+        ],
+        "asia": [
+          1797717600000,
+          1797721200000
+        ],
+        "oceania": [
+          1797703200000,
+          1797706800000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1797735600000,
+      "end": 1797739200000,
+      "times": {
+        "europe": [
+          1797735600000,
+          1797739200000
+        ],
+        "north-america": [
+          1797760800000,
+          1797764400000
+        ],
+        "south-america": [
+          1797757200000,
+          1797760800000
+        ],
+        "asia": [
+          1797717600000,
+          1797721200000
+        ],
+        "oceania": [
+          1797703200000,
+          1797706800000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1797735600000,
+      "end": 1797739200000,
+      "times": {
+        "europe": [
+          1797735600000,
+          1797739200000
+        ],
+        "north-america": [
+          1797760800000,
+          1797764400000
+        ],
+        "south-america": [
+          1797757200000,
+          1797760800000
+        ],
+        "asia": [
+          1797717600000,
+          1797721200000
+        ],
+        "oceania": [
+          1797703200000,
+          1797706800000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Prospecting Probes",
+      "map": "The Blue Gate",
+      "start": 1797735600000,
+      "end": 1797739200000,
+      "times": {
+        "europe": [
+          1797735600000,
+          1797739200000
+        ],
+        "north-america": [
+          1797760800000,
+          1797764400000
+        ],
+        "south-america": [
+          1797757200000,
+          1797760800000
+        ],
+        "asia": [
+          1797717600000,
+          1797721200000
+        ],
+        "oceania": [
+          1797703200000,
+          1797706800000
+        ]
+      },
+      "type": "minor",
+      "icon": "prospecting_probes.png"
     }
   ]
 }
