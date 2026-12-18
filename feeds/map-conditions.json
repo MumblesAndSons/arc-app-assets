@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T03:02:20.834Z",
+  "generatedAt": "2026-12-18T03:17:17.221Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-19T13:00:00.000Z",
+  "horizonEnd": "2026-12-19T14:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-19T13:00:00.000Z",
-    "north-america": "2026-12-19T20:00:00.000Z",
-    "south-america": "2026-12-19T19:00:00.000Z",
-    "asia": "2026-12-19T08:00:00.000Z",
-    "oceania": "2026-12-19T04:00:00.000Z"
+    "europe": "2026-12-19T14:00:00.000Z",
+    "north-america": "2026-12-19T21:00:00.000Z",
+    "south-america": "2026-12-19T20:00:00.000Z",
+    "asia": "2026-12-19T09:00:00.000Z",
+    "oceania": "2026-12-19T05:00:00.000Z"
   },
   "regions": [
     {
@@ -4737,6 +4737,20 @@
       "icon": "locked_gate.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Buried City",
+      "start": 1797652800000,
+      "end": 1797656400000,
+      "times": {
+        "europe": [
+          1797652800000,
+          1797656400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Hurricane",
       "map": "Buried City",
       "start": 1797652800000,
@@ -4795,6 +4809,20 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Pendola Pass",
+      "start": 1797652800000,
+      "end": 1797656400000,
+      "times": {
+        "europe": [
+          1797652800000,
+          1797656400000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
     },
     {
       "condition": "Ceasefire",
@@ -5531,6 +5559,32 @@
       "icon": "hurricane.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "The Blue Gate",
+      "start": 1797670800000,
+      "end": 1797674400000,
+      "times": {
+        "europe": [
+          1797670800000,
+          1797674400000
+        ],
+        "north-america": [
+          1797696000000,
+          1797699600000
+        ],
+        "south-america": [
+          1797692400000,
+          1797696000000
+        ],
+        "asia": [
+          1797652800000,
+          1797656400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Harvester",
       "map": "The Blue Gate",
       "start": 1797670800000,
@@ -5889,6 +5943,96 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1797685200000,
+      "end": 1797688800000,
+      "times": {
+        "europe": [
+          1797685200000,
+          1797688800000
+        ],
+        "north-america": [
+          1797710400000,
+          1797714000000
+        ],
+        "south-america": [
+          1797706800000,
+          1797710400000
+        ],
+        "asia": [
+          1797667200000,
+          1797670800000
+        ],
+        "oceania": [
+          1797652800000,
+          1797656400000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1797685200000,
+      "end": 1797688800000,
+      "times": {
+        "europe": [
+          1797685200000,
+          1797688800000
+        ],
+        "north-america": [
+          1797710400000,
+          1797714000000
+        ],
+        "south-america": [
+          1797706800000,
+          1797710400000
+        ],
+        "asia": [
+          1797667200000,
+          1797670800000
+        ],
+        "oceania": [
+          1797652800000,
+          1797656400000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Hidden Bunker",
+      "map": "Spaceport",
+      "start": 1797685200000,
+      "end": 1797688800000,
+      "times": {
+        "europe": [
+          1797685200000,
+          1797688800000
+        ],
+        "north-america": [
+          1797710400000,
+          1797714000000
+        ],
+        "south-america": [
+          1797706800000,
+          1797710400000
+        ],
+        "asia": [
+          1797667200000,
+          1797670800000
+        ],
+        "oceania": [
+          1797652800000,
+          1797656400000
+        ]
+      },
+      "type": "major",
+      "icon": "hidden_bunker.png"
     }
   ]
 }
