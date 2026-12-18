@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T11:02:21.891Z",
+  "generatedAt": "2026-12-18T11:47:26.054Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-19T21:00:00.000Z",
+  "horizonEnd": "2026-12-19T22:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-19T21:00:00.000Z",
-    "north-america": "2026-12-20T04:00:00.000Z",
-    "south-america": "2026-12-20T03:00:00.000Z",
-    "asia": "2026-12-19T16:00:00.000Z",
-    "oceania": "2026-12-19T12:00:00.000Z"
+    "europe": "2026-12-19T22:00:00.000Z",
+    "north-america": "2026-12-20T05:00:00.000Z",
+    "south-america": "2026-12-20T04:00:00.000Z",
+    "asia": "2026-12-19T17:00:00.000Z",
+    "oceania": "2026-12-19T13:00:00.000Z"
   },
   "regions": [
     {
@@ -4817,6 +4817,20 @@
       "icon": "arc_frigate.png"
     },
     {
+      "condition": "Night Raid",
+      "map": "Dam Battlegrounds",
+      "start": 1797681600000,
+      "end": 1797688800000,
+      "times": {
+        "europe": [
+          1797681600000,
+          1797688800000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
       "condition": "Uncovered Caches",
       "map": "Dam Battlegrounds",
       "start": 1797681600000,
@@ -4845,6 +4859,20 @@
       },
       "type": "minor",
       "icon": "uncovered_caches.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Pendola Pass",
+      "start": 1797681600000,
+      "end": 1797685200000,
+      "times": {
+        "europe": [
+          1797681600000,
+          1797685200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
     },
     {
       "condition": "Snowblind",
@@ -5927,6 +5955,66 @@
       },
       "type": "major",
       "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Hidden Bunker",
+      "map": "Spaceport",
+      "start": 1797714000000,
+      "end": 1797717600000,
+      "times": {
+        "europe": [
+          1797714000000,
+          1797717600000
+        ],
+        "north-america": [
+          1797739200000,
+          1797742800000
+        ],
+        "south-america": [
+          1797735600000,
+          1797739200000
+        ],
+        "asia": [
+          1797696000000,
+          1797699600000
+        ],
+        "oceania": [
+          1797681600000,
+          1797685200000
+        ]
+      },
+      "type": "major",
+      "icon": "hidden_bunker.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1797714000000,
+      "end": 1797717600000,
+      "times": {
+        "europe": [
+          1797714000000,
+          1797717600000
+        ],
+        "north-america": [
+          1797739200000,
+          1797742800000
+        ],
+        "south-america": [
+          1797735600000,
+          1797739200000
+        ],
+        "asia": [
+          1797696000000,
+          1797699600000
+        ],
+        "oceania": [
+          1797681600000,
+          1797685200000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     }
   ]
 }
