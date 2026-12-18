@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:32:37.339Z",
+  "generatedAt": "2026-12-18T18:02:23.710Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-20T04:00:00.000Z",
@@ -130,122 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1797588000000,
-      "end": 1797591600000,
-      "times": {
-        "europe": [
-          1797588000000,
-          1797591600000
-        ],
-        "north-america": [
-          1797613200000,
-          1797616800000
-        ],
-        "south-america": [
-          1797609600000,
-          1797613200000
-        ],
-        "asia": [
-          1797570000000,
-          1797573600000
-        ],
-        "oceania": [
-          1797555600000,
-          1797559200000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Dam Battlegrounds",
-      "start": 1797588000000,
-      "end": 1797591600000,
-      "times": {
-        "europe": [
-          1797588000000,
-          1797591600000
-        ],
-        "north-america": [
-          1797613200000,
-          1797616800000
-        ],
-        "south-america": [
-          1797609600000,
-          1797613200000
-        ],
-        "asia": [
-          1797570000000,
-          1797573600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Dam Battlegrounds",
-      "start": 1797588000000,
-      "end": 1797591600000,
-      "times": {
-        "europe": [
-          1797588000000,
-          1797591600000
-        ],
-        "north-america": [
-          1797613200000,
-          1797616800000
-        ],
-        "south-america": [
-          1797609600000,
-          1797613200000
-        ],
-        "asia": [
-          1797570000000,
-          1797573600000
-        ],
-        "oceania": [
-          1797555600000,
-          1797559200000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Stella Montis",
-      "start": 1797588000000,
-      "end": 1797591600000,
-      "times": {
-        "europe": [
-          1797588000000,
-          1797591600000
-        ],
-        "north-america": [
-          1797613200000,
-          1797616800000
-        ],
-        "south-america": [
-          1797609600000,
-          1797613200000
-        ],
-        "asia": [
-          1797570000000,
-          1797573600000
-        ],
-        "oceania": [
-          1797555600000,
-          1797559200000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
     {
       "condition": "ARC Frigate",
       "map": "Buried City",
@@ -1119,20 +1003,6 @@
       "icon": "electromagnetic_storm.png"
     },
     {
-      "condition": "Matriarch",
-      "map": "Dam Battlegrounds",
-      "start": 1797613200000,
-      "end": 1797616800000,
-      "times": {
-        "europe": [
-          1797613200000,
-          1797616800000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
       "condition": "Ceasefire",
       "map": "Pendola Pass",
       "start": 1797613200000,
@@ -1159,20 +1029,6 @@
       "icon": "ceasefire.png"
     },
     {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1797613200000,
-      "end": 1797616800000,
-      "times": {
-        "europe": [
-          1797613200000,
-          1797616800000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
-    },
-    {
       "condition": "Prospecting Probes",
       "map": "Riven Tides",
       "start": 1797613200000,
@@ -1181,6 +1037,22 @@
         "europe": [
           1797613200000,
           1797616800000
+        ],
+        "north-america": [
+          1797638400000,
+          1797642000000
+        ],
+        "south-america": [
+          1797634800000,
+          1797638400000
+        ],
+        "asia": [
+          1797595200000,
+          1797598800000
+        ],
+        "oceania": [
+          1797580800000,
+          1797584400000
         ]
       },
       "type": "minor",
