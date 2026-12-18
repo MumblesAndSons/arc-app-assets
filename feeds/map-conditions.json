@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:32:21.577Z",
+  "generatedAt": "2026-12-18T11:02:21.891Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-19T21:00:00.000Z",
@@ -130,156 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Hurricane",
-      "map": "Buried City",
-      "start": 1797562800000,
-      "end": 1797566400000,
-      "times": {
-        "europe": [
-          1797562800000,
-          1797566400000
-        ],
-        "north-america": [
-          1797588000000,
-          1797591600000
-        ],
-        "south-america": [
-          1797584400000,
-          1797588000000
-        ],
-        "asia": [
-          1797544800000,
-          1797548400000
-        ],
-        "oceania": [
-          1797530400000,
-          1797534000000
-        ]
-      },
-      "type": "major",
-      "icon": "hurricane.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Dam Battlegrounds",
-      "start": 1797562800000,
-      "end": 1797566400000,
-      "times": {
-        "europe": [
-          1797562800000,
-          1797566400000
-        ],
-        "north-america": [
-          1797588000000,
-          1797591600000
-        ],
-        "south-america": [
-          1797584400000,
-          1797588000000
-        ],
-        "asia": [
-          1797544800000,
-          1797548400000
-        ],
-        "oceania": [
-          1797530400000,
-          1797534000000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Stella Montis",
-      "start": 1797562800000,
-      "end": 1797566400000,
-      "times": {
-        "europe": [
-          1797562800000,
-          1797566400000
-        ],
-        "north-america": [
-          1797588000000,
-          1797591600000
-        ],
-        "south-america": [
-          1797584400000,
-          1797588000000
-        ],
-        "asia": [
-          1797544800000,
-          1797548400000
-        ],
-        "oceania": [
-          1797530400000,
-          1797534000000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Cold Snap",
-      "map": "The Blue Gate",
-      "start": 1797562800000,
-      "end": 1797566400000,
-      "times": {
-        "europe": [
-          1797562800000,
-          1797566400000
-        ],
-        "north-america": [
-          1797588000000,
-          1797591600000
-        ],
-        "south-america": [
-          1797584400000,
-          1797588000000
-        ],
-        "asia": [
-          1797544800000,
-          1797548400000
-        ],
-        "oceania": [
-          1797530400000,
-          1797534000000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "Uncovered Caches",
-      "map": "The Blue Gate",
-      "start": 1797562800000,
-      "end": 1797566400000,
-      "times": {
-        "europe": [
-          1797562800000,
-          1797566400000
-        ],
-        "north-america": [
-          1797588000000,
-          1797591600000
-        ],
-        "south-america": [
-          1797584400000,
-          1797588000000
-        ],
-        "asia": [
-          1797544800000,
-          1797548400000
-        ],
-        "oceania": [
-          1797530400000,
-          1797534000000
-        ]
-      },
-      "type": "minor",
-      "icon": "uncovered_caches.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1191,20 +1041,6 @@
       },
       "type": "minor",
       "icon": "harvester.png"
-    },
-    {
-      "condition": "Cold Snap",
-      "map": "Spaceport",
-      "start": 1797588000000,
-      "end": 1797591600000,
-      "times": {
-        "europe": [
-          1797588000000,
-          1797591600000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
     },
     {
       "condition": "Night Raid",
