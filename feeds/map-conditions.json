@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-19T09:02:21.700Z",
+  "generatedAt": "2026-12-19T09:32:18.467Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-20T19:00:00.000Z",
+  "horizonEnd": "2026-12-20T20:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-20T19:00:00.000Z",
-    "north-america": "2026-12-21T02:00:00.000Z",
-    "south-america": "2026-12-21T01:00:00.000Z",
-    "asia": "2026-12-20T14:00:00.000Z",
-    "oceania": "2026-12-20T10:00:00.000Z"
+    "europe": "2026-12-20T20:00:00.000Z",
+    "north-america": "2026-12-21T03:00:00.000Z",
+    "south-america": "2026-12-21T02:00:00.000Z",
+    "asia": "2026-12-20T15:00:00.000Z",
+    "oceania": "2026-12-20T11:00:00.000Z"
   },
   "regions": [
     {
@@ -4941,6 +4941,34 @@
       "icon": "hurricane.png"
     },
     {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1797760800000,
+      "end": 1797764400000,
+      "times": {
+        "europe": [
+          1797760800000,
+          1797764400000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1797760800000,
+      "end": 1797764400000,
+      "times": {
+        "europe": [
+          1797760800000,
+          1797764400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Ceasefire",
       "map": "The Blue Gate",
       "start": 1797760800000,
@@ -6013,6 +6041,96 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Electromagnetic Storm",
+      "map": "Dam Battlegrounds",
+      "start": 1797793200000,
+      "end": 1797796800000,
+      "times": {
+        "europe": [
+          1797793200000,
+          1797796800000
+        ],
+        "north-america": [
+          1797818400000,
+          1797822000000
+        ],
+        "south-america": [
+          1797814800000,
+          1797818400000
+        ],
+        "asia": [
+          1797775200000,
+          1797778800000
+        ],
+        "oceania": [
+          1797760800000,
+          1797764400000
+        ]
+      },
+      "type": "major",
+      "icon": "electromagnetic_storm.png"
+    },
+    {
+      "condition": "Prospecting Probes",
+      "map": "Riven Tides",
+      "start": 1797793200000,
+      "end": 1797796800000,
+      "times": {
+        "europe": [
+          1797793200000,
+          1797796800000
+        ],
+        "north-america": [
+          1797818400000,
+          1797822000000
+        ],
+        "south-america": [
+          1797814800000,
+          1797818400000
+        ],
+        "asia": [
+          1797775200000,
+          1797778800000
+        ],
+        "oceania": [
+          1797760800000,
+          1797764400000
+        ]
+      },
+      "type": "minor",
+      "icon": "prospecting_probes.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Spaceport",
+      "start": 1797793200000,
+      "end": 1797796800000,
+      "times": {
+        "europe": [
+          1797793200000,
+          1797796800000
+        ],
+        "north-america": [
+          1797818400000,
+          1797822000000
+        ],
+        "south-america": [
+          1797814800000,
+          1797818400000
+        ],
+        "asia": [
+          1797775200000,
+          1797778800000
+        ],
+        "oceania": [
+          1797760800000,
+          1797764400000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
     }
   ]
 }
