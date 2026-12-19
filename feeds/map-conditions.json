@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-19T00:02:21.299Z",
+  "generatedAt": "2026-12-19T00:32:23.156Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-20T10:00:00.000Z",
+  "horizonEnd": "2026-12-20T11:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-20T10:00:00.000Z",
-    "north-america": "2026-12-20T17:00:00.000Z",
-    "south-america": "2026-12-20T16:00:00.000Z",
-    "asia": "2026-12-20T05:00:00.000Z",
-    "oceania": "2026-12-20T01:00:00.000Z"
+    "europe": "2026-12-20T11:00:00.000Z",
+    "north-america": "2026-12-20T18:00:00.000Z",
+    "south-america": "2026-12-20T17:00:00.000Z",
+    "asia": "2026-12-20T06:00:00.000Z",
+    "oceania": "2026-12-20T02:00:00.000Z"
   },
   "regions": [
     {
@@ -4829,6 +4829,20 @@
       "icon": "cold_snap.png"
     },
     {
+      "condition": "Harvester",
+      "map": "Dam Battlegrounds",
+      "start": 1797728400000,
+      "end": 1797732000000,
+      "times": {
+        "europe": [
+          1797728400000,
+          1797732000000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
       "condition": "Matriarch",
       "map": "Dam Battlegrounds",
       "start": 1797728400000,
@@ -4859,6 +4873,20 @@
       "icon": "matriarch.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797728400000,
+      "end": 1797732000000,
+      "times": {
+        "europe": [
+          1797728400000,
+          1797732000000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Ceasefire",
       "map": "Riven Tides",
       "start": 1797728400000,
@@ -4867,18 +4895,6 @@
         "europe": [
           1797728400000,
           1797732000000
-        ],
-        "north-america": [
-          1797753600000,
-          1797757200000
-        ],
-        "south-america": [
-          1797750000000,
-          1797753600000
-        ],
-        "asia": [
-          1797710400000,
-          1797714000000
         ]
       },
       "type": "major",
@@ -5943,6 +5959,96 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1797760800000,
+      "end": 1797764400000,
+      "times": {
+        "europe": [
+          1797760800000,
+          1797764400000
+        ],
+        "north-america": [
+          1797786000000,
+          1797789600000
+        ],
+        "south-america": [
+          1797782400000,
+          1797786000000
+        ],
+        "asia": [
+          1797742800000,
+          1797746400000
+        ],
+        "oceania": [
+          1797728400000,
+          1797732000000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Buried City",
+      "start": 1797760800000,
+      "end": 1797764400000,
+      "times": {
+        "europe": [
+          1797760800000,
+          1797764400000
+        ],
+        "north-america": [
+          1797786000000,
+          1797789600000
+        ],
+        "south-america": [
+          1797782400000,
+          1797786000000
+        ],
+        "asia": [
+          1797742800000,
+          1797746400000
+        ],
+        "oceania": [
+          1797728400000,
+          1797732000000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Hurricane",
+      "map": "Dam Battlegrounds",
+      "start": 1797760800000,
+      "end": 1797764400000,
+      "times": {
+        "europe": [
+          1797760800000,
+          1797764400000
+        ],
+        "north-america": [
+          1797786000000,
+          1797789600000
+        ],
+        "south-america": [
+          1797782400000,
+          1797786000000
+        ],
+        "asia": [
+          1797742800000,
+          1797746400000
+        ],
+        "oceania": [
+          1797728400000,
+          1797732000000
+        ]
+      },
+      "type": "major",
+      "icon": "hurricane.png"
     }
   ]
 }
