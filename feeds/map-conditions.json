@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:02:29.723Z",
+  "generatedAt": "2026-12-19T15:32:19.613Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-21T01:00:00.000Z",
@@ -4937,6 +4937,34 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "Cold Snap",
+      "map": "Buried City",
+      "start": 1797782400000,
+      "end": 1797786000000,
+      "times": {
+        "europe": [
+          1797782400000,
+          1797786000000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1797782400000,
+      "end": 1797786000000,
+      "times": {
+        "europe": [
+          1797782400000,
+          1797786000000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
       "condition": "Snowblind",
       "map": "Pendola Pass",
       "start": 1797782400000,
@@ -4965,6 +4993,34 @@
       },
       "type": "major",
       "icon": "snowblind.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Spaceport",
+      "start": 1797782400000,
+      "end": 1797786000000,
+      "times": {
+        "europe": [
+          1797782400000,
+          1797786000000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Stella Montis",
+      "start": 1797782400000,
+      "end": 1797786000000,
+      "times": {
+        "europe": [
+          1797782400000,
+          1797786000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
     },
     {
       "condition": "Night Raid",
@@ -5047,6 +5103,20 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Lush Blooms",
+      "map": "The Blue Gate",
+      "start": 1797782400000,
+      "end": 1797786000000,
+      "times": {
+        "europe": [
+          1797782400000,
+          1797786000000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
     },
     {
       "condition": "Cold Snap",
@@ -5657,6 +5727,32 @@
       },
       "type": "minor",
       "icon": "launch_tower_loot.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Stella Montis",
+      "start": 1797800400000,
+      "end": 1797804000000,
+      "times": {
+        "europe": [
+          1797800400000,
+          1797804000000
+        ],
+        "north-america": [
+          1797825600000,
+          1797829200000
+        ],
+        "south-america": [
+          1797822000000,
+          1797825600000
+        ],
+        "asia": [
+          1797782400000,
+          1797786000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
     },
     {
       "condition": "Cold Snap",
