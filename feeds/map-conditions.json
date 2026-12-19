@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-19T11:02:22.286Z",
+  "generatedAt": "2026-12-19T11:32:17.416Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-20T21:00:00.000Z",
+  "horizonEnd": "2026-12-20T22:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-20T21:00:00.000Z",
-    "north-america": "2026-12-21T04:00:00.000Z",
-    "south-america": "2026-12-21T03:00:00.000Z",
-    "asia": "2026-12-20T16:00:00.000Z",
-    "oceania": "2026-12-20T12:00:00.000Z"
+    "europe": "2026-12-20T22:00:00.000Z",
+    "north-america": "2026-12-21T05:00:00.000Z",
+    "south-america": "2026-12-21T04:00:00.000Z",
+    "asia": "2026-12-20T17:00:00.000Z",
+    "oceania": "2026-12-20T13:00:00.000Z"
   },
   "regions": [
     {
@@ -4947,6 +4947,20 @@
       "icon": "harvester.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Spaceport",
+      "start": 1797768000000,
+      "end": 1797771600000,
+      "times": {
+        "europe": [
+          1797768000000,
+          1797771600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Night Raid",
       "map": "Stella Montis",
       "start": 1797768000000,
@@ -5639,6 +5653,32 @@
       "icon": "ceasefire.png"
     },
     {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1797786000000,
+      "end": 1797789600000,
+      "times": {
+        "europe": [
+          1797786000000,
+          1797789600000
+        ],
+        "north-america": [
+          1797811200000,
+          1797814800000
+        ],
+        "south-america": [
+          1797807600000,
+          1797811200000
+        ],
+        "asia": [
+          1797768000000,
+          1797771600000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
       "condition": "Bird City",
       "map": "Buried City",
       "start": 1797789600000,
@@ -5967,6 +6007,96 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1797800400000,
+      "end": 1797804000000,
+      "times": {
+        "europe": [
+          1797800400000,
+          1797804000000
+        ],
+        "north-america": [
+          1797825600000,
+          1797829200000
+        ],
+        "south-america": [
+          1797822000000,
+          1797825600000
+        ],
+        "asia": [
+          1797782400000,
+          1797786000000
+        ],
+        "oceania": [
+          1797768000000,
+          1797771600000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Launch Tower Loot",
+      "map": "Spaceport",
+      "start": 1797800400000,
+      "end": 1797804000000,
+      "times": {
+        "europe": [
+          1797800400000,
+          1797804000000
+        ],
+        "north-america": [
+          1797825600000,
+          1797829200000
+        ],
+        "south-america": [
+          1797822000000,
+          1797825600000
+        ],
+        "asia": [
+          1797782400000,
+          1797786000000
+        ],
+        "oceania": [
+          1797768000000,
+          1797771600000
+        ]
+      },
+      "type": "minor",
+      "icon": "launch_tower_loot.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "The Blue Gate",
+      "start": 1797800400000,
+      "end": 1797804000000,
+      "times": {
+        "europe": [
+          1797800400000,
+          1797804000000
+        ],
+        "north-america": [
+          1797825600000,
+          1797829200000
+        ],
+        "south-america": [
+          1797822000000,
+          1797825600000
+        ],
+        "asia": [
+          1797782400000,
+          1797786000000
+        ],
+        "oceania": [
+          1797768000000,
+          1797771600000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
     }
   ]
 }
