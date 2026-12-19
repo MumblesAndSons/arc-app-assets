@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:32:19.408Z",
+  "generatedAt": "2026-12-19T21:02:19.260Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-21T07:00:00.000Z",
@@ -130,148 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1797685200000,
-      "end": 1797688800000,
-      "times": {
-        "europe": [
-          1797685200000,
-          1797688800000
-        ],
-        "north-america": [
-          1797710400000,
-          1797714000000
-        ],
-        "south-america": [
-          1797706800000,
-          1797710400000
-        ],
-        "asia": [
-          1797667200000,
-          1797670800000
-        ],
-        "oceania": [
-          1797652800000,
-          1797656400000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Riven Tides",
-      "start": 1797685200000,
-      "end": 1797688800000,
-      "times": {
-        "europe": [
-          1797685200000,
-          1797688800000
-        ],
-        "north-america": [
-          1797710400000,
-          1797714000000
-        ],
-        "south-america": [
-          1797706800000,
-          1797710400000
-        ],
-        "asia": [
-          1797667200000,
-          1797670800000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Spaceport",
-      "start": 1797685200000,
-      "end": 1797688800000,
-      "times": {
-        "europe": [
-          1797685200000,
-          1797688800000
-        ],
-        "north-america": [
-          1797710400000,
-          1797714000000
-        ],
-        "south-america": [
-          1797706800000,
-          1797710400000
-        ],
-        "asia": [
-          1797667200000,
-          1797670800000
-        ],
-        "oceania": [
-          1797652800000,
-          1797656400000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
-      "condition": "Hidden Bunker",
-      "map": "Spaceport",
-      "start": 1797685200000,
-      "end": 1797688800000,
-      "times": {
-        "europe": [
-          1797685200000,
-          1797688800000
-        ],
-        "north-america": [
-          1797710400000,
-          1797714000000
-        ],
-        "south-america": [
-          1797706800000,
-          1797710400000
-        ],
-        "asia": [
-          1797667200000,
-          1797670800000
-        ],
-        "oceania": [
-          1797652800000,
-          1797656400000
-        ]
-      },
-      "type": "major",
-      "icon": "hidden_bunker.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Stella Montis",
-      "start": 1797685200000,
-      "end": 1797688800000,
-      "times": {
-        "europe": [
-          1797685200000,
-          1797688800000
-        ],
-        "north-america": [
-          1797710400000,
-          1797714000000
-        ],
-        "south-america": [
-          1797706800000,
-          1797710400000
-        ],
-        "asia": [
-          1797667200000,
-          1797670800000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
     {
       "condition": "Ceasefire",
       "map": "Buried City",
@@ -1115,20 +973,6 @@
       "icon": "night_raid.png"
     },
     {
-      "condition": "Hurricane",
-      "map": "Dam Battlegrounds",
-      "start": 1797710400000,
-      "end": 1797714000000,
-      "times": {
-        "europe": [
-          1797710400000,
-          1797714000000
-        ]
-      },
-      "type": "major",
-      "icon": "hurricane.png"
-    },
-    {
       "condition": "Matriarch",
       "map": "Dam Battlegrounds",
       "start": 1797710400000,
@@ -1157,20 +1001,6 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Riven Tides",
-      "start": 1797710400000,
-      "end": 1797714000000,
-      "times": {
-        "europe": [
-          1797710400000,
-          1797714000000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
     },
     {
       "condition": "Launch Tower Loot",
