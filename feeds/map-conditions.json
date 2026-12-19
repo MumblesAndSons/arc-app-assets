@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-19T13:02:21.053Z",
+  "generatedAt": "2026-12-19T13:32:29.288Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-20T23:00:00.000Z",
+  "horizonEnd": "2026-12-21T00:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-20T23:00:00.000Z",
-    "north-america": "2026-12-21T06:00:00.000Z",
-    "south-america": "2026-12-21T05:00:00.000Z",
-    "asia": "2026-12-20T18:00:00.000Z",
-    "oceania": "2026-12-20T14:00:00.000Z"
+    "europe": "2026-12-21T00:00:00.000Z",
+    "north-america": "2026-12-21T07:00:00.000Z",
+    "south-america": "2026-12-21T06:00:00.000Z",
+    "asia": "2026-12-20T19:00:00.000Z",
+    "oceania": "2026-12-20T15:00:00.000Z"
   },
   "regions": [
     {
@@ -4895,6 +4895,34 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "ARC Frigate",
+      "map": "Pendola Pass",
+      "start": 1797775200000,
+      "end": 1797778800000,
+      "times": {
+        "europe": [
+          1797775200000,
+          1797778800000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797775200000,
+      "end": 1797778800000,
+      "times": {
+        "europe": [
+          1797775200000,
+          1797778800000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Night Raid",
       "map": "Riven Tides",
       "start": 1797775200000,
@@ -4977,6 +5005,20 @@
       "icon": "hidden_bunker.png"
     },
     {
+      "condition": "Hurricane",
+      "map": "Spaceport",
+      "start": 1797775200000,
+      "end": 1797778800000,
+      "times": {
+        "europe": [
+          1797775200000,
+          1797778800000
+        ]
+      },
+      "type": "major",
+      "icon": "hurricane.png"
+    },
+    {
       "condition": "Ceasefire",
       "map": "Stella Montis",
       "start": 1797775200000,
@@ -5001,6 +5043,20 @@
         "oceania": [
           1797742800000,
           1797746400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "The Blue Gate",
+      "start": 1797775200000,
+      "end": 1797778800000,
+      "times": {
+        "europe": [
+          1797775200000,
+          1797778800000
         ]
       },
       "type": "major",
@@ -5595,6 +5651,32 @@
       "icon": "electromagnetic_storm.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Pendola Pass",
+      "start": 1797793200000,
+      "end": 1797796800000,
+      "times": {
+        "europe": [
+          1797793200000,
+          1797796800000
+        ],
+        "north-america": [
+          1797818400000,
+          1797822000000
+        ],
+        "south-america": [
+          1797814800000,
+          1797818400000
+        ],
+        "asia": [
+          1797775200000,
+          1797778800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Prospecting Probes",
       "map": "Riven Tides",
       "start": 1797793200000,
@@ -5653,6 +5735,32 @@
       },
       "type": "major",
       "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "The Blue Gate",
+      "start": 1797793200000,
+      "end": 1797796800000,
+      "times": {
+        "europe": [
+          1797793200000,
+          1797796800000
+        ],
+        "north-america": [
+          1797818400000,
+          1797822000000
+        ],
+        "south-america": [
+          1797814800000,
+          1797818400000
+        ],
+        "asia": [
+          1797775200000,
+          1797778800000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     },
     {
       "condition": "Bird City",
@@ -5893,6 +6001,36 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "The Blue Gate",
+      "start": 1797807600000,
+      "end": 1797811200000,
+      "times": {
+        "europe": [
+          1797807600000,
+          1797811200000
+        ],
+        "north-america": [
+          1797832800000,
+          1797836400000
+        ],
+        "south-america": [
+          1797829200000,
+          1797832800000
+        ],
+        "asia": [
+          1797789600000,
+          1797793200000
+        ],
+        "oceania": [
+          1797775200000,
+          1797778800000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
