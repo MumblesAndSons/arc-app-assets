@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:32:29.288Z",
+  "generatedAt": "2026-12-19T14:17:19.872Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-21T00:00:00.000Z",
@@ -130,152 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "ARC Frigate",
-      "map": "Buried City",
-      "start": 1797660000000,
-      "end": 1797663600000,
-      "times": {
-        "europe": [
-          1797660000000,
-          1797663600000
-        ],
-        "north-america": [
-          1797685200000,
-          1797688800000
-        ],
-        "south-america": [
-          1797681600000,
-          1797685200000
-        ],
-        "asia": [
-          1797642000000,
-          1797645600000
-        ],
-        "oceania": [
-          1797627600000,
-          1797631200000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Snowblind",
-      "map": "Pendola Pass",
-      "start": 1797660000000,
-      "end": 1797663600000,
-      "times": {
-        "europe": [
-          1797660000000,
-          1797663600000
-        ],
-        "north-america": [
-          1797685200000,
-          1797688800000
-        ],
-        "south-america": [
-          1797681600000,
-          1797685200000
-        ],
-        "asia": [
-          1797642000000,
-          1797645600000
-        ],
-        "oceania": [
-          1797627600000,
-          1797631200000
-        ]
-      },
-      "type": "major",
-      "icon": "snowblind.png"
-    },
-    {
-      "condition": "Launch Tower Loot",
-      "map": "Spaceport",
-      "start": 1797660000000,
-      "end": 1797663600000,
-      "times": {
-        "europe": [
-          1797660000000,
-          1797663600000
-        ],
-        "north-america": [
-          1797685200000,
-          1797688800000
-        ],
-        "south-america": [
-          1797681600000,
-          1797685200000
-        ],
-        "asia": [
-          1797642000000,
-          1797645600000
-        ],
-        "oceania": [
-          1797627600000,
-          1797631200000
-        ]
-      },
-      "type": "minor",
-      "icon": "launch_tower_loot.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Stella Montis",
-      "start": 1797660000000,
-      "end": 1797663600000,
-      "times": {
-        "europe": [
-          1797660000000,
-          1797663600000
-        ],
-        "north-america": [
-          1797685200000,
-          1797688800000
-        ],
-        "south-america": [
-          1797681600000,
-          1797685200000
-        ],
-        "asia": [
-          1797642000000,
-          1797645600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "The Blue Gate",
-      "start": 1797660000000,
-      "end": 1797663600000,
-      "times": {
-        "europe": [
-          1797660000000,
-          1797663600000
-        ],
-        "north-america": [
-          1797685200000,
-          1797688800000
-        ],
-        "south-america": [
-          1797681600000,
-          1797685200000
-        ],
-        "asia": [
-          1797642000000,
-          1797645600000
-        ],
-        "oceania": [
-          1797627600000,
-          1797631200000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -981,20 +835,6 @@
       "icon": "arc_frigate.png"
     },
     {
-      "condition": "Night Raid",
-      "map": "Dam Battlegrounds",
-      "start": 1797681600000,
-      "end": 1797688800000,
-      "times": {
-        "europe": [
-          1797681600000,
-          1797688800000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
-    {
       "condition": "Uncovered Caches",
       "map": "Dam Battlegrounds",
       "start": 1797681600000,
@@ -1139,34 +979,6 @@
       },
       "type": "minor",
       "icon": "bird_city.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Dam Battlegrounds",
-      "start": 1797685200000,
-      "end": 1797688800000,
-      "times": {
-        "europe": [
-          1797685200000,
-          1797688800000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1797685200000,
-      "end": 1797688800000,
-      "times": {
-        "europe": [
-          1797685200000,
-          1797688800000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Night Raid",
