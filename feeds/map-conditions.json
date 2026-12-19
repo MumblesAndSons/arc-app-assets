@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:32:19.613Z",
+  "generatedAt": "2026-12-19T16:02:20.558Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-21T01:00:00.000Z",
@@ -130,126 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Electromagnetic Storm",
-      "map": "Dam Battlegrounds",
-      "start": 1797667200000,
-      "end": 1797670800000,
-      "times": {
-        "europe": [
-          1797667200000,
-          1797670800000
-        ],
-        "north-america": [
-          1797692400000,
-          1797696000000
-        ],
-        "south-america": [
-          1797688800000,
-          1797692400000
-        ],
-        "asia": [
-          1797649200000,
-          1797652800000
-        ],
-        "oceania": [
-          1797634800000,
-          1797638400000
-        ]
-      },
-      "type": "major",
-      "icon": "electromagnetic_storm.png"
-    },
-    {
-      "condition": "Snowblind",
-      "map": "Pendola Pass",
-      "start": 1797667200000,
-      "end": 1797670800000,
-      "times": {
-        "europe": [
-          1797667200000,
-          1797670800000
-        ],
-        "north-america": [
-          1797692400000,
-          1797696000000
-        ],
-        "south-america": [
-          1797688800000,
-          1797692400000
-        ],
-        "asia": [
-          1797649200000,
-          1797652800000
-        ],
-        "oceania": [
-          1797634800000,
-          1797638400000
-        ]
-      },
-      "type": "major",
-      "icon": "snowblind.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Riven Tides",
-      "start": 1797667200000,
-      "end": 1797670800000,
-      "times": {
-        "europe": [
-          1797667200000,
-          1797670800000
-        ],
-        "north-america": [
-          1797692400000,
-          1797696000000
-        ],
-        "south-america": [
-          1797688800000,
-          1797692400000
-        ],
-        "asia": [
-          1797649200000,
-          1797652800000
-        ],
-        "oceania": [
-          1797634800000,
-          1797638400000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Spaceport",
-      "start": 1797667200000,
-      "end": 1797670800000,
-      "times": {
-        "europe": [
-          1797667200000,
-          1797670800000
-        ],
-        "north-america": [
-          1797692400000,
-          1797696000000
-        ],
-        "south-america": [
-          1797688800000,
-          1797692400000
-        ],
-        "asia": [
-          1797649200000,
-          1797652800000
-        ],
-        "oceania": [
-          1797634800000,
-          1797638400000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1183,6 +1063,18 @@
         "europe": [
           1797692400000,
           1797696000000
+        ],
+        "north-america": [
+          1797717600000,
+          1797721200000
+        ],
+        "south-america": [
+          1797714000000,
+          1797717600000
+        ],
+        "asia": [
+          1797674400000,
+          1797678000000
         ]
       },
       "type": "major",
