@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T19:02:20.408Z",
+  "generatedAt": "2026-12-20T19:32:22.229Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-22T05:00:00.000Z",
+  "horizonEnd": "2026-12-22T06:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-22T05:00:00.000Z",
-    "north-america": "2026-12-22T12:00:00.000Z",
-    "south-america": "2026-12-22T11:00:00.000Z",
-    "asia": "2026-12-22T00:00:00.000Z",
-    "oceania": "2026-12-21T20:00:00.000Z"
+    "europe": "2026-12-22T06:00:00.000Z",
+    "north-america": "2026-12-22T13:00:00.000Z",
+    "south-america": "2026-12-22T12:00:00.000Z",
+    "asia": "2026-12-22T01:00:00.000Z",
+    "oceania": "2026-12-21T21:00:00.000Z"
   },
   "regions": [
     {
@@ -5413,6 +5413,34 @@
       "icon": "night_raid.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797883200000,
+      "end": 1797886800000,
+      "times": {
+        "europe": [
+          1797883200000,
+          1797886800000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1797883200000,
+      "end": 1797886800000,
+      "times": {
+        "europe": [
+          1797883200000,
+          1797886800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Close Scrutiny",
       "map": "Spaceport",
       "start": 1797883200000,
@@ -5463,6 +5491,34 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1797883200000,
+      "end": 1797886800000,
+      "times": {
+        "europe": [
+          1797883200000,
+          1797886800000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Close Scrutiny",
+      "map": "The Blue Gate",
+      "start": 1797883200000,
+      "end": 1797886800000,
+      "times": {
+        "europe": [
+          1797883200000,
+          1797886800000
+        ]
+      },
+      "type": "major",
+      "icon": "close_scrutiny.png"
     },
     {
       "condition": "Prospecting Probes",
@@ -6013,6 +6069,32 @@
       "icon": "night_raid.png"
     },
     {
+      "condition": "Hidden Bunker",
+      "map": "Spaceport",
+      "start": 1797901200000,
+      "end": 1797904800000,
+      "times": {
+        "europe": [
+          1797901200000,
+          1797904800000
+        ],
+        "north-america": [
+          1797926400000,
+          1797930000000
+        ],
+        "south-america": [
+          1797922800000,
+          1797926400000
+        ],
+        "asia": [
+          1797883200000,
+          1797886800000
+        ]
+      },
+      "type": "major",
+      "icon": "hidden_bunker.png"
+    },
+    {
       "condition": "Ceasefire",
       "map": "The Blue Gate",
       "start": 1797901200000,
@@ -6161,6 +6243,36 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1797915600000,
+      "end": 1797919200000,
+      "times": {
+        "europe": [
+          1797915600000,
+          1797919200000
+        ],
+        "north-america": [
+          1797940800000,
+          1797944400000
+        ],
+        "south-america": [
+          1797937200000,
+          1797940800000
+        ],
+        "asia": [
+          1797897600000,
+          1797901200000
+        ],
+        "oceania": [
+          1797883200000,
+          1797886800000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     }
   ]
 }
