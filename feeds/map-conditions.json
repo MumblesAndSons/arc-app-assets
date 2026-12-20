@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:17:22.526Z",
+  "generatedAt": "2026-12-20T05:02:25.182Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-21T15:00:00.000Z",
@@ -130,144 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1797714000000,
-      "end": 1797717600000,
-      "times": {
-        "europe": [
-          1797714000000,
-          1797717600000
-        ],
-        "north-america": [
-          1797739200000,
-          1797742800000
-        ],
-        "south-america": [
-          1797735600000,
-          1797739200000
-        ],
-        "asia": [
-          1797696000000,
-          1797699600000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Dam Battlegrounds",
-      "start": 1797714000000,
-      "end": 1797717600000,
-      "times": {
-        "europe": [
-          1797714000000,
-          1797717600000
-        ],
-        "north-america": [
-          1797739200000,
-          1797742800000
-        ],
-        "south-america": [
-          1797735600000,
-          1797739200000
-        ],
-        "asia": [
-          1797696000000,
-          1797699600000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Riven Tides",
-      "start": 1797714000000,
-      "end": 1797717600000,
-      "times": {
-        "europe": [
-          1797714000000,
-          1797717600000
-        ],
-        "north-america": [
-          1797739200000,
-          1797742800000
-        ],
-        "south-america": [
-          1797735600000,
-          1797739200000
-        ],
-        "asia": [
-          1797696000000,
-          1797699600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Hidden Bunker",
-      "map": "Spaceport",
-      "start": 1797714000000,
-      "end": 1797717600000,
-      "times": {
-        "europe": [
-          1797714000000,
-          1797717600000
-        ],
-        "north-america": [
-          1797739200000,
-          1797742800000
-        ],
-        "south-america": [
-          1797735600000,
-          1797739200000
-        ],
-        "asia": [
-          1797696000000,
-          1797699600000
-        ],
-        "oceania": [
-          1797681600000,
-          1797685200000
-        ]
-      },
-      "type": "major",
-      "icon": "hidden_bunker.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "The Blue Gate",
-      "start": 1797714000000,
-      "end": 1797717600000,
-      "times": {
-        "europe": [
-          1797714000000,
-          1797717600000
-        ],
-        "north-america": [
-          1797739200000,
-          1797742800000
-        ],
-        "south-america": [
-          1797735600000,
-          1797739200000
-        ],
-        "asia": [
-          1797696000000,
-          1797699600000
-        ],
-        "oceania": [
-          1797681600000,
-          1797685200000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1111,6 +973,22 @@
         "europe": [
           1797739200000,
           1797742800000
+        ],
+        "north-america": [
+          1797764400000,
+          1797768000000
+        ],
+        "south-america": [
+          1797760800000,
+          1797764400000
+        ],
+        "asia": [
+          1797721200000,
+          1797724800000
+        ],
+        "oceania": [
+          1797706800000,
+          1797710400000
         ]
       },
       "type": "major",
@@ -1145,20 +1023,6 @@
       },
       "type": "minor",
       "icon": "harvester.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Spaceport",
-      "start": 1797739200000,
-      "end": 1797742800000,
-      "times": {
-        "europe": [
-          1797739200000,
-          1797742800000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
     },
     {
       "condition": "Night Raid",
