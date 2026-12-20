@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:32:43.112Z",
+  "generatedAt": "2026-12-20T22:02:19.772Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-22T08:00:00.000Z",
@@ -122,152 +122,9 @@
       "name": "Snowblind",
       "type": "major",
       "icon": "snowblind.png"
-    },
-    {
-      "name": "Uncovered Caches",
-      "type": "minor",
-      "icon": "uncovered_caches.png"
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1797775200000,
-      "end": 1797778800000,
-      "times": {
-        "europe": [
-          1797775200000,
-          1797778800000
-        ],
-        "north-america": [
-          1797800400000,
-          1797804000000
-        ],
-        "south-america": [
-          1797796800000,
-          1797800400000
-        ],
-        "asia": [
-          1797757200000,
-          1797760800000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Riven Tides",
-      "start": 1797775200000,
-      "end": 1797778800000,
-      "times": {
-        "europe": [
-          1797775200000,
-          1797778800000
-        ],
-        "north-america": [
-          1797800400000,
-          1797804000000
-        ],
-        "south-america": [
-          1797796800000,
-          1797800400000
-        ],
-        "asia": [
-          1797757200000,
-          1797760800000
-        ],
-        "oceania": [
-          1797742800000,
-          1797746400000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Spaceport",
-      "start": 1797775200000,
-      "end": 1797778800000,
-      "times": {
-        "europe": [
-          1797775200000,
-          1797778800000
-        ],
-        "north-america": [
-          1797800400000,
-          1797804000000
-        ],
-        "south-america": [
-          1797796800000,
-          1797800400000
-        ],
-        "asia": [
-          1797757200000,
-          1797760800000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
-      "condition": "Hidden Bunker",
-      "map": "Spaceport",
-      "start": 1797775200000,
-      "end": 1797778800000,
-      "times": {
-        "europe": [
-          1797775200000,
-          1797778800000
-        ],
-        "north-america": [
-          1797800400000,
-          1797804000000
-        ],
-        "south-america": [
-          1797796800000,
-          1797800400000
-        ],
-        "asia": [
-          1797757200000,
-          1797760800000
-        ]
-      },
-      "type": "major",
-      "icon": "hidden_bunker.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Stella Montis",
-      "start": 1797775200000,
-      "end": 1797778800000,
-      "times": {
-        "europe": [
-          1797775200000,
-          1797778800000
-        ],
-        "north-america": [
-          1797800400000,
-          1797804000000
-        ],
-        "south-america": [
-          1797796800000,
-          1797800400000
-        ],
-        "asia": [
-          1797757200000,
-          1797760800000
-        ],
-        "oceania": [
-          1797742800000,
-          1797746400000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
     {
       "condition": "Ceasefire",
       "map": "Buried City",
@@ -1109,20 +966,6 @@
       },
       "type": "major",
       "icon": "night_raid.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Dam Battlegrounds",
-      "start": 1797800400000,
-      "end": 1797804000000,
-      "times": {
-        "europe": [
-          1797800400000,
-          1797804000000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
     },
     {
       "condition": "Matriarch",
