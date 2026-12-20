@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:02:15.642Z",
+  "generatedAt": "2026-12-20T12:32:19.349Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-21T21:00:00.000Z",
@@ -5549,18 +5549,6 @@
         "europe": [
           1797858000000,
           1797861600000
-        ],
-        "north-america": [
-          1797883200000,
-          1797886800000
-        ],
-        "south-america": [
-          1797879600000,
-          1797883200000
-        ],
-        "asia": [
-          1797840000000,
-          1797843600000
         ]
       },
       "type": "major",
@@ -5597,6 +5585,20 @@
       "icon": "matriarch.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797858000000,
+      "end": 1797861600000,
+      "times": {
+        "europe": [
+          1797858000000,
+          1797861600000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Cold Snap",
       "map": "Riven Tides",
       "start": 1797858000000,
@@ -5605,18 +5607,6 @@
         "europe": [
           1797858000000,
           1797861600000
-        ],
-        "north-america": [
-          1797883200000,
-          1797886800000
-        ],
-        "south-america": [
-          1797879600000,
-          1797883200000
-        ],
-        "asia": [
-          1797840000000,
-          1797843600000
         ]
       },
       "type": "major",
@@ -6197,6 +6187,32 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Pendola Pass",
+      "start": 1797876000000,
+      "end": 1797879600000,
+      "times": {
+        "europe": [
+          1797876000000,
+          1797879600000
+        ],
+        "north-america": [
+          1797901200000,
+          1797904800000
+        ],
+        "south-america": [
+          1797897600000,
+          1797901200000
+        ],
+        "asia": [
+          1797858000000,
+          1797861600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Hurricane",
       "map": "Spaceport",
       "start": 1797876000000,
@@ -6255,6 +6271,32 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1797876000000,
+      "end": 1797879600000,
+      "times": {
+        "europe": [
+          1797876000000,
+          1797879600000
+        ],
+        "north-america": [
+          1797901200000,
+          1797904800000
+        ],
+        "south-america": [
+          1797897600000,
+          1797901200000
+        ],
+        "asia": [
+          1797858000000,
+          1797861600000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     },
     {
       "condition": "Matriarch",
