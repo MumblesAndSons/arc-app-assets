@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:32:19.639Z",
+  "generatedAt": "2026-12-20T02:02:21.204Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-21T12:00:00.000Z",
@@ -131,148 +131,6 @@
   ],
   "entries": [
     {
-      "condition": "Electromagnetic Storm",
-      "map": "Dam Battlegrounds",
-      "start": 1797703200000,
-      "end": 1797706800000,
-      "times": {
-        "europe": [
-          1797703200000,
-          1797706800000
-        ],
-        "north-america": [
-          1797728400000,
-          1797732000000
-        ],
-        "south-america": [
-          1797724800000,
-          1797728400000
-        ],
-        "asia": [
-          1797685200000,
-          1797688800000
-        ],
-        "oceania": [
-          1797670800000,
-          1797674400000
-        ]
-      },
-      "type": "major",
-      "icon": "electromagnetic_storm.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Pendola Pass",
-      "start": 1797703200000,
-      "end": 1797706800000,
-      "times": {
-        "europe": [
-          1797703200000,
-          1797706800000
-        ],
-        "north-america": [
-          1797728400000,
-          1797732000000
-        ],
-        "south-america": [
-          1797724800000,
-          1797728400000
-        ],
-        "asia": [
-          1797685200000,
-          1797688800000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Prospecting Probes",
-      "map": "Riven Tides",
-      "start": 1797703200000,
-      "end": 1797706800000,
-      "times": {
-        "europe": [
-          1797703200000,
-          1797706800000
-        ],
-        "north-america": [
-          1797728400000,
-          1797732000000
-        ],
-        "south-america": [
-          1797724800000,
-          1797728400000
-        ],
-        "asia": [
-          1797685200000,
-          1797688800000
-        ]
-      },
-      "type": "minor",
-      "icon": "prospecting_probes.png"
-    },
-    {
-      "condition": "ARC Frigate",
-      "map": "Spaceport",
-      "start": 1797703200000,
-      "end": 1797706800000,
-      "times": {
-        "europe": [
-          1797703200000,
-          1797706800000
-        ],
-        "north-america": [
-          1797728400000,
-          1797732000000
-        ],
-        "south-america": [
-          1797724800000,
-          1797728400000
-        ],
-        "asia": [
-          1797685200000,
-          1797688800000
-        ],
-        "oceania": [
-          1797670800000,
-          1797674400000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "The Blue Gate",
-      "start": 1797703200000,
-      "end": 1797706800000,
-      "times": {
-        "europe": [
-          1797703200000,
-          1797706800000
-        ],
-        "north-america": [
-          1797728400000,
-          1797732000000
-        ],
-        "south-america": [
-          1797724800000,
-          1797728400000
-        ],
-        "asia": [
-          1797685200000,
-          1797688800000
-        ],
-        "oceania": [
-          1797670800000,
-          1797674400000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
       "condition": "Bird City",
       "map": "Buried City",
       "start": 1797706800000,
@@ -1103,20 +961,6 @@
       "icon": "cold_snap.png"
     },
     {
-      "condition": "Harvester",
-      "map": "Dam Battlegrounds",
-      "start": 1797728400000,
-      "end": 1797732000000,
-      "times": {
-        "europe": [
-          1797728400000,
-          1797732000000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
       "condition": "Matriarch",
       "map": "Dam Battlegrounds",
       "start": 1797728400000,
@@ -1147,20 +991,6 @@
       "icon": "matriarch.png"
     },
     {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1797728400000,
-      "end": 1797732000000,
-      "times": {
-        "europe": [
-          1797728400000,
-          1797732000000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
-    },
-    {
       "condition": "Ceasefire",
       "map": "Riven Tides",
       "start": 1797728400000,
@@ -1169,6 +999,18 @@
         "europe": [
           1797728400000,
           1797732000000
+        ],
+        "north-america": [
+          1797753600000,
+          1797757200000
+        ],
+        "south-america": [
+          1797750000000,
+          1797753600000
+        ],
+        "asia": [
+          1797710400000,
+          1797714000000
         ]
       },
       "type": "major",
