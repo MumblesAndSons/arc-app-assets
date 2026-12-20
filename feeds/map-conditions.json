@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T04:02:21.115Z",
+  "generatedAt": "2026-12-20T04:17:22.526Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-21T14:00:00.000Z",
+  "horizonEnd": "2026-12-21T15:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-21T14:00:00.000Z",
-    "north-america": "2026-12-21T21:00:00.000Z",
-    "south-america": "2026-12-21T20:00:00.000Z",
-    "asia": "2026-12-21T09:00:00.000Z",
-    "oceania": "2026-12-21T05:00:00.000Z"
+    "europe": "2026-12-21T15:00:00.000Z",
+    "north-america": "2026-12-21T22:00:00.000Z",
+    "south-america": "2026-12-21T21:00:00.000Z",
+    "asia": "2026-12-21T10:00:00.000Z",
+    "oceania": "2026-12-21T06:00:00.000Z"
   },
   "regions": [
     {
@@ -5307,6 +5307,48 @@
       "icon": "arc_frigate.png"
     },
     {
+      "condition": "Electromagnetic Storm",
+      "map": "Dam Battlegrounds",
+      "start": 1797829200000,
+      "end": 1797832800000,
+      "times": {
+        "europe": [
+          1797829200000,
+          1797832800000
+        ]
+      },
+      "type": "major",
+      "icon": "electromagnetic_storm.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Dam Battlegrounds",
+      "start": 1797829200000,
+      "end": 1797832800000,
+      "times": {
+        "europe": [
+          1797829200000,
+          1797832800000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1797829200000,
+      "end": 1797832800000,
+      "times": {
+        "europe": [
+          1797829200000,
+          1797832800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Close Scrutiny",
       "map": "Spaceport",
       "start": 1797829200000,
@@ -5361,6 +5403,20 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Lush Blooms",
+      "map": "The Blue Gate",
+      "start": 1797829200000,
+      "end": 1797832800000,
+      "times": {
+        "europe": [
+          1797829200000,
+          1797832800000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
     },
     {
       "condition": "Matriarch",
@@ -5963,6 +6019,32 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "Electromagnetic Storm",
+      "map": "Dam Battlegrounds",
+      "start": 1797847200000,
+      "end": 1797850800000,
+      "times": {
+        "europe": [
+          1797847200000,
+          1797850800000
+        ],
+        "north-america": [
+          1797872400000,
+          1797876000000
+        ],
+        "south-america": [
+          1797868800000,
+          1797872400000
+        ],
+        "asia": [
+          1797829200000,
+          1797832800000
+        ]
+      },
+      "type": "major",
+      "icon": "electromagnetic_storm.png"
+    },
+    {
       "condition": "Ceasefire",
       "map": "Pendola Pass",
       "start": 1797847200000,
@@ -6021,6 +6103,32 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1797847200000,
+      "end": 1797850800000,
+      "times": {
+        "europe": [
+          1797847200000,
+          1797850800000
+        ],
+        "north-america": [
+          1797872400000,
+          1797876000000
+        ],
+        "south-america": [
+          1797868800000,
+          1797872400000
+        ],
+        "asia": [
+          1797829200000,
+          1797832800000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     },
     {
       "condition": "Matriarch",
@@ -6171,6 +6279,36 @@
       },
       "type": "minor",
       "icon": "launch_tower_loot.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1797861600000,
+      "end": 1797865200000,
+      "times": {
+        "europe": [
+          1797861600000,
+          1797865200000
+        ],
+        "north-america": [
+          1797886800000,
+          1797890400000
+        ],
+        "south-america": [
+          1797883200000,
+          1797886800000
+        ],
+        "asia": [
+          1797843600000,
+          1797847200000
+        ],
+        "oceania": [
+          1797829200000,
+          1797832800000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
     }
   ]
 }
