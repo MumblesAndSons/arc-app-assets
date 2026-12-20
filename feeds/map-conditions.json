@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T00:02:22.067Z",
+  "generatedAt": "2026-12-20T00:47:20.822Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-21T10:00:00.000Z",
+  "horizonEnd": "2026-12-21T11:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-21T10:00:00.000Z",
-    "north-america": "2026-12-21T17:00:00.000Z",
-    "south-america": "2026-12-21T16:00:00.000Z",
-    "asia": "2026-12-21T05:00:00.000Z",
-    "oceania": "2026-12-21T01:00:00.000Z"
+    "europe": "2026-12-21T11:00:00.000Z",
+    "north-america": "2026-12-21T18:00:00.000Z",
+    "south-america": "2026-12-21T17:00:00.000Z",
+    "asia": "2026-12-21T06:00:00.000Z",
+    "oceania": "2026-12-21T02:00:00.000Z"
   },
   "regions": [
     {
@@ -5241,6 +5241,34 @@
       "icon": "prospecting_probes.png"
     },
     {
+      "condition": "Harvester",
+      "map": "Dam Battlegrounds",
+      "start": 1797814800000,
+      "end": 1797818400000,
+      "times": {
+        "europe": [
+          1797814800000,
+          1797818400000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797814800000,
+      "end": 1797818400000,
+      "times": {
+        "europe": [
+          1797814800000,
+          1797818400000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Ceasefire",
       "map": "Spaceport",
       "start": 1797814800000,
@@ -5909,6 +5937,32 @@
       "icon": "ceasefire.png"
     },
     {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1797832800000,
+      "end": 1797836400000,
+      "times": {
+        "europe": [
+          1797832800000,
+          1797836400000
+        ],
+        "north-america": [
+          1797858000000,
+          1797861600000
+        ],
+        "south-america": [
+          1797854400000,
+          1797858000000
+        ],
+        "asia": [
+          1797814800000,
+          1797818400000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
       "condition": "Night Raid",
       "map": "Stella Montis",
       "start": 1797832800000,
@@ -5937,6 +5991,32 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "Electromagnetic Storm",
+      "map": "The Blue Gate",
+      "start": 1797832800000,
+      "end": 1797836400000,
+      "times": {
+        "europe": [
+          1797832800000,
+          1797836400000
+        ],
+        "north-america": [
+          1797858000000,
+          1797861600000
+        ],
+        "south-america": [
+          1797854400000,
+          1797858000000
+        ],
+        "asia": [
+          1797814800000,
+          1797818400000
+        ]
+      },
+      "type": "major",
+      "icon": "electromagnetic_storm.png"
     },
     {
       "condition": "Lush Blooms",
@@ -5997,6 +6077,96 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1797847200000,
+      "end": 1797850800000,
+      "times": {
+        "europe": [
+          1797847200000,
+          1797850800000
+        ],
+        "north-america": [
+          1797872400000,
+          1797876000000
+        ],
+        "south-america": [
+          1797868800000,
+          1797872400000
+        ],
+        "asia": [
+          1797829200000,
+          1797832800000
+        ],
+        "oceania": [
+          1797814800000,
+          1797818400000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Pendola Pass",
+      "start": 1797847200000,
+      "end": 1797850800000,
+      "times": {
+        "europe": [
+          1797847200000,
+          1797850800000
+        ],
+        "north-america": [
+          1797872400000,
+          1797876000000
+        ],
+        "south-america": [
+          1797868800000,
+          1797872400000
+        ],
+        "asia": [
+          1797829200000,
+          1797832800000
+        ],
+        "oceania": [
+          1797814800000,
+          1797818400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1797847200000,
+      "end": 1797850800000,
+      "times": {
+        "europe": [
+          1797847200000,
+          1797850800000
+        ],
+        "north-america": [
+          1797872400000,
+          1797876000000
+        ],
+        "south-america": [
+          1797868800000,
+          1797872400000
+        ],
+        "asia": [
+          1797829200000,
+          1797832800000
+        ],
+        "oceania": [
+          1797814800000,
+          1797818400000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
     }
   ]
 }
