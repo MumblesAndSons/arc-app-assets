@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:32:18.590Z",
+  "generatedAt": "2026-12-20T21:02:20.061Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-22T07:00:00.000Z",
@@ -130,148 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "ARC Frigate",
-      "map": "Buried City",
-      "start": 1797771600000,
-      "end": 1797775200000,
-      "times": {
-        "europe": [
-          1797771600000,
-          1797775200000
-        ],
-        "north-america": [
-          1797796800000,
-          1797800400000
-        ],
-        "south-america": [
-          1797793200000,
-          1797796800000
-        ],
-        "asia": [
-          1797753600000,
-          1797757200000
-        ],
-        "oceania": [
-          1797739200000,
-          1797742800000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Uncovered Caches",
-      "map": "Dam Battlegrounds",
-      "start": 1797771600000,
-      "end": 1797775200000,
-      "times": {
-        "europe": [
-          1797771600000,
-          1797775200000
-        ],
-        "north-america": [
-          1797796800000,
-          1797800400000
-        ],
-        "south-america": [
-          1797793200000,
-          1797796800000
-        ],
-        "asia": [
-          1797753600000,
-          1797757200000
-        ],
-        "oceania": [
-          1797739200000,
-          1797742800000
-        ]
-      },
-      "type": "minor",
-      "icon": "uncovered_caches.png"
-    },
-    {
-      "condition": "Snowblind",
-      "map": "Pendola Pass",
-      "start": 1797771600000,
-      "end": 1797775200000,
-      "times": {
-        "europe": [
-          1797771600000,
-          1797775200000
-        ],
-        "north-america": [
-          1797796800000,
-          1797800400000
-        ],
-        "south-america": [
-          1797793200000,
-          1797796800000
-        ],
-        "asia": [
-          1797753600000,
-          1797757200000
-        ],
-        "oceania": [
-          1797739200000,
-          1797742800000
-        ]
-      },
-      "type": "major",
-      "icon": "snowblind.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Riven Tides",
-      "start": 1797771600000,
-      "end": 1797775200000,
-      "times": {
-        "europe": [
-          1797771600000,
-          1797775200000
-        ],
-        "north-america": [
-          1797796800000,
-          1797800400000
-        ],
-        "south-america": [
-          1797793200000,
-          1797796800000
-        ],
-        "asia": [
-          1797753600000,
-          1797757200000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "The Blue Gate",
-      "start": 1797771600000,
-      "end": 1797775200000,
-      "times": {
-        "europe": [
-          1797771600000,
-          1797775200000
-        ],
-        "north-america": [
-          1797796800000,
-          1797800400000
-        ],
-        "south-america": [
-          1797793200000,
-          1797796800000
-        ],
-        "asia": [
-          1797753600000,
-          1797757200000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1195,34 +1053,6 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Cold Snap",
-      "map": "Riven Tides",
-      "start": 1797796800000,
-      "end": 1797800400000,
-      "times": {
-        "europe": [
-          1797796800000,
-          1797800400000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "Lush Blooms",
-      "map": "Riven Tides",
-      "start": 1797796800000,
-      "end": 1797800400000,
-      "times": {
-        "europe": [
-          1797796800000,
-          1797800400000
-        ]
-      },
-      "type": "minor",
-      "icon": "lush_blooms.png"
     },
     {
       "condition": "Harvester",
