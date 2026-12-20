@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:17:21.785Z",
+  "generatedAt": "2026-12-20T08:02:20.254Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-21T18:00:00.000Z",
@@ -130,148 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1797724800000,
-      "end": 1797728400000,
-      "times": {
-        "europe": [
-          1797724800000,
-          1797728400000
-        ],
-        "north-america": [
-          1797750000000,
-          1797753600000
-        ],
-        "south-america": [
-          1797746400000,
-          1797750000000
-        ],
-        "asia": [
-          1797706800000,
-          1797710400000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Buried City",
-      "start": 1797724800000,
-      "end": 1797728400000,
-      "times": {
-        "europe": [
-          1797724800000,
-          1797728400000
-        ],
-        "north-america": [
-          1797750000000,
-          1797753600000
-        ],
-        "south-america": [
-          1797746400000,
-          1797750000000
-        ],
-        "asia": [
-          1797706800000,
-          1797710400000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Dam Battlegrounds",
-      "start": 1797724800000,
-      "end": 1797728400000,
-      "times": {
-        "europe": [
-          1797724800000,
-          1797728400000
-        ],
-        "north-america": [
-          1797750000000,
-          1797753600000
-        ],
-        "south-america": [
-          1797746400000,
-          1797750000000
-        ],
-        "asia": [
-          1797706800000,
-          1797710400000
-        ],
-        "oceania": [
-          1797692400000,
-          1797696000000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
-      "condition": "Snowblind",
-      "map": "Pendola Pass",
-      "start": 1797724800000,
-      "end": 1797728400000,
-      "times": {
-        "europe": [
-          1797724800000,
-          1797728400000
-        ],
-        "north-america": [
-          1797750000000,
-          1797753600000
-        ],
-        "south-america": [
-          1797746400000,
-          1797750000000
-        ],
-        "asia": [
-          1797706800000,
-          1797710400000
-        ],
-        "oceania": [
-          1797692400000,
-          1797696000000
-        ]
-      },
-      "type": "major",
-      "icon": "snowblind.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Stella Montis",
-      "start": 1797724800000,
-      "end": 1797728400000,
-      "times": {
-        "europe": [
-          1797724800000,
-          1797728400000
-        ],
-        "north-america": [
-          1797750000000,
-          1797753600000
-        ],
-        "south-america": [
-          1797746400000,
-          1797750000000
-        ],
-        "asia": [
-          1797706800000,
-          1797710400000
-        ],
-        "oceania": [
-          1797692400000,
-          1797696000000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
     {
       "condition": "Cold Snap",
       "map": "Buried City",
@@ -1177,34 +1035,6 @@
       },
       "type": "major",
       "icon": "snowblind.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Spaceport",
-      "start": 1797750000000,
-      "end": 1797753600000,
-      "times": {
-        "europe": [
-          1797750000000,
-          1797753600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Spaceport",
-      "start": 1797750000000,
-      "end": 1797753600000,
-      "times": {
-        "europe": [
-          1797750000000,
-          1797753600000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
     },
     {
       "condition": "Launch Tower Loot",
