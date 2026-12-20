@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T22:02:19.772Z",
+  "generatedAt": "2026-12-20T22:47:20.094Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-22T08:00:00.000Z",
+  "horizonEnd": "2026-12-22T09:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-22T08:00:00.000Z",
-    "north-america": "2026-12-22T15:00:00.000Z",
-    "south-america": "2026-12-22T14:00:00.000Z",
-    "asia": "2026-12-22T03:00:00.000Z",
-    "oceania": "2026-12-21T23:00:00.000Z"
+    "europe": "2026-12-22T09:00:00.000Z",
+    "north-america": "2026-12-22T16:00:00.000Z",
+    "south-america": "2026-12-22T15:00:00.000Z",
+    "asia": "2026-12-22T04:00:00.000Z",
+    "oceania": "2026-12-22T00:00:00.000Z"
   },
   "regions": [
     {
@@ -5372,6 +5372,20 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Dam Battlegrounds",
+      "start": 1797894000000,
+      "end": 1797897600000,
+      "times": {
+        "europe": [
+          1797894000000,
+          1797897600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Cold Snap",
       "map": "Dam Battlegrounds",
       "start": 1797894000000,
@@ -5398,6 +5412,34 @@
       "icon": "cold_snap.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797894000000,
+      "end": 1797897600000,
+      "times": {
+        "europe": [
+          1797894000000,
+          1797897600000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1797894000000,
+      "end": 1797897600000,
+      "times": {
+        "europe": [
+          1797894000000,
+          1797897600000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
       "condition": "Ceasefire",
       "map": "Riven Tides",
       "start": 1797894000000,
@@ -5422,6 +5464,20 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1797894000000,
+      "end": 1797897600000,
+      "times": {
+        "europe": [
+          1797894000000,
+          1797897600000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     },
     {
       "condition": "Night Raid",
@@ -6014,6 +6070,110 @@
       "icon": "matriarch.png"
     },
     {
+      "condition": "ARC Frigate",
+      "map": "Pendola Pass",
+      "start": 1797912000000,
+      "end": 1797915600000,
+      "times": {
+        "europe": [
+          1797912000000,
+          1797915600000
+        ],
+        "north-america": [
+          1797937200000,
+          1797940800000
+        ],
+        "south-america": [
+          1797933600000,
+          1797937200000
+        ],
+        "asia": [
+          1797894000000,
+          1797897600000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1797912000000,
+      "end": 1797915600000,
+      "times": {
+        "europe": [
+          1797912000000,
+          1797915600000
+        ],
+        "north-america": [
+          1797937200000,
+          1797940800000
+        ],
+        "south-america": [
+          1797933600000,
+          1797937200000
+        ],
+        "asia": [
+          1797894000000,
+          1797897600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Launch Tower Loot",
+      "map": "Spaceport",
+      "start": 1797912000000,
+      "end": 1797915600000,
+      "times": {
+        "europe": [
+          1797912000000,
+          1797915600000
+        ],
+        "north-america": [
+          1797937200000,
+          1797940800000
+        ],
+        "south-america": [
+          1797933600000,
+          1797937200000
+        ],
+        "asia": [
+          1797894000000,
+          1797897600000
+        ]
+      },
+      "type": "minor",
+      "icon": "launch_tower_loot.png"
+    },
+    {
+      "condition": "Lush Blooms",
+      "map": "The Blue Gate",
+      "start": 1797912000000,
+      "end": 1797915600000,
+      "times": {
+        "europe": [
+          1797912000000,
+          1797915600000
+        ],
+        "north-america": [
+          1797937200000,
+          1797940800000
+        ],
+        "south-america": [
+          1797933600000,
+          1797937200000
+        ],
+        "asia": [
+          1797894000000,
+          1797897600000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
+    },
+    {
       "condition": "Harvester",
       "map": "The Blue Gate",
       "start": 1797915600000,
@@ -6162,6 +6322,36 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Spaceport",
+      "start": 1797926400000,
+      "end": 1797930000000,
+      "times": {
+        "europe": [
+          1797926400000,
+          1797930000000
+        ],
+        "north-america": [
+          1797951600000,
+          1797955200000
+        ],
+        "south-america": [
+          1797948000000,
+          1797951600000
+        ],
+        "asia": [
+          1797908400000,
+          1797912000000
+        ],
+        "oceania": [
+          1797894000000,
+          1797897600000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
     }
   ]
 }
