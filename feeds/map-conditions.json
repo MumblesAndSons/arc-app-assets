@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:17:22.054Z",
+  "generatedAt": "2026-12-21T23:02:21.657Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-23T09:00:00.000Z",
@@ -125,110 +125,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Ceasefire",
-      "map": "Buried City",
-      "start": 1797865200000,
-      "end": 1797868800000,
-      "times": {
-        "europe": [
-          1797865200000,
-          1797868800000
-        ],
-        "north-america": [
-          1797890400000,
-          1797894000000
-        ],
-        "south-america": [
-          1797886800000,
-          1797890400000
-        ],
-        "asia": [
-          1797847200000,
-          1797850800000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "ARC Frigate",
-      "map": "Dam Battlegrounds",
-      "start": 1797865200000,
-      "end": 1797868800000,
-      "times": {
-        "europe": [
-          1797865200000,
-          1797868800000
-        ],
-        "north-america": [
-          1797890400000,
-          1797894000000
-        ],
-        "south-america": [
-          1797886800000,
-          1797890400000
-        ],
-        "asia": [
-          1797847200000,
-          1797850800000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Spaceport",
-      "start": 1797865200000,
-      "end": 1797868800000,
-      "times": {
-        "europe": [
-          1797865200000,
-          1797868800000
-        ],
-        "north-america": [
-          1797890400000,
-          1797894000000
-        ],
-        "south-america": [
-          1797886800000,
-          1797890400000
-        ],
-        "asia": [
-          1797847200000,
-          1797850800000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
-      "condition": "Electromagnetic Storm",
-      "map": "The Blue Gate",
-      "start": 1797865200000,
-      "end": 1797868800000,
-      "times": {
-        "europe": [
-          1797865200000,
-          1797868800000
-        ],
-        "north-america": [
-          1797890400000,
-          1797894000000
-        ],
-        "south-america": [
-          1797886800000,
-          1797890400000
-        ],
-        "asia": [
-          1797847200000,
-          1797850800000
-        ]
-      },
-      "type": "major",
-      "icon": "electromagnetic_storm.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -968,20 +864,6 @@
       "icon": "locked_gate.png"
     },
     {
-      "condition": "Harvester",
-      "map": "Dam Battlegrounds",
-      "start": 1797890400000,
-      "end": 1797894000000,
-      "times": {
-        "europe": [
-          1797890400000,
-          1797894000000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
       "condition": "Prospecting Probes",
       "map": "Dam Battlegrounds",
       "start": 1797890400000,
@@ -1006,20 +888,6 @@
       },
       "type": "minor",
       "icon": "prospecting_probes.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1797890400000,
-      "end": 1797894000000,
-      "times": {
-        "europe": [
-          1797890400000,
-          1797894000000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Ceasefire",
@@ -1072,20 +940,6 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "The Blue Gate",
-      "start": 1797890400000,
-      "end": 1797894000000,
-      "times": {
-        "europe": [
-          1797890400000,
-          1797894000000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
     },
     {
       "condition": "Locked Gate",
