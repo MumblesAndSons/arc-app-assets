@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:02:18.747Z",
+  "generatedAt": "2026-12-21T13:32:20.553Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-22T23:00:00.000Z",
@@ -5414,18 +5414,6 @@
         "europe": [
           1797948000000,
           1797951600000
-        ],
-        "north-america": [
-          1797973200000,
-          1797976800000
-        ],
-        "south-america": [
-          1797969600000,
-          1797973200000
-        ],
-        "asia": [
-          1797930000000,
-          1797933600000
         ]
       },
       "type": "major",
@@ -5440,26 +5428,38 @@
         "europe": [
           1797948000000,
           1797951600000
-        ],
-        "north-america": [
-          1797973200000,
-          1797976800000
-        ],
-        "south-america": [
-          1797969600000,
-          1797973200000
-        ],
-        "asia": [
-          1797930000000,
-          1797933600000
-        ],
-        "oceania": [
-          1797915600000,
-          1797919200000
         ]
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797948000000,
+      "end": 1797951600000,
+      "times": {
+        "europe": [
+          1797948000000,
+          1797951600000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1797948000000,
+      "end": 1797951600000,
+      "times": {
+        "europe": [
+          1797948000000,
+          1797951600000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
     },
     {
       "condition": "Cold Snap",
@@ -5496,18 +5496,6 @@
         "europe": [
           1797948000000,
           1797951600000
-        ],
-        "north-america": [
-          1797973200000,
-          1797976800000
-        ],
-        "south-america": [
-          1797969600000,
-          1797973200000
-        ],
-        "asia": [
-          1797930000000,
-          1797933600000
         ]
       },
       "type": "minor",
@@ -5538,6 +5526,20 @@
       },
       "type": "major",
       "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "The Blue Gate",
+      "start": 1797948000000,
+      "end": 1797951600000,
+      "times": {
+        "europe": [
+          1797948000000,
+          1797951600000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
     },
     {
       "condition": "Bird City",
@@ -6062,6 +6064,32 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "Ceasefire",
+      "map": "Pendola Pass",
+      "start": 1797966000000,
+      "end": 1797969600000,
+      "times": {
+        "europe": [
+          1797966000000,
+          1797969600000
+        ],
+        "north-america": [
+          1797991200000,
+          1797994800000
+        ],
+        "south-america": [
+          1797987600000,
+          1797991200000
+        ],
+        "asia": [
+          1797948000000,
+          1797951600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Hurricane",
       "map": "Spaceport",
       "start": 1797966000000,
@@ -6120,6 +6148,32 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "The Blue Gate",
+      "start": 1797966000000,
+      "end": 1797969600000,
+      "times": {
+        "europe": [
+          1797966000000,
+          1797969600000
+        ],
+        "north-america": [
+          1797991200000,
+          1797994800000
+        ],
+        "south-america": [
+          1797987600000,
+          1797991200000
+        ],
+        "asia": [
+          1797948000000,
+          1797951600000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
     },
     {
       "condition": "Matriarch",
