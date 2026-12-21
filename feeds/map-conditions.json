@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T22:02:21.016Z",
+  "generatedAt": "2026-12-21T22:17:22.054Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-23T08:00:00.000Z",
+  "horizonEnd": "2026-12-23T09:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-23T08:00:00.000Z",
-    "north-america": "2026-12-23T15:00:00.000Z",
-    "south-america": "2026-12-23T14:00:00.000Z",
-    "asia": "2026-12-23T03:00:00.000Z",
-    "oceania": "2026-12-22T23:00:00.000Z"
+    "europe": "2026-12-23T09:00:00.000Z",
+    "north-america": "2026-12-23T16:00:00.000Z",
+    "south-america": "2026-12-23T15:00:00.000Z",
+    "asia": "2026-12-23T04:00:00.000Z",
+    "oceania": "2026-12-23T00:00:00.000Z"
   },
   "regions": [
     {
@@ -5332,6 +5332,20 @@
       "icon": "cold_snap.png"
     },
     {
+      "condition": "Harvester",
+      "map": "Dam Battlegrounds",
+      "start": 1797980400000,
+      "end": 1797984000000,
+      "times": {
+        "europe": [
+          1797980400000,
+          1797984000000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
       "condition": "Prospecting Probes",
       "map": "Dam Battlegrounds",
       "start": 1797980400000,
@@ -5356,6 +5370,20 @@
       },
       "type": "minor",
       "icon": "prospecting_probes.png"
+    },
+    {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797980400000,
+      "end": 1797984000000,
+      "times": {
+        "europe": [
+          1797980400000,
+          1797984000000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
     },
     {
       "condition": "Ceasefire",
@@ -5962,6 +5990,32 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "Hurricane",
+      "map": "Dam Battlegrounds",
+      "start": 1797998400000,
+      "end": 1798002000000,
+      "times": {
+        "europe": [
+          1797998400000,
+          1798002000000
+        ],
+        "north-america": [
+          1798023600000,
+          1798027200000
+        ],
+        "south-america": [
+          1798020000000,
+          1798023600000
+        ],
+        "asia": [
+          1797980400000,
+          1797984000000
+        ]
+      },
+      "type": "major",
+      "icon": "hurricane.png"
+    },
+    {
       "condition": "Ceasefire",
       "map": "Pendola Pass",
       "start": 1797998400000,
@@ -6200,6 +6254,66 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1798012800000,
+      "end": 1798016400000,
+      "times": {
+        "europe": [
+          1798012800000,
+          1798016400000
+        ],
+        "north-america": [
+          1798038000000,
+          1798041600000
+        ],
+        "south-america": [
+          1798034400000,
+          1798038000000
+        ],
+        "asia": [
+          1797994800000,
+          1797998400000
+        ],
+        "oceania": [
+          1797980400000,
+          1797984000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1798012800000,
+      "end": 1798016400000,
+      "times": {
+        "europe": [
+          1798012800000,
+          1798016400000
+        ],
+        "north-america": [
+          1798038000000,
+          1798041600000
+        ],
+        "south-america": [
+          1798034400000,
+          1798038000000
+        ],
+        "asia": [
+          1797994800000,
+          1797998400000
+        ],
+        "oceania": [
+          1797980400000,
+          1797984000000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
     }
   ]
 }
