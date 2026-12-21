@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T04:02:23.234Z",
+  "generatedAt": "2026-12-21T04:27:11.530Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-22T14:00:00.000Z",
+  "horizonEnd": "2026-12-22T15:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-22T14:00:00.000Z",
-    "north-america": "2026-12-22T21:00:00.000Z",
-    "south-america": "2026-12-22T20:00:00.000Z",
-    "asia": "2026-12-22T09:00:00.000Z",
-    "oceania": "2026-12-22T05:00:00.000Z"
+    "europe": "2026-12-22T15:00:00.000Z",
+    "north-america": "2026-12-22T22:00:00.000Z",
+    "south-america": "2026-12-22T21:00:00.000Z",
+    "asia": "2026-12-22T10:00:00.000Z",
+    "oceania": "2026-12-22T06:00:00.000Z"
   },
   "regions": [
     {
@@ -5396,6 +5396,34 @@
       "icon": "ceasefire.png"
     },
     {
+      "condition": "Cold Snap",
+      "map": "Dam Battlegrounds",
+      "start": 1797915600000,
+      "end": 1797919200000,
+      "times": {
+        "europe": [
+          1797915600000,
+          1797919200000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Pendola Pass",
+      "start": 1797915600000,
+      "end": 1797919200000,
+      "times": {
+        "europe": [
+          1797915600000,
+          1797919200000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
       "condition": "Snowblind",
       "map": "Pendola Pass",
       "start": 1797915600000,
@@ -5420,6 +5448,20 @@
       },
       "type": "major",
       "icon": "snowblind.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1797915600000,
+      "end": 1797919200000,
+      "times": {
+        "europe": [
+          1797915600000,
+          1797919200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
     },
     {
       "condition": "Night Raid",
@@ -5996,6 +6038,136 @@
       "icon": "ceasefire.png"
     },
     {
+      "condition": "Lush Blooms",
+      "map": "Buried City",
+      "start": 1797933600000,
+      "end": 1797937200000,
+      "times": {
+        "europe": [
+          1797933600000,
+          1797937200000
+        ],
+        "north-america": [
+          1797958800000,
+          1797962400000
+        ],
+        "south-america": [
+          1797955200000,
+          1797958800000
+        ],
+        "asia": [
+          1797915600000,
+          1797919200000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Dam Battlegrounds",
+      "start": 1797933600000,
+      "end": 1797937200000,
+      "times": {
+        "europe": [
+          1797933600000,
+          1797937200000
+        ],
+        "north-america": [
+          1797958800000,
+          1797962400000
+        ],
+        "south-america": [
+          1797955200000,
+          1797958800000
+        ],
+        "asia": [
+          1797915600000,
+          1797919200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1797933600000,
+      "end": 1797937200000,
+      "times": {
+        "europe": [
+          1797933600000,
+          1797937200000
+        ],
+        "north-america": [
+          1797958800000,
+          1797962400000
+        ],
+        "south-america": [
+          1797955200000,
+          1797958800000
+        ],
+        "asia": [
+          1797915600000,
+          1797919200000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1797933600000,
+      "end": 1797937200000,
+      "times": {
+        "europe": [
+          1797933600000,
+          1797937200000
+        ],
+        "north-america": [
+          1797958800000,
+          1797962400000
+        ],
+        "south-america": [
+          1797955200000,
+          1797958800000
+        ],
+        "asia": [
+          1797915600000,
+          1797919200000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Husk Graveyard",
+      "map": "The Blue Gate",
+      "start": 1797933600000,
+      "end": 1797937200000,
+      "times": {
+        "europe": [
+          1797933600000,
+          1797937200000
+        ],
+        "north-america": [
+          1797958800000,
+          1797962400000
+        ],
+        "south-america": [
+          1797955200000,
+          1797958800000
+        ],
+        "asia": [
+          1797915600000,
+          1797919200000
+        ]
+      },
+      "type": "minor",
+      "icon": "husk_graveyard.png"
+    },
+    {
       "condition": "Ceasefire",
       "map": "Pendola Pass",
       "start": 1797937200000,
@@ -6174,6 +6346,36 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1797948000000,
+      "end": 1797951600000,
+      "times": {
+        "europe": [
+          1797948000000,
+          1797951600000
+        ],
+        "north-america": [
+          1797973200000,
+          1797976800000
+        ],
+        "south-america": [
+          1797969600000,
+          1797973200000
+        ],
+        "asia": [
+          1797930000000,
+          1797933600000
+        ],
+        "oceania": [
+          1797915600000,
+          1797919200000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
