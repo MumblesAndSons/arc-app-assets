@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:02:21.613Z",
+  "generatedAt": "2026-12-21T06:32:30.742Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-22T16:00:00.000Z",
@@ -5378,6 +5378,48 @@
       "icon": "bird_city.png"
     },
     {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1797922800000,
+      "end": 1797926400000,
+      "times": {
+        "europe": [
+          1797922800000,
+          1797926400000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1797922800000,
+      "end": 1797926400000,
+      "times": {
+        "europe": [
+          1797922800000,
+          1797926400000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1797922800000,
+      "end": 1797926400000,
+      "times": {
+        "europe": [
+          1797922800000,
+          1797926400000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
       "condition": "Ceasefire",
       "map": "Riven Tides",
       "start": 1797922800000,
@@ -5428,6 +5470,34 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Hidden Bunker",
+      "map": "Spaceport",
+      "start": 1797922800000,
+      "end": 1797926400000,
+      "times": {
+        "europe": [
+          1797922800000,
+          1797926400000
+        ]
+      },
+      "type": "major",
+      "icon": "hidden_bunker.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Stella Montis",
+      "start": 1797922800000,
+      "end": 1797926400000,
+      "times": {
+        "europe": [
+          1797922800000,
+          1797926400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
     },
     {
       "condition": "Night Raid",
@@ -6024,6 +6094,84 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Buried City",
+      "start": 1797940800000,
+      "end": 1797944400000,
+      "times": {
+        "europe": [
+          1797940800000,
+          1797944400000
+        ],
+        "north-america": [
+          1797966000000,
+          1797969600000
+        ],
+        "south-america": [
+          1797962400000,
+          1797966000000
+        ],
+        "asia": [
+          1797922800000,
+          1797926400000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Prospecting Probes",
+      "map": "Riven Tides",
+      "start": 1797940800000,
+      "end": 1797944400000,
+      "times": {
+        "europe": [
+          1797940800000,
+          1797944400000
+        ],
+        "north-america": [
+          1797966000000,
+          1797969600000
+        ],
+        "south-america": [
+          1797962400000,
+          1797966000000
+        ],
+        "asia": [
+          1797922800000,
+          1797926400000
+        ]
+      },
+      "type": "minor",
+      "icon": "prospecting_probes.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Spaceport",
+      "start": 1797940800000,
+      "end": 1797944400000,
+      "times": {
+        "europe": [
+          1797940800000,
+          1797944400000
+        ],
+        "north-america": [
+          1797966000000,
+          1797969600000
+        ],
+        "south-america": [
+          1797962400000,
+          1797966000000
+        ],
+        "asia": [
+          1797922800000,
+          1797926400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
     },
     {
       "condition": "Matriarch",
