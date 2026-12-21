@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:47:23.234Z",
+  "generatedAt": "2026-12-21T08:02:18.881Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-22T18:00:00.000Z",
@@ -125,144 +125,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1797811200000,
-      "end": 1797814800000,
-      "times": {
-        "europe": [
-          1797811200000,
-          1797814800000
-        ],
-        "north-america": [
-          1797836400000,
-          1797840000000
-        ],
-        "south-america": [
-          1797832800000,
-          1797836400000
-        ],
-        "asia": [
-          1797793200000,
-          1797796800000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Dam Battlegrounds",
-      "start": 1797811200000,
-      "end": 1797814800000,
-      "times": {
-        "europe": [
-          1797811200000,
-          1797814800000
-        ],
-        "north-america": [
-          1797836400000,
-          1797840000000
-        ],
-        "south-america": [
-          1797832800000,
-          1797836400000
-        ],
-        "asia": [
-          1797793200000,
-          1797796800000
-        ],
-        "oceania": [
-          1797778800000,
-          1797782400000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Dam Battlegrounds",
-      "start": 1797811200000,
-      "end": 1797814800000,
-      "times": {
-        "europe": [
-          1797811200000,
-          1797814800000
-        ],
-        "north-america": [
-          1797836400000,
-          1797840000000
-        ],
-        "south-america": [
-          1797832800000,
-          1797836400000
-        ],
-        "asia": [
-          1797793200000,
-          1797796800000
-        ],
-        "oceania": [
-          1797778800000,
-          1797782400000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
-    {
-      "condition": "Hidden Bunker",
-      "map": "Spaceport",
-      "start": 1797811200000,
-      "end": 1797814800000,
-      "times": {
-        "europe": [
-          1797811200000,
-          1797814800000
-        ],
-        "north-america": [
-          1797836400000,
-          1797840000000
-        ],
-        "south-america": [
-          1797832800000,
-          1797836400000
-        ],
-        "asia": [
-          1797793200000,
-          1797796800000
-        ]
-      },
-      "type": "major",
-      "icon": "hidden_bunker.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "The Blue Gate",
-      "start": 1797811200000,
-      "end": 1797814800000,
-      "times": {
-        "europe": [
-          1797811200000,
-          1797814800000
-        ],
-        "north-america": [
-          1797836400000,
-          1797840000000
-        ],
-        "south-america": [
-          1797832800000,
-          1797836400000
-        ],
-        "asia": [
-          1797793200000,
-          1797796800000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
     {
       "condition": "Prospecting Probes",
       "map": "Buried City",
@@ -1066,20 +928,6 @@
       "icon": "ceasefire.png"
     },
     {
-      "condition": "Night Raid",
-      "map": "Buried City",
-      "start": 1797836400000,
-      "end": 1797840000000,
-      "times": {
-        "europe": [
-          1797836400000,
-          1797840000000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
-    {
       "condition": "Matriarch",
       "map": "Dam Battlegrounds",
       "start": 1797836400000,
@@ -1104,20 +952,6 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1797836400000,
-      "end": 1797840000000,
-      "times": {
-        "europe": [
-          1797836400000,
-          1797840000000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Lush Blooms",
@@ -1170,20 +1004,6 @@
       },
       "type": "major",
       "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Spaceport",
-      "start": 1797836400000,
-      "end": 1797840000000,
-      "times": {
-        "europe": [
-          1797836400000,
-          1797840000000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
     },
     {
       "condition": "Cold Snap",
