@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:02:27.983Z",
+  "generatedAt": "2026-12-21T11:17:20.322Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-22T21:00:00.000Z",
@@ -5454,6 +5454,20 @@
       "icon": "cold_snap.png"
     },
     {
+      "condition": "Close Scrutiny",
+      "map": "Dam Battlegrounds",
+      "start": 1797940800000,
+      "end": 1797948000000,
+      "times": {
+        "europe": [
+          1797940800000,
+          1797948000000
+        ]
+      },
+      "type": "major",
+      "icon": "close_scrutiny.png"
+    },
+    {
       "condition": "Prospecting Probes",
       "map": "Riven Tides",
       "start": 1797940800000,
@@ -5500,6 +5514,48 @@
         "asia": [
           1797922800000,
           1797926400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1797940800000,
+      "end": 1797944400000,
+      "times": {
+        "europe": [
+          1797940800000,
+          1797944400000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1797940800000,
+      "end": 1797944400000,
+      "times": {
+        "europe": [
+          1797940800000,
+          1797944400000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "The Blue Gate",
+      "start": 1797940800000,
+      "end": 1797944400000,
+      "times": {
+        "europe": [
+          1797940800000,
+          1797944400000
         ]
       },
       "type": "major",
@@ -6082,6 +6138,110 @@
       },
       "type": "minor",
       "icon": "bird_city.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1797958800000,
+      "end": 1797962400000,
+      "times": {
+        "europe": [
+          1797958800000,
+          1797962400000
+        ],
+        "north-america": [
+          1797984000000,
+          1797987600000
+        ],
+        "south-america": [
+          1797980400000,
+          1797984000000
+        ],
+        "asia": [
+          1797940800000,
+          1797944400000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1797958800000,
+      "end": 1797962400000,
+      "times": {
+        "europe": [
+          1797958800000,
+          1797962400000
+        ],
+        "north-america": [
+          1797984000000,
+          1797987600000
+        ],
+        "south-america": [
+          1797980400000,
+          1797984000000
+        ],
+        "asia": [
+          1797940800000,
+          1797944400000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Stella Montis",
+      "start": 1797958800000,
+      "end": 1797962400000,
+      "times": {
+        "europe": [
+          1797958800000,
+          1797962400000
+        ],
+        "north-america": [
+          1797984000000,
+          1797987600000
+        ],
+        "south-america": [
+          1797980400000,
+          1797984000000
+        ],
+        "asia": [
+          1797940800000,
+          1797944400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "The Blue Gate",
+      "start": 1797958800000,
+      "end": 1797962400000,
+      "times": {
+        "europe": [
+          1797958800000,
+          1797962400000
+        ],
+        "north-america": [
+          1797984000000,
+          1797987600000
+        ],
+        "south-america": [
+          1797980400000,
+          1797984000000
+        ],
+        "asia": [
+          1797940800000,
+          1797944400000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
     },
     {
       "condition": "Lush Blooms",
