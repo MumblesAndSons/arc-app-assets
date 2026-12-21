@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:17:20.322Z",
+  "generatedAt": "2026-12-21T12:02:32.687Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-22T21:00:00.000Z",
@@ -125,144 +125,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1797825600000,
-      "end": 1797829200000,
-      "times": {
-        "europe": [
-          1797825600000,
-          1797829200000
-        ],
-        "north-america": [
-          1797850800000,
-          1797854400000
-        ],
-        "south-america": [
-          1797847200000,
-          1797850800000
-        ],
-        "asia": [
-          1797807600000,
-          1797811200000
-        ],
-        "oceania": [
-          1797793200000,
-          1797796800000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Dam Battlegrounds",
-      "start": 1797825600000,
-      "end": 1797829200000,
-      "times": {
-        "europe": [
-          1797825600000,
-          1797829200000
-        ],
-        "north-america": [
-          1797850800000,
-          1797854400000
-        ],
-        "south-america": [
-          1797847200000,
-          1797850800000
-        ],
-        "asia": [
-          1797807600000,
-          1797811200000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Snowblind",
-      "map": "Pendola Pass",
-      "start": 1797825600000,
-      "end": 1797829200000,
-      "times": {
-        "europe": [
-          1797825600000,
-          1797829200000
-        ],
-        "north-america": [
-          1797850800000,
-          1797854400000
-        ],
-        "south-america": [
-          1797847200000,
-          1797850800000
-        ],
-        "asia": [
-          1797807600000,
-          1797811200000
-        ]
-      },
-      "type": "major",
-      "icon": "snowblind.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Riven Tides",
-      "start": 1797825600000,
-      "end": 1797829200000,
-      "times": {
-        "europe": [
-          1797825600000,
-          1797829200000
-        ],
-        "north-america": [
-          1797850800000,
-          1797854400000
-        ],
-        "south-america": [
-          1797847200000,
-          1797850800000
-        ],
-        "asia": [
-          1797807600000,
-          1797811200000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "The Blue Gate",
-      "start": 1797825600000,
-      "end": 1797829200000,
-      "times": {
-        "europe": [
-          1797825600000,
-          1797829200000
-        ],
-        "north-america": [
-          1797850800000,
-          1797854400000
-        ],
-        "south-america": [
-          1797847200000,
-          1797850800000
-        ],
-        "asia": [
-          1797807600000,
-          1797811200000
-        ],
-        "oceania": [
-          1797793200000,
-          1797796800000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
     {
       "condition": "ARC Frigate",
       "map": "Dam Battlegrounds",
@@ -1088,34 +950,6 @@
       "icon": "cold_snap.png"
     },
     {
-      "condition": "Close Scrutiny",
-      "map": "Dam Battlegrounds",
-      "start": 1797850800000,
-      "end": 1797854400000,
-      "times": {
-        "europe": [
-          1797850800000,
-          1797854400000
-        ]
-      },
-      "type": "major",
-      "icon": "close_scrutiny.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Riven Tides",
-      "start": 1797850800000,
-      "end": 1797854400000,
-      "times": {
-        "europe": [
-          1797850800000,
-          1797854400000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
-    {
       "condition": "Prospecting Probes",
       "map": "Riven Tides",
       "start": 1797850800000,
@@ -1166,34 +1000,6 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "The Blue Gate",
-      "start": 1797850800000,
-      "end": 1797854400000,
-      "times": {
-        "europe": [
-          1797850800000,
-          1797854400000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "The Blue Gate",
-      "start": 1797850800000,
-      "end": 1797854400000,
-      "times": {
-        "europe": [
-          1797850800000,
-          1797854400000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
     },
     {
       "condition": "Matriarch",
