@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22T01:02:20.298Z",
+  "generatedAt": "2026-12-22T01:17:18.416Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-23T11:00:00.000Z",
+  "horizonEnd": "2026-12-23T12:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-23T11:00:00.000Z",
-    "north-america": "2026-12-23T18:00:00.000Z",
-    "south-america": "2026-12-23T17:00:00.000Z",
-    "asia": "2026-12-23T06:00:00.000Z",
-    "oceania": "2026-12-23T02:00:00.000Z"
+    "europe": "2026-12-23T12:00:00.000Z",
+    "north-america": "2026-12-23T19:00:00.000Z",
+    "south-america": "2026-12-23T18:00:00.000Z",
+    "asia": "2026-12-23T07:00:00.000Z",
+    "oceania": "2026-12-23T03:00:00.000Z"
   },
   "regions": [
     {
@@ -5900,6 +5900,58 @@
       "icon": "arc_frigate.png"
     },
     {
+      "condition": "Close Scrutiny",
+      "map": "Spaceport",
+      "start": 1798009200000,
+      "end": 1798012800000,
+      "times": {
+        "europe": [
+          1798009200000,
+          1798012800000
+        ],
+        "north-america": [
+          1798034400000,
+          1798038000000
+        ],
+        "south-america": [
+          1798030800000,
+          1798034400000
+        ],
+        "asia": [
+          1797991200000,
+          1797994800000
+        ]
+      },
+      "type": "major",
+      "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "The Blue Gate",
+      "start": 1798009200000,
+      "end": 1798012800000,
+      "times": {
+        "europe": [
+          1798009200000,
+          1798012800000
+        ],
+        "north-america": [
+          1798034400000,
+          1798038000000
+        ],
+        "south-america": [
+          1798030800000,
+          1798034400000
+        ],
+        "asia": [
+          1797991200000,
+          1797994800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
       "condition": "Matriarch",
       "map": "The Blue Gate",
       "start": 1798009200000,
@@ -6288,6 +6340,156 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Lush Blooms",
+      "map": "Buried City",
+      "start": 1798023600000,
+      "end": 1798027200000,
+      "times": {
+        "europe": [
+          1798023600000,
+          1798027200000
+        ],
+        "north-america": [
+          1798048800000,
+          1798052400000
+        ],
+        "south-america": [
+          1798045200000,
+          1798048800000
+        ],
+        "asia": [
+          1798005600000,
+          1798009200000
+        ],
+        "oceania": [
+          1797991200000,
+          1797994800000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Dam Battlegrounds",
+      "start": 1798023600000,
+      "end": 1798027200000,
+      "times": {
+        "europe": [
+          1798023600000,
+          1798027200000
+        ],
+        "north-america": [
+          1798048800000,
+          1798052400000
+        ],
+        "south-america": [
+          1798045200000,
+          1798048800000
+        ],
+        "asia": [
+          1798005600000,
+          1798009200000
+        ],
+        "oceania": [
+          1797991200000,
+          1797994800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1798023600000,
+      "end": 1798027200000,
+      "times": {
+        "europe": [
+          1798023600000,
+          1798027200000
+        ],
+        "north-america": [
+          1798048800000,
+          1798052400000
+        ],
+        "south-america": [
+          1798045200000,
+          1798048800000
+        ],
+        "asia": [
+          1798005600000,
+          1798009200000
+        ],
+        "oceania": [
+          1797991200000,
+          1797994800000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1798023600000,
+      "end": 1798027200000,
+      "times": {
+        "europe": [
+          1798023600000,
+          1798027200000
+        ],
+        "north-america": [
+          1798048800000,
+          1798052400000
+        ],
+        "south-america": [
+          1798045200000,
+          1798048800000
+        ],
+        "asia": [
+          1798005600000,
+          1798009200000
+        ],
+        "oceania": [
+          1797991200000,
+          1797994800000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Husk Graveyard",
+      "map": "The Blue Gate",
+      "start": 1798023600000,
+      "end": 1798027200000,
+      "times": {
+        "europe": [
+          1798023600000,
+          1798027200000
+        ],
+        "north-america": [
+          1798048800000,
+          1798052400000
+        ],
+        "south-america": [
+          1798045200000,
+          1798048800000
+        ],
+        "asia": [
+          1798005600000,
+          1798009200000
+        ],
+        "oceania": [
+          1797991200000,
+          1797994800000
+        ]
+      },
+      "type": "minor",
+      "icon": "husk_graveyard.png"
     }
   ]
 }
