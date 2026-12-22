@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:17:21.937Z",
+  "generatedAt": "2026-12-22T11:02:17.119Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-23T21:00:00.000Z",
@@ -125,148 +125,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1797908400000,
-      "end": 1797912000000,
-      "times": {
-        "europe": [
-          1797908400000,
-          1797912000000
-        ],
-        "north-america": [
-          1797933600000,
-          1797937200000
-        ],
-        "south-america": [
-          1797930000000,
-          1797933600000
-        ],
-        "asia": [
-          1797890400000,
-          1797894000000
-        ],
-        "oceania": [
-          1797876000000,
-          1797879600000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "Hurricane",
-      "map": "Dam Battlegrounds",
-      "start": 1797908400000,
-      "end": 1797912000000,
-      "times": {
-        "europe": [
-          1797908400000,
-          1797912000000
-        ],
-        "north-america": [
-          1797933600000,
-          1797937200000
-        ],
-        "south-america": [
-          1797930000000,
-          1797933600000
-        ],
-        "asia": [
-          1797890400000,
-          1797894000000
-        ]
-      },
-      "type": "major",
-      "icon": "hurricane.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Pendola Pass",
-      "start": 1797908400000,
-      "end": 1797912000000,
-      "times": {
-        "europe": [
-          1797908400000,
-          1797912000000
-        ],
-        "north-america": [
-          1797933600000,
-          1797937200000
-        ],
-        "south-america": [
-          1797930000000,
-          1797933600000
-        ],
-        "asia": [
-          1797890400000,
-          1797894000000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Spaceport",
-      "start": 1797908400000,
-      "end": 1797912000000,
-      "times": {
-        "europe": [
-          1797908400000,
-          1797912000000
-        ],
-        "north-america": [
-          1797933600000,
-          1797937200000
-        ],
-        "south-america": [
-          1797930000000,
-          1797933600000
-        ],
-        "asia": [
-          1797890400000,
-          1797894000000
-        ],
-        "oceania": [
-          1797876000000,
-          1797879600000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Stella Montis",
-      "start": 1797908400000,
-      "end": 1797912000000,
-      "times": {
-        "europe": [
-          1797908400000,
-          1797912000000
-        ],
-        "north-america": [
-          1797933600000,
-          1797937200000
-        ],
-        "south-america": [
-          1797930000000,
-          1797933600000
-        ],
-        "asia": [
-          1797890400000,
-          1797894000000
-        ],
-        "oceania": [
-          1797876000000,
-          1797879600000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
     {
       "condition": "Matriarch",
       "map": "Dam Battlegrounds",
@@ -1002,20 +860,6 @@
       "icon": "harvester.png"
     },
     {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1797930000000,
-      "end": 1797937200000,
-      "times": {
-        "europe": [
-          1797930000000,
-          1797937200000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
-    },
-    {
       "condition": "Hidden Bunker",
       "map": "Spaceport",
       "start": 1797930000000,
@@ -1102,24 +946,22 @@
         "europe": [
           1797933600000,
           1797937200000
+        ],
+        "north-america": [
+          1797958800000,
+          1797962400000
+        ],
+        "south-america": [
+          1797955200000,
+          1797958800000
+        ],
+        "asia": [
+          1797915600000,
+          1797919200000
         ]
       },
       "type": "major",
       "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "Dam Battlegrounds",
-      "start": 1797933600000,
-      "end": 1797937200000,
-      "times": {
-        "europe": [
-          1797933600000,
-          1797937200000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
     },
     {
       "condition": "Snowblind",
