@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T05:32:35.116Z",
+  "generatedAt": "2026-12-22T06:02:20.835Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-23T16:00:00.000Z",
@@ -125,110 +125,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Prospecting Probes",
-      "map": "Dam Battlegrounds",
-      "start": 1797890400000,
-      "end": 1797894000000,
-      "times": {
-        "europe": [
-          1797890400000,
-          1797894000000
-        ],
-        "north-america": [
-          1797915600000,
-          1797919200000
-        ],
-        "south-america": [
-          1797912000000,
-          1797915600000
-        ],
-        "asia": [
-          1797872400000,
-          1797876000000
-        ]
-      },
-      "type": "minor",
-      "icon": "prospecting_probes.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Riven Tides",
-      "start": 1797890400000,
-      "end": 1797894000000,
-      "times": {
-        "europe": [
-          1797890400000,
-          1797894000000
-        ],
-        "north-america": [
-          1797915600000,
-          1797919200000
-        ],
-        "south-america": [
-          1797912000000,
-          1797915600000
-        ],
-        "asia": [
-          1797872400000,
-          1797876000000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Spaceport",
-      "start": 1797890400000,
-      "end": 1797894000000,
-      "times": {
-        "europe": [
-          1797890400000,
-          1797894000000
-        ],
-        "north-america": [
-          1797915600000,
-          1797919200000
-        ],
-        "south-america": [
-          1797912000000,
-          1797915600000
-        ],
-        "asia": [
-          1797872400000,
-          1797876000000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
-      "condition": "Locked Gate",
-      "map": "The Blue Gate",
-      "start": 1797890400000,
-      "end": 1797894000000,
-      "times": {
-        "europe": [
-          1797890400000,
-          1797894000000
-        ],
-        "north-america": [
-          1797915600000,
-          1797919200000
-        ],
-        "south-america": [
-          1797912000000,
-          1797915600000
-        ],
-        "asia": [
-          1797872400000,
-          1797876000000
-        ]
-      },
-      "type": "major",
-      "icon": "locked_gate.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1058,34 +954,6 @@
       "icon": "ceasefire.png"
     },
     {
-      "condition": "Cold Snap",
-      "map": "Dam Battlegrounds",
-      "start": 1797915600000,
-      "end": 1797919200000,
-      "times": {
-        "europe": [
-          1797915600000,
-          1797919200000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "ARC Frigate",
-      "map": "Pendola Pass",
-      "start": 1797915600000,
-      "end": 1797919200000,
-      "times": {
-        "europe": [
-          1797915600000,
-          1797919200000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
       "condition": "Snowblind",
       "map": "Pendola Pass",
       "start": 1797915600000,
@@ -1110,20 +978,6 @@
       },
       "type": "major",
       "icon": "snowblind.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Riven Tides",
-      "start": 1797915600000,
-      "end": 1797919200000,
-      "times": {
-        "europe": [
-          1797915600000,
-          1797919200000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
     },
     {
       "condition": "Night Raid",
