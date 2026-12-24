@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-24T21:02:21.062Z",
+  "generatedAt": "2026-12-24T21:32:20.449Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-26T07:00:00.000Z",
+  "horizonEnd": "2026-12-26T08:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-26T07:00:00.000Z",
-    "north-america": "2026-12-26T14:00:00.000Z",
-    "south-america": "2026-12-26T13:00:00.000Z",
-    "asia": "2026-12-26T02:00:00.000Z",
-    "oceania": "2026-12-25T22:00:00.000Z"
+    "europe": "2026-12-26T08:00:00.000Z",
+    "north-america": "2026-12-26T15:00:00.000Z",
+    "south-america": "2026-12-26T14:00:00.000Z",
+    "asia": "2026-12-26T03:00:00.000Z",
+    "oceania": "2026-12-25T23:00:00.000Z"
   },
   "regions": [
     {
@@ -6463,6 +6463,156 @@
       },
       "type": "minor",
       "icon": "lush_blooms.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1798268400000,
+      "end": 1798272000000,
+      "times": {
+        "europe": [
+          1798268400000,
+          1798272000000
+        ],
+        "north-america": [
+          1798293600000,
+          1798297200000
+        ],
+        "south-america": [
+          1798290000000,
+          1798293600000
+        ],
+        "asia": [
+          1798250400000,
+          1798254000000
+        ],
+        "oceania": [
+          1798236000000,
+          1798239600000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Pendola Pass",
+      "start": 1798268400000,
+      "end": 1798272000000,
+      "times": {
+        "europe": [
+          1798268400000,
+          1798272000000
+        ],
+        "north-america": [
+          1798293600000,
+          1798297200000
+        ],
+        "south-america": [
+          1798290000000,
+          1798293600000
+        ],
+        "asia": [
+          1798250400000,
+          1798254000000
+        ],
+        "oceania": [
+          1798236000000,
+          1798239600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1798268400000,
+      "end": 1798272000000,
+      "times": {
+        "europe": [
+          1798268400000,
+          1798272000000
+        ],
+        "north-america": [
+          1798293600000,
+          1798297200000
+        ],
+        "south-america": [
+          1798290000000,
+          1798293600000
+        ],
+        "asia": [
+          1798250400000,
+          1798254000000
+        ],
+        "oceania": [
+          1798236000000,
+          1798239600000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1798268400000,
+      "end": 1798272000000,
+      "times": {
+        "europe": [
+          1798268400000,
+          1798272000000
+        ],
+        "north-america": [
+          1798293600000,
+          1798297200000
+        ],
+        "south-america": [
+          1798290000000,
+          1798293600000
+        ],
+        "asia": [
+          1798250400000,
+          1798254000000
+        ],
+        "oceania": [
+          1798236000000,
+          1798239600000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Electromagnetic Storm",
+      "map": "The Blue Gate",
+      "start": 1798268400000,
+      "end": 1798272000000,
+      "times": {
+        "europe": [
+          1798268400000,
+          1798272000000
+        ],
+        "north-america": [
+          1798293600000,
+          1798297200000
+        ],
+        "south-america": [
+          1798290000000,
+          1798293600000
+        ],
+        "asia": [
+          1798250400000,
+          1798254000000
+        ],
+        "oceania": [
+          1798236000000,
+          1798239600000
+        ]
+      },
+      "type": "major",
+      "icon": "electromagnetic_storm.png"
     }
   ]
 }
