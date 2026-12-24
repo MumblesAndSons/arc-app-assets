@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-24T15:02:24.903Z",
+  "generatedAt": "2026-12-24T15:32:17.866Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-26T01:00:00.000Z",
+  "horizonEnd": "2026-12-26T02:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-26T01:00:00.000Z",
-    "north-america": "2026-12-26T08:00:00.000Z",
-    "south-america": "2026-12-26T07:00:00.000Z",
-    "asia": "2026-12-25T20:00:00.000Z",
-    "oceania": "2026-12-25T16:00:00.000Z"
+    "europe": "2026-12-26T02:00:00.000Z",
+    "north-america": "2026-12-26T09:00:00.000Z",
+    "south-america": "2026-12-26T08:00:00.000Z",
+    "asia": "2026-12-25T21:00:00.000Z",
+    "oceania": "2026-12-25T17:00:00.000Z"
   },
   "regions": [
     {
@@ -5175,6 +5175,20 @@
       "icon": "night_raid.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1798214400000,
+      "end": 1798218000000,
+      "times": {
+        "europe": [
+          1798214400000,
+          1798218000000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Close Scrutiny",
       "map": "Spaceport",
       "start": 1798214400000,
@@ -6463,6 +6477,156 @@
       },
       "type": "minor",
       "icon": "prospecting_probes.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1798246800000,
+      "end": 1798250400000,
+      "times": {
+        "europe": [
+          1798246800000,
+          1798250400000
+        ],
+        "north-america": [
+          1798272000000,
+          1798275600000
+        ],
+        "south-america": [
+          1798268400000,
+          1798272000000
+        ],
+        "asia": [
+          1798228800000,
+          1798232400000
+        ],
+        "oceania": [
+          1798214400000,
+          1798218000000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Close Scrutiny",
+      "map": "Dam Battlegrounds",
+      "start": 1798246800000,
+      "end": 1798250400000,
+      "times": {
+        "europe": [
+          1798246800000,
+          1798250400000
+        ],
+        "north-america": [
+          1798272000000,
+          1798275600000
+        ],
+        "south-america": [
+          1798268400000,
+          1798272000000
+        ],
+        "asia": [
+          1798228800000,
+          1798232400000
+        ],
+        "oceania": [
+          1798214400000,
+          1798218000000
+        ]
+      },
+      "type": "major",
+      "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Riven Tides",
+      "start": 1798246800000,
+      "end": 1798250400000,
+      "times": {
+        "europe": [
+          1798246800000,
+          1798250400000
+        ],
+        "north-america": [
+          1798272000000,
+          1798275600000
+        ],
+        "south-america": [
+          1798268400000,
+          1798272000000
+        ],
+        "asia": [
+          1798228800000,
+          1798232400000
+        ],
+        "oceania": [
+          1798214400000,
+          1798218000000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1798246800000,
+      "end": 1798250400000,
+      "times": {
+        "europe": [
+          1798246800000,
+          1798250400000
+        ],
+        "north-america": [
+          1798272000000,
+          1798275600000
+        ],
+        "south-america": [
+          1798268400000,
+          1798272000000
+        ],
+        "asia": [
+          1798228800000,
+          1798232400000
+        ],
+        "oceania": [
+          1798214400000,
+          1798218000000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "The Blue Gate",
+      "start": 1798246800000,
+      "end": 1798250400000,
+      "times": {
+        "europe": [
+          1798246800000,
+          1798250400000
+        ],
+        "north-america": [
+          1798272000000,
+          1798275600000
+        ],
+        "south-america": [
+          1798268400000,
+          1798272000000
+        ],
+        "asia": [
+          1798228800000,
+          1798232400000
+        ],
+        "oceania": [
+          1798214400000,
+          1798218000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
     }
   ]
 }
