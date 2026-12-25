@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:17:31.507Z",
+  "generatedAt": "2026-12-25T11:02:21.336Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-26T21:00:00.000Z",
@@ -130,126 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "ARC Frigate",
-      "map": "Pendola Pass",
-      "start": 1798167600000,
-      "end": 1798171200000,
-      "times": {
-        "europe": [
-          1798167600000,
-          1798171200000
-        ],
-        "north-america": [
-          1798192800000,
-          1798196400000
-        ],
-        "south-america": [
-          1798189200000,
-          1798192800000
-        ],
-        "asia": [
-          1798149600000,
-          1798153200000
-        ],
-        "oceania": [
-          1798135200000,
-          1798138800000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Riven Tides",
-      "start": 1798167600000,
-      "end": 1798171200000,
-      "times": {
-        "europe": [
-          1798167600000,
-          1798171200000
-        ],
-        "north-america": [
-          1798192800000,
-          1798196400000
-        ],
-        "south-america": [
-          1798189200000,
-          1798192800000
-        ],
-        "asia": [
-          1798149600000,
-          1798153200000
-        ],
-        "oceania": [
-          1798135200000,
-          1798138800000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Hurricane",
-      "map": "Spaceport",
-      "start": 1798167600000,
-      "end": 1798171200000,
-      "times": {
-        "europe": [
-          1798167600000,
-          1798171200000
-        ],
-        "north-america": [
-          1798192800000,
-          1798196400000
-        ],
-        "south-america": [
-          1798189200000,
-          1798192800000
-        ],
-        "asia": [
-          1798149600000,
-          1798153200000
-        ],
-        "oceania": [
-          1798135200000,
-          1798138800000
-        ]
-      },
-      "type": "major",
-      "icon": "hurricane.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "The Blue Gate",
-      "start": 1798167600000,
-      "end": 1798171200000,
-      "times": {
-        "europe": [
-          1798167600000,
-          1798171200000
-        ],
-        "north-america": [
-          1798192800000,
-          1798196400000
-        ],
-        "south-america": [
-          1798189200000,
-          1798192800000
-        ],
-        "asia": [
-          1798149600000,
-          1798153200000
-        ],
-        "oceania": [
-          1798135200000,
-          1798138800000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1239,20 +1119,6 @@
       },
       "type": "minor",
       "icon": "harvester.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1798192800000,
-      "end": 1798196400000,
-      "times": {
-        "europe": [
-          1798192800000,
-          1798196400000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Ceasefire",
