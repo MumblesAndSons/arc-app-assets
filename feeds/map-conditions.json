@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-25T23:02:20.524Z",
+  "generatedAt": "2026-12-25T23:17:21.372Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-27T09:00:00.000Z",
+  "horizonEnd": "2026-12-27T10:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-27T09:00:00.000Z",
-    "north-america": "2026-12-27T16:00:00.000Z",
-    "south-america": "2026-12-27T15:00:00.000Z",
-    "asia": "2026-12-27T04:00:00.000Z",
-    "oceania": "2026-12-27T00:00:00.000Z"
+    "europe": "2026-12-27T10:00:00.000Z",
+    "north-america": "2026-12-27T17:00:00.000Z",
+    "south-america": "2026-12-27T16:00:00.000Z",
+    "asia": "2026-12-27T05:00:00.000Z",
+    "oceania": "2026-12-27T01:00:00.000Z"
   },
   "regions": [
     {
@@ -6449,6 +6449,156 @@
       },
       "type": "major",
       "icon": "electromagnetic_storm.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Buried City",
+      "start": 1798362000000,
+      "end": 1798365600000,
+      "times": {
+        "europe": [
+          1798362000000,
+          1798365600000
+        ],
+        "north-america": [
+          1798387200000,
+          1798390800000
+        ],
+        "south-america": [
+          1798383600000,
+          1798387200000
+        ],
+        "asia": [
+          1798344000000,
+          1798347600000
+        ],
+        "oceania": [
+          1798329600000,
+          1798333200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1798362000000,
+      "end": 1798365600000,
+      "times": {
+        "europe": [
+          1798362000000,
+          1798365600000
+        ],
+        "north-america": [
+          1798387200000,
+          1798390800000
+        ],
+        "south-america": [
+          1798383600000,
+          1798387200000
+        ],
+        "asia": [
+          1798344000000,
+          1798347600000
+        ],
+        "oceania": [
+          1798329600000,
+          1798333200000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1798362000000,
+      "end": 1798365600000,
+      "times": {
+        "europe": [
+          1798362000000,
+          1798365600000
+        ],
+        "north-america": [
+          1798387200000,
+          1798390800000
+        ],
+        "south-america": [
+          1798383600000,
+          1798387200000
+        ],
+        "asia": [
+          1798344000000,
+          1798347600000
+        ],
+        "oceania": [
+          1798329600000,
+          1798333200000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Prospecting Probes",
+      "map": "Spaceport",
+      "start": 1798362000000,
+      "end": 1798365600000,
+      "times": {
+        "europe": [
+          1798362000000,
+          1798365600000
+        ],
+        "north-america": [
+          1798387200000,
+          1798390800000
+        ],
+        "south-america": [
+          1798383600000,
+          1798387200000
+        ],
+        "asia": [
+          1798344000000,
+          1798347600000
+        ],
+        "oceania": [
+          1798329600000,
+          1798333200000
+        ]
+      },
+      "type": "minor",
+      "icon": "prospecting_probes.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "The Blue Gate",
+      "start": 1798362000000,
+      "end": 1798365600000,
+      "times": {
+        "europe": [
+          1798362000000,
+          1798365600000
+        ],
+        "north-america": [
+          1798387200000,
+          1798390800000
+        ],
+        "south-america": [
+          1798383600000,
+          1798387200000
+        ],
+        "asia": [
+          1798344000000,
+          1798347600000
+        ],
+        "oceania": [
+          1798329600000,
+          1798333200000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
     }
   ]
 }
