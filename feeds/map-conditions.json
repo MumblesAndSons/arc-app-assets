@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-26T23:02:19.454Z",
+  "generatedAt": "2026-12-26T23:32:19.216Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-28T09:00:00.000Z",
+  "horizonEnd": "2026-12-28T10:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-28T09:00:00.000Z",
-    "north-america": "2026-12-28T16:00:00.000Z",
-    "south-america": "2026-12-28T15:00:00.000Z",
-    "asia": "2026-12-28T04:00:00.000Z",
-    "oceania": "2026-12-28T00:00:00.000Z"
+    "europe": "2026-12-28T10:00:00.000Z",
+    "north-america": "2026-12-28T17:00:00.000Z",
+    "south-america": "2026-12-28T16:00:00.000Z",
+    "asia": "2026-12-28T05:00:00.000Z",
+    "oceania": "2026-12-28T01:00:00.000Z"
   },
   "regions": [
     {
@@ -6389,6 +6389,126 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Uncovered Caches",
+      "map": "Riven Tides",
+      "start": 1798448400000,
+      "end": 1798452000000,
+      "times": {
+        "europe": [
+          1798448400000,
+          1798452000000
+        ],
+        "north-america": [
+          1798473600000,
+          1798477200000
+        ],
+        "south-america": [
+          1798470000000,
+          1798473600000
+        ],
+        "asia": [
+          1798430400000,
+          1798434000000
+        ],
+        "oceania": [
+          1798416000000,
+          1798419600000
+        ]
+      },
+      "type": "minor",
+      "icon": "uncovered_caches.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1798448400000,
+      "end": 1798452000000,
+      "times": {
+        "europe": [
+          1798448400000,
+          1798452000000
+        ],
+        "north-america": [
+          1798473600000,
+          1798477200000
+        ],
+        "south-america": [
+          1798470000000,
+          1798473600000
+        ],
+        "asia": [
+          1798430400000,
+          1798434000000
+        ],
+        "oceania": [
+          1798416000000,
+          1798419600000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Stella Montis",
+      "start": 1798448400000,
+      "end": 1798452000000,
+      "times": {
+        "europe": [
+          1798448400000,
+          1798452000000
+        ],
+        "north-america": [
+          1798473600000,
+          1798477200000
+        ],
+        "south-america": [
+          1798470000000,
+          1798473600000
+        ],
+        "asia": [
+          1798430400000,
+          1798434000000
+        ],
+        "oceania": [
+          1798416000000,
+          1798419600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Locked Gate",
+      "map": "The Blue Gate",
+      "start": 1798448400000,
+      "end": 1798452000000,
+      "times": {
+        "europe": [
+          1798448400000,
+          1798452000000
+        ],
+        "north-america": [
+          1798473600000,
+          1798477200000
+        ],
+        "south-america": [
+          1798470000000,
+          1798473600000
+        ],
+        "asia": [
+          1798430400000,
+          1798434000000
+        ],
+        "oceania": [
+          1798416000000,
+          1798419600000
+        ]
+      },
+      "type": "major",
+      "icon": "locked_gate.png"
     }
   ]
 }
