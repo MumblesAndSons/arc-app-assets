@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-26T21:02:18.119Z",
+  "generatedAt": "2026-12-26T21:17:19.654Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-28T07:00:00.000Z",
+  "horizonEnd": "2026-12-28T08:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-28T07:00:00.000Z",
-    "north-america": "2026-12-28T14:00:00.000Z",
-    "south-america": "2026-12-28T13:00:00.000Z",
-    "asia": "2026-12-28T02:00:00.000Z",
-    "oceania": "2026-12-27T22:00:00.000Z"
+    "europe": "2026-12-28T08:00:00.000Z",
+    "north-america": "2026-12-28T15:00:00.000Z",
+    "south-america": "2026-12-28T14:00:00.000Z",
+    "asia": "2026-12-28T03:00:00.000Z",
+    "oceania": "2026-12-27T23:00:00.000Z"
   },
   "regions": [
     {
@@ -6419,6 +6419,126 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Buried City",
+      "start": 1798441200000,
+      "end": 1798444800000,
+      "times": {
+        "europe": [
+          1798441200000,
+          1798444800000
+        ],
+        "north-america": [
+          1798466400000,
+          1798470000000
+        ],
+        "south-america": [
+          1798462800000,
+          1798466400000
+        ],
+        "asia": [
+          1798423200000,
+          1798426800000
+        ],
+        "oceania": [
+          1798408800000,
+          1798412400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Dam Battlegrounds",
+      "start": 1798441200000,
+      "end": 1798444800000,
+      "times": {
+        "europe": [
+          1798441200000,
+          1798444800000
+        ],
+        "north-america": [
+          1798466400000,
+          1798470000000
+        ],
+        "south-america": [
+          1798462800000,
+          1798466400000
+        ],
+        "asia": [
+          1798423200000,
+          1798426800000
+        ],
+        "oceania": [
+          1798408800000,
+          1798412400000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Hurricane",
+      "map": "Spaceport",
+      "start": 1798441200000,
+      "end": 1798444800000,
+      "times": {
+        "europe": [
+          1798441200000,
+          1798444800000
+        ],
+        "north-america": [
+          1798466400000,
+          1798470000000
+        ],
+        "south-america": [
+          1798462800000,
+          1798466400000
+        ],
+        "asia": [
+          1798423200000,
+          1798426800000
+        ],
+        "oceania": [
+          1798408800000,
+          1798412400000
+        ]
+      },
+      "type": "major",
+      "icon": "hurricane.png"
+    },
+    {
+      "condition": "Lush Blooms",
+      "map": "The Blue Gate",
+      "start": 1798441200000,
+      "end": 1798444800000,
+      "times": {
+        "europe": [
+          1798441200000,
+          1798444800000
+        ],
+        "north-america": [
+          1798466400000,
+          1798470000000
+        ],
+        "south-america": [
+          1798462800000,
+          1798466400000
+        ],
+        "asia": [
+          1798423200000,
+          1798426800000
+        ],
+        "oceania": [
+          1798408800000,
+          1798412400000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
     }
   ]
 }
