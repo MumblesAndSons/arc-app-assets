@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-26T08:02:21.129Z",
+  "generatedAt": "2026-12-26T08:32:20.632Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-27T18:00:00.000Z",
+  "horizonEnd": "2026-12-27T19:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-27T18:00:00.000Z",
-    "north-america": "2026-12-28T01:00:00.000Z",
-    "south-america": "2026-12-28T00:00:00.000Z",
-    "asia": "2026-12-27T13:00:00.000Z",
-    "oceania": "2026-12-27T09:00:00.000Z"
+    "europe": "2026-12-27T19:00:00.000Z",
+    "north-america": "2026-12-28T02:00:00.000Z",
+    "south-america": "2026-12-28T01:00:00.000Z",
+    "asia": "2026-12-27T14:00:00.000Z",
+    "oceania": "2026-12-27T10:00:00.000Z"
   },
   "regions": [
     {
@@ -5101,6 +5101,20 @@
       "icon": "matriarch.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1798362000000,
+      "end": 1798365600000,
+      "times": {
+        "europe": [
+          1798362000000,
+          1798365600000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Snowblind",
       "map": "Pendola Pass",
       "start": 1798362000000,
@@ -6359,6 +6373,186 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1798394400000,
+      "end": 1798398000000,
+      "times": {
+        "europe": [
+          1798394400000,
+          1798398000000
+        ],
+        "north-america": [
+          1798419600000,
+          1798423200000
+        ],
+        "south-america": [
+          1798416000000,
+          1798419600000
+        ],
+        "asia": [
+          1798376400000,
+          1798380000000
+        ],
+        "oceania": [
+          1798362000000,
+          1798365600000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Buried City",
+      "start": 1798394400000,
+      "end": 1798398000000,
+      "times": {
+        "europe": [
+          1798394400000,
+          1798398000000
+        ],
+        "north-america": [
+          1798419600000,
+          1798423200000
+        ],
+        "south-america": [
+          1798416000000,
+          1798419600000
+        ],
+        "asia": [
+          1798376400000,
+          1798380000000
+        ],
+        "oceania": [
+          1798362000000,
+          1798365600000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Dam Battlegrounds",
+      "start": 1798394400000,
+      "end": 1798398000000,
+      "times": {
+        "europe": [
+          1798394400000,
+          1798398000000
+        ],
+        "north-america": [
+          1798419600000,
+          1798423200000
+        ],
+        "south-america": [
+          1798416000000,
+          1798419600000
+        ],
+        "asia": [
+          1798376400000,
+          1798380000000
+        ],
+        "oceania": [
+          1798362000000,
+          1798365600000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Dam Battlegrounds",
+      "start": 1798394400000,
+      "end": 1798398000000,
+      "times": {
+        "europe": [
+          1798394400000,
+          1798398000000
+        ],
+        "north-america": [
+          1798419600000,
+          1798423200000
+        ],
+        "south-america": [
+          1798416000000,
+          1798419600000
+        ],
+        "asia": [
+          1798376400000,
+          1798380000000
+        ],
+        "oceania": [
+          1798362000000,
+          1798365600000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Close Scrutiny",
+      "map": "Spaceport",
+      "start": 1798394400000,
+      "end": 1798398000000,
+      "times": {
+        "europe": [
+          1798394400000,
+          1798398000000
+        ],
+        "north-america": [
+          1798419600000,
+          1798423200000
+        ],
+        "south-america": [
+          1798416000000,
+          1798419600000
+        ],
+        "asia": [
+          1798376400000,
+          1798380000000
+        ],
+        "oceania": [
+          1798362000000,
+          1798365600000
+        ]
+      },
+      "type": "major",
+      "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Lush Blooms",
+      "map": "The Blue Gate",
+      "start": 1798394400000,
+      "end": 1798398000000,
+      "times": {
+        "europe": [
+          1798394400000,
+          1798398000000
+        ],
+        "north-america": [
+          1798419600000,
+          1798423200000
+        ],
+        "south-america": [
+          1798416000000,
+          1798419600000
+        ],
+        "asia": [
+          1798376400000,
+          1798380000000
+        ],
+        "oceania": [
+          1798362000000,
+          1798365600000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
     }
   ]
 }
