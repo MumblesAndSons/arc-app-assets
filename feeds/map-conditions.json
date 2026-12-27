@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-27T12:02:21.624Z",
+  "generatedAt": "2026-12-27T12:32:19.042Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-28T22:00:00.000Z",
+  "horizonEnd": "2026-12-28T23:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-28T22:00:00.000Z",
-    "north-america": "2026-12-29T05:00:00.000Z",
-    "south-america": "2026-12-29T04:00:00.000Z",
-    "asia": "2026-12-28T17:00:00.000Z",
-    "oceania": "2026-12-28T13:00:00.000Z"
+    "europe": "2026-12-28T23:00:00.000Z",
+    "north-america": "2026-12-29T06:00:00.000Z",
+    "south-america": "2026-12-29T05:00:00.000Z",
+    "asia": "2026-12-28T18:00:00.000Z",
+    "oceania": "2026-12-28T14:00:00.000Z"
   },
   "regions": [
     {
@@ -6295,6 +6295,156 @@
         "oceania": [
           1798459200000,
           1798462800000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Buried City",
+      "start": 1798495200000,
+      "end": 1798498800000,
+      "times": {
+        "europe": [
+          1798495200000,
+          1798498800000
+        ],
+        "north-america": [
+          1798520400000,
+          1798524000000
+        ],
+        "south-america": [
+          1798516800000,
+          1798520400000
+        ],
+        "asia": [
+          1798477200000,
+          1798480800000
+        ],
+        "oceania": [
+          1798462800000,
+          1798466400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Lush Blooms",
+      "map": "Dam Battlegrounds",
+      "start": 1798495200000,
+      "end": 1798498800000,
+      "times": {
+        "europe": [
+          1798495200000,
+          1798498800000
+        ],
+        "north-america": [
+          1798520400000,
+          1798524000000
+        ],
+        "south-america": [
+          1798516800000,
+          1798520400000
+        ],
+        "asia": [
+          1798477200000,
+          1798480800000
+        ],
+        "oceania": [
+          1798462800000,
+          1798466400000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1798495200000,
+      "end": 1798498800000,
+      "times": {
+        "europe": [
+          1798495200000,
+          1798498800000
+        ],
+        "north-america": [
+          1798520400000,
+          1798524000000
+        ],
+        "south-america": [
+          1798516800000,
+          1798520400000
+        ],
+        "asia": [
+          1798477200000,
+          1798480800000
+        ],
+        "oceania": [
+          1798462800000,
+          1798466400000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Riven Tides",
+      "start": 1798495200000,
+      "end": 1798498800000,
+      "times": {
+        "europe": [
+          1798495200000,
+          1798498800000
+        ],
+        "north-america": [
+          1798520400000,
+          1798524000000
+        ],
+        "south-america": [
+          1798516800000,
+          1798520400000
+        ],
+        "asia": [
+          1798477200000,
+          1798480800000
+        ],
+        "oceania": [
+          1798462800000,
+          1798466400000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1798495200000,
+      "end": 1798498800000,
+      "times": {
+        "europe": [
+          1798495200000,
+          1798498800000
+        ],
+        "north-america": [
+          1798520400000,
+          1798524000000
+        ],
+        "south-america": [
+          1798516800000,
+          1798520400000
+        ],
+        "asia": [
+          1798477200000,
+          1798480800000
+        ],
+        "oceania": [
+          1798462800000,
+          1798466400000
         ]
       },
       "type": "minor",
