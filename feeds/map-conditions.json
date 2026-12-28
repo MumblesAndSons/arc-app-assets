@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T12:02:21.167Z",
+  "generatedAt": "2026-12-28T12:17:22.397Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-29T22:00:00.000Z",
+  "horizonEnd": "2026-12-29T23:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-29T22:00:00.000Z",
-    "north-america": "2026-12-30T05:00:00.000Z",
-    "south-america": "2026-12-30T04:00:00.000Z",
-    "asia": "2026-12-29T17:00:00.000Z",
-    "oceania": "2026-12-29T13:00:00.000Z"
+    "europe": "2026-12-29T23:00:00.000Z",
+    "north-america": "2026-12-30T06:00:00.000Z",
+    "south-america": "2026-12-30T05:00:00.000Z",
+    "asia": "2026-12-29T18:00:00.000Z",
+    "oceania": "2026-12-29T14:00:00.000Z"
   },
   "regions": [
     {
@@ -6223,6 +6223,156 @@
         "oceania": [
           1798545600000,
           1798549200000
+        ]
+      },
+      "type": "major",
+      "icon": "locked_gate.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1798581600000,
+      "end": 1798585200000,
+      "times": {
+        "europe": [
+          1798581600000,
+          1798585200000
+        ],
+        "north-america": [
+          1798606800000,
+          1798610400000
+        ],
+        "south-america": [
+          1798603200000,
+          1798606800000
+        ],
+        "asia": [
+          1798563600000,
+          1798567200000
+        ],
+        "oceania": [
+          1798549200000,
+          1798552800000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Dam Battlegrounds",
+      "start": 1798581600000,
+      "end": 1798585200000,
+      "times": {
+        "europe": [
+          1798581600000,
+          1798585200000
+        ],
+        "north-america": [
+          1798606800000,
+          1798610400000
+        ],
+        "south-america": [
+          1798603200000,
+          1798606800000
+        ],
+        "asia": [
+          1798563600000,
+          1798567200000
+        ],
+        "oceania": [
+          1798549200000,
+          1798552800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Pendola Pass",
+      "start": 1798581600000,
+      "end": 1798585200000,
+      "times": {
+        "europe": [
+          1798581600000,
+          1798585200000
+        ],
+        "north-america": [
+          1798606800000,
+          1798610400000
+        ],
+        "south-america": [
+          1798603200000,
+          1798606800000
+        ],
+        "asia": [
+          1798563600000,
+          1798567200000
+        ],
+        "oceania": [
+          1798549200000,
+          1798552800000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1798581600000,
+      "end": 1798585200000,
+      "times": {
+        "europe": [
+          1798581600000,
+          1798585200000
+        ],
+        "north-america": [
+          1798606800000,
+          1798610400000
+        ],
+        "south-america": [
+          1798603200000,
+          1798606800000
+        ],
+        "asia": [
+          1798563600000,
+          1798567200000
+        ],
+        "oceania": [
+          1798549200000,
+          1798552800000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Locked Gate",
+      "map": "The Blue Gate",
+      "start": 1798581600000,
+      "end": 1798585200000,
+      "times": {
+        "europe": [
+          1798581600000,
+          1798585200000
+        ],
+        "north-america": [
+          1798606800000,
+          1798610400000
+        ],
+        "south-america": [
+          1798603200000,
+          1798606800000
+        ],
+        "asia": [
+          1798563600000,
+          1798567200000
+        ],
+        "oceania": [
+          1798549200000,
+          1798552800000
         ]
       },
       "type": "major",
