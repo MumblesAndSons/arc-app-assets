@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:32:50.456Z",
+  "generatedAt": "2026-12-28T03:02:19.634Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-29T13:00:00.000Z",
@@ -130,156 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "ARC Frigate",
-      "map": "Buried City",
-      "start": 1798398000000,
-      "end": 1798401600000,
-      "times": {
-        "europe": [
-          1798398000000,
-          1798401600000
-        ],
-        "north-america": [
-          1798423200000,
-          1798426800000
-        ],
-        "south-america": [
-          1798419600000,
-          1798423200000
-        ],
-        "asia": [
-          1798380000000,
-          1798383600000
-        ],
-        "oceania": [
-          1798365600000,
-          1798369200000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Dam Battlegrounds",
-      "start": 1798398000000,
-      "end": 1798401600000,
-      "times": {
-        "europe": [
-          1798398000000,
-          1798401600000
-        ],
-        "north-america": [
-          1798423200000,
-          1798426800000
-        ],
-        "south-america": [
-          1798419600000,
-          1798423200000
-        ],
-        "asia": [
-          1798380000000,
-          1798383600000
-        ],
-        "oceania": [
-          1798365600000,
-          1798369200000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
-      "condition": "Cold Snap",
-      "map": "Spaceport",
-      "start": 1798398000000,
-      "end": 1798401600000,
-      "times": {
-        "europe": [
-          1798398000000,
-          1798401600000
-        ],
-        "north-america": [
-          1798423200000,
-          1798426800000
-        ],
-        "south-america": [
-          1798419600000,
-          1798423200000
-        ],
-        "asia": [
-          1798380000000,
-          1798383600000
-        ],
-        "oceania": [
-          1798365600000,
-          1798369200000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
-    {
-      "condition": "Launch Tower Loot",
-      "map": "Spaceport",
-      "start": 1798398000000,
-      "end": 1798401600000,
-      "times": {
-        "europe": [
-          1798398000000,
-          1798401600000
-        ],
-        "north-america": [
-          1798423200000,
-          1798426800000
-        ],
-        "south-america": [
-          1798419600000,
-          1798423200000
-        ],
-        "asia": [
-          1798380000000,
-          1798383600000
-        ],
-        "oceania": [
-          1798365600000,
-          1798369200000
-        ]
-      },
-      "type": "minor",
-      "icon": "launch_tower_loot.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "The Blue Gate",
-      "start": 1798398000000,
-      "end": 1798401600000,
-      "times": {
-        "europe": [
-          1798398000000,
-          1798401600000
-        ],
-        "north-america": [
-          1798423200000,
-          1798426800000
-        ],
-        "south-america": [
-          1798419600000,
-          1798423200000
-        ],
-        "asia": [
-          1798380000000,
-          1798383600000
-        ],
-        "oceania": [
-          1798365600000,
-          1798369200000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1239,20 +1089,6 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1798423200000,
-      "end": 1798426800000,
-      "times": {
-        "europe": [
-          1798423200000,
-          1798426800000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Cold Snap",
