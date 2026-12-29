@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-29T11:17:17.741Z",
+  "generatedAt": "2026-12-29T12:17:18.256Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2026-12-30T22:00:00.000Z",
+  "horizonEnd": "2026-12-30T23:00:00.000Z",
   "horizonEnds": {
-    "europe": "2026-12-30T22:00:00.000Z",
-    "north-america": "2026-12-31T05:00:00.000Z",
-    "south-america": "2026-12-31T04:00:00.000Z",
-    "asia": "2026-12-30T17:00:00.000Z",
-    "oceania": "2026-12-30T13:00:00.000Z"
+    "europe": "2026-12-30T23:00:00.000Z",
+    "north-america": "2026-12-31T06:00:00.000Z",
+    "south-america": "2026-12-31T05:00:00.000Z",
+    "asia": "2026-12-30T18:00:00.000Z",
+    "oceania": "2026-12-30T14:00:00.000Z"
   },
   "regions": [
     {
@@ -131,126 +131,6 @@
   ],
   "entries": [
     {
-      "condition": "Electromagnetic Storm",
-      "map": "Dam Battlegrounds",
-      "start": 1798516800000,
-      "end": 1798520400000,
-      "times": {
-        "europe": [
-          1798516800000,
-          1798520400000
-        ],
-        "north-america": [
-          1798542000000,
-          1798545600000
-        ],
-        "south-america": [
-          1798538400000,
-          1798542000000
-        ],
-        "asia": [
-          1798498800000,
-          1798502400000
-        ],
-        "oceania": [
-          1798484400000,
-          1798488000000
-        ]
-      },
-      "type": "major",
-      "icon": "electromagnetic_storm.png"
-    },
-    {
-      "condition": "Launch Tower Loot",
-      "map": "Spaceport",
-      "start": 1798516800000,
-      "end": 1798520400000,
-      "times": {
-        "europe": [
-          1798516800000,
-          1798520400000
-        ],
-        "north-america": [
-          1798542000000,
-          1798545600000
-        ],
-        "south-america": [
-          1798538400000,
-          1798542000000
-        ],
-        "asia": [
-          1798498800000,
-          1798502400000
-        ],
-        "oceania": [
-          1798484400000,
-          1798488000000
-        ]
-      },
-      "type": "minor",
-      "icon": "launch_tower_loot.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Stella Montis",
-      "start": 1798516800000,
-      "end": 1798520400000,
-      "times": {
-        "europe": [
-          1798516800000,
-          1798520400000
-        ],
-        "north-america": [
-          1798542000000,
-          1798545600000
-        ],
-        "south-america": [
-          1798538400000,
-          1798542000000
-        ],
-        "asia": [
-          1798498800000,
-          1798502400000
-        ],
-        "oceania": [
-          1798484400000,
-          1798488000000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "The Blue Gate",
-      "start": 1798516800000,
-      "end": 1798520400000,
-      "times": {
-        "europe": [
-          1798516800000,
-          1798520400000
-        ],
-        "north-america": [
-          1798542000000,
-          1798545600000
-        ],
-        "south-america": [
-          1798538400000,
-          1798542000000
-        ],
-        "asia": [
-          1798498800000,
-          1798502400000
-        ],
-        "oceania": [
-          1798484400000,
-          1798488000000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
       "condition": "Bird City",
       "map": "Buried City",
       "start": 1798520400000,
@@ -5119,6 +4999,20 @@
       "icon": "arc_frigate.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1798635600000,
+      "end": 1798639200000,
+      "times": {
+        "europe": [
+          1798635600000,
+          1798639200000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Launch Tower Loot",
       "map": "Spaceport",
       "start": 1798635600000,
@@ -6433,6 +6327,156 @@
         "oceania": [
           1798632000000,
           1798635600000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Buried City",
+      "start": 1798668000000,
+      "end": 1798671600000,
+      "times": {
+        "europe": [
+          1798668000000,
+          1798671600000
+        ],
+        "north-america": [
+          1798693200000,
+          1798696800000
+        ],
+        "south-america": [
+          1798689600000,
+          1798693200000
+        ],
+        "asia": [
+          1798650000000,
+          1798653600000
+        ],
+        "oceania": [
+          1798635600000,
+          1798639200000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "ARC Frigate",
+      "map": "Dam Battlegrounds",
+      "start": 1798668000000,
+      "end": 1798671600000,
+      "times": {
+        "europe": [
+          1798668000000,
+          1798671600000
+        ],
+        "north-america": [
+          1798693200000,
+          1798696800000
+        ],
+        "south-america": [
+          1798689600000,
+          1798693200000
+        ],
+        "asia": [
+          1798650000000,
+          1798653600000
+        ],
+        "oceania": [
+          1798635600000,
+          1798639200000
+        ]
+      },
+      "type": "major",
+      "icon": "arc_frigate.png"
+    },
+    {
+      "condition": "Launch Tower Loot",
+      "map": "Spaceport",
+      "start": 1798668000000,
+      "end": 1798671600000,
+      "times": {
+        "europe": [
+          1798668000000,
+          1798671600000
+        ],
+        "north-america": [
+          1798693200000,
+          1798696800000
+        ],
+        "south-america": [
+          1798689600000,
+          1798693200000
+        ],
+        "asia": [
+          1798650000000,
+          1798653600000
+        ],
+        "oceania": [
+          1798635600000,
+          1798639200000
+        ]
+      },
+      "type": "minor",
+      "icon": "launch_tower_loot.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "The Blue Gate",
+      "start": 1798668000000,
+      "end": 1798671600000,
+      "times": {
+        "europe": [
+          1798668000000,
+          1798671600000
+        ],
+        "north-america": [
+          1798693200000,
+          1798696800000
+        ],
+        "south-america": [
+          1798689600000,
+          1798693200000
+        ],
+        "asia": [
+          1798650000000,
+          1798653600000
+        ],
+        "oceania": [
+          1798635600000,
+          1798639200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "The Blue Gate",
+      "start": 1798668000000,
+      "end": 1798671600000,
+      "times": {
+        "europe": [
+          1798668000000,
+          1798671600000
+        ],
+        "north-america": [
+          1798693200000,
+          1798696800000
+        ],
+        "south-america": [
+          1798689600000,
+          1798693200000
+        ],
+        "asia": [
+          1798650000000,
+          1798653600000
+        ],
+        "oceania": [
+          1798635600000,
+          1798639200000
         ]
       },
       "type": "minor",
