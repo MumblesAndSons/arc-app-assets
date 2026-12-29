@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:17:21.993Z",
+  "generatedAt": "2026-12-29T20:02:20.223Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-31T06:00:00.000Z",
@@ -130,156 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Matriarch",
-      "map": "Dam Battlegrounds",
-      "start": 1798545600000,
-      "end": 1798549200000,
-      "times": {
-        "europe": [
-          1798545600000,
-          1798549200000
-        ],
-        "north-america": [
-          1798570800000,
-          1798574400000
-        ],
-        "south-america": [
-          1798567200000,
-          1798570800000
-        ],
-        "asia": [
-          1798527600000,
-          1798531200000
-        ],
-        "oceania": [
-          1798513200000,
-          1798516800000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
-      "condition": "ARC Frigate",
-      "map": "Pendola Pass",
-      "start": 1798545600000,
-      "end": 1798549200000,
-      "times": {
-        "europe": [
-          1798545600000,
-          1798549200000
-        ],
-        "north-america": [
-          1798570800000,
-          1798574400000
-        ],
-        "south-america": [
-          1798567200000,
-          1798570800000
-        ],
-        "asia": [
-          1798527600000,
-          1798531200000
-        ],
-        "oceania": [
-          1798513200000,
-          1798516800000
-        ]
-      },
-      "type": "major",
-      "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Launch Tower Loot",
-      "map": "Spaceport",
-      "start": 1798545600000,
-      "end": 1798549200000,
-      "times": {
-        "europe": [
-          1798545600000,
-          1798549200000
-        ],
-        "north-america": [
-          1798570800000,
-          1798574400000
-        ],
-        "south-america": [
-          1798567200000,
-          1798570800000
-        ],
-        "asia": [
-          1798527600000,
-          1798531200000
-        ],
-        "oceania": [
-          1798513200000,
-          1798516800000
-        ]
-      },
-      "type": "minor",
-      "icon": "launch_tower_loot.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Stella Montis",
-      "start": 1798545600000,
-      "end": 1798549200000,
-      "times": {
-        "europe": [
-          1798545600000,
-          1798549200000
-        ],
-        "north-america": [
-          1798570800000,
-          1798574400000
-        ],
-        "south-america": [
-          1798567200000,
-          1798570800000
-        ],
-        "asia": [
-          1798527600000,
-          1798531200000
-        ],
-        "oceania": [
-          1798513200000,
-          1798516800000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Electromagnetic Storm",
-      "map": "The Blue Gate",
-      "start": 1798545600000,
-      "end": 1798549200000,
-      "times": {
-        "europe": [
-          1798545600000,
-          1798549200000
-        ],
-        "north-america": [
-          1798570800000,
-          1798574400000
-        ],
-        "south-america": [
-          1798567200000,
-          1798570800000
-        ],
-        "asia": [
-          1798527600000,
-          1798531200000
-        ],
-        "oceania": [
-          1798513200000,
-          1798516800000
-        ]
-      },
-      "type": "major",
-      "icon": "electromagnetic_storm.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1269,20 +1119,6 @@
       },
       "type": "major",
       "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1798570800000,
-      "end": 1798574400000,
-      "times": {
-        "europe": [
-          1798570800000,
-          1798574400000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Electromagnetic Storm",
