@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:17:18.256Z",
+  "generatedAt": "2026-12-29T13:02:22.650Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-30T23:00:00.000Z",
@@ -130,156 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Bird City",
-      "map": "Buried City",
-      "start": 1798520400000,
-      "end": 1798524000000,
-      "times": {
-        "europe": [
-          1798520400000,
-          1798524000000
-        ],
-        "north-america": [
-          1798545600000,
-          1798549200000
-        ],
-        "south-america": [
-          1798542000000,
-          1798545600000
-        ],
-        "asia": [
-          1798502400000,
-          1798506000000
-        ],
-        "oceania": [
-          1798488000000,
-          1798491600000
-        ]
-      },
-      "type": "minor",
-      "icon": "bird_city.png"
-    },
-    {
-      "condition": "Night Raid",
-      "map": "Buried City",
-      "start": 1798520400000,
-      "end": 1798524000000,
-      "times": {
-        "europe": [
-          1798520400000,
-          1798524000000
-        ],
-        "north-america": [
-          1798545600000,
-          1798549200000
-        ],
-        "south-america": [
-          1798542000000,
-          1798545600000
-        ],
-        "asia": [
-          1798502400000,
-          1798506000000
-        ],
-        "oceania": [
-          1798488000000,
-          1798491600000
-        ]
-      },
-      "type": "major",
-      "icon": "night_raid.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Pendola Pass",
-      "start": 1798520400000,
-      "end": 1798524000000,
-      "times": {
-        "europe": [
-          1798520400000,
-          1798524000000
-        ],
-        "north-america": [
-          1798545600000,
-          1798549200000
-        ],
-        "south-america": [
-          1798542000000,
-          1798545600000
-        ],
-        "asia": [
-          1798502400000,
-          1798506000000
-        ],
-        "oceania": [
-          1798488000000,
-          1798491600000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Hidden Bunker",
-      "map": "Spaceport",
-      "start": 1798520400000,
-      "end": 1798524000000,
-      "times": {
-        "europe": [
-          1798520400000,
-          1798524000000
-        ],
-        "north-america": [
-          1798545600000,
-          1798549200000
-        ],
-        "south-america": [
-          1798542000000,
-          1798545600000
-        ],
-        "asia": [
-          1798502400000,
-          1798506000000
-        ],
-        "oceania": [
-          1798488000000,
-          1798491600000
-        ]
-      },
-      "type": "major",
-      "icon": "hidden_bunker.png"
-    },
-    {
-      "condition": "Harvester",
-      "map": "The Blue Gate",
-      "start": 1798520400000,
-      "end": 1798524000000,
-      "times": {
-        "europe": [
-          1798520400000,
-          1798524000000
-        ],
-        "north-america": [
-          1798545600000,
-          1798549200000
-        ],
-        "south-america": [
-          1798542000000,
-          1798545600000
-        ],
-        "asia": [
-          1798502400000,
-          1798506000000
-        ],
-        "oceania": [
-          1798488000000,
-          1798491600000
-        ]
-      },
-      "type": "minor",
-      "icon": "harvester.png"
-    },
     {
       "condition": "Lush Blooms",
       "map": "Buried City",
@@ -1179,20 +1029,6 @@
       },
       "type": "major",
       "icon": "arc_frigate.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1798545600000,
-      "end": 1798549200000,
-      "times": {
-        "europe": [
-          1798545600000,
-          1798549200000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Launch Tower Loot",
