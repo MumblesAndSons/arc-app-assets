@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:02:20.931Z",
+  "generatedAt": "2026-12-29T10:47:21.585Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2026-12-30T21:00:00.000Z",
@@ -2303,6 +2303,36 @@
       "icon": "cold_snap.png"
     },
     {
+      "condition": "Hidden Bunker",
+      "map": "Spaceport",
+      "start": 1798563600000,
+      "end": 1798567200000,
+      "times": {
+        "europe": [
+          1798563600000,
+          1798567200000
+        ],
+        "north-america": [
+          1798588800000,
+          1798592400000
+        ],
+        "south-america": [
+          1798585200000,
+          1798588800000
+        ],
+        "asia": [
+          1798545600000,
+          1798549200000
+        ],
+        "oceania": [
+          1798531200000,
+          1798534800000
+        ]
+      },
+      "type": "major",
+      "icon": "hidden_bunker.png"
+    },
+    {
       "condition": "Night Raid",
       "map": "The Blue Gate",
       "start": 1798563600000,
@@ -3561,6 +3591,36 @@
       "icon": "cold_snap.png"
     },
     {
+      "condition": "Electromagnetic Storm",
+      "map": "The Blue Gate",
+      "start": 1798592400000,
+      "end": 1798596000000,
+      "times": {
+        "europe": [
+          1798592400000,
+          1798596000000
+        ],
+        "north-america": [
+          1798617600000,
+          1798621200000
+        ],
+        "south-america": [
+          1798614000000,
+          1798617600000
+        ],
+        "asia": [
+          1798574400000,
+          1798578000000
+        ],
+        "oceania": [
+          1798560000000,
+          1798563600000
+        ]
+      },
+      "type": "major",
+      "icon": "electromagnetic_storm.png"
+    },
+    {
       "condition": "Bird City",
       "map": "Buried City",
       "start": 1798596000000,
@@ -6031,6 +6091,36 @@
       },
       "type": "major",
       "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Hidden Bunker",
+      "map": "Spaceport",
+      "start": 1798653600000,
+      "end": 1798657200000,
+      "times": {
+        "europe": [
+          1798653600000,
+          1798657200000
+        ],
+        "north-america": [
+          1798678800000,
+          1798682400000
+        ],
+        "south-america": [
+          1798675200000,
+          1798678800000
+        ],
+        "asia": [
+          1798635600000,
+          1798639200000
+        ],
+        "oceania": [
+          1798621200000,
+          1798624800000
+        ]
+      },
+      "type": "major",
+      "icon": "hidden_bunker.png"
     },
     {
       "condition": "Night Raid",
