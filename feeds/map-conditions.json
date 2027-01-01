@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-01T07:02:15.204Z",
+  "generatedAt": "2027-01-01T07:32:16.950Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2027-01-02T17:00:00.000Z",
+  "horizonEnd": "2027-01-02T18:00:00.000Z",
   "horizonEnds": {
-    "europe": "2027-01-02T17:00:00.000Z",
-    "north-america": "2027-01-03T00:00:00.000Z",
-    "south-america": "2027-01-02T23:00:00.000Z",
-    "asia": "2027-01-02T12:00:00.000Z",
-    "oceania": "2027-01-02T08:00:00.000Z"
+    "europe": "2027-01-02T18:00:00.000Z",
+    "north-america": "2027-01-03T01:00:00.000Z",
+    "south-america": "2027-01-03T00:00:00.000Z",
+    "asia": "2027-01-02T13:00:00.000Z",
+    "oceania": "2027-01-02T09:00:00.000Z"
   },
   "regions": [
     {
@@ -6197,6 +6197,156 @@
       },
       "type": "major",
       "icon": "electromagnetic_storm.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1798909200000,
+      "end": 1798912800000,
+      "times": {
+        "europe": [
+          1798909200000,
+          1798912800000
+        ],
+        "north-america": [
+          1798934400000,
+          1798938000000
+        ],
+        "south-america": [
+          1798930800000,
+          1798934400000
+        ],
+        "asia": [
+          1798891200000,
+          1798894800000
+        ],
+        "oceania": [
+          1798876800000,
+          1798880400000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Dam Battlegrounds",
+      "start": 1798909200000,
+      "end": 1798912800000,
+      "times": {
+        "europe": [
+          1798909200000,
+          1798912800000
+        ],
+        "north-america": [
+          1798934400000,
+          1798938000000
+        ],
+        "south-america": [
+          1798930800000,
+          1798934400000
+        ],
+        "asia": [
+          1798891200000,
+          1798894800000
+        ],
+        "oceania": [
+          1798876800000,
+          1798880400000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1798909200000,
+      "end": 1798912800000,
+      "times": {
+        "europe": [
+          1798909200000,
+          1798912800000
+        ],
+        "north-america": [
+          1798934400000,
+          1798938000000
+        ],
+        "south-america": [
+          1798930800000,
+          1798934400000
+        ],
+        "asia": [
+          1798891200000,
+          1798894800000
+        ],
+        "oceania": [
+          1798876800000,
+          1798880400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Spaceport",
+      "start": 1798909200000,
+      "end": 1798912800000,
+      "times": {
+        "europe": [
+          1798909200000,
+          1798912800000
+        ],
+        "north-america": [
+          1798934400000,
+          1798938000000
+        ],
+        "south-america": [
+          1798930800000,
+          1798934400000
+        ],
+        "asia": [
+          1798891200000,
+          1798894800000
+        ],
+        "oceania": [
+          1798876800000,
+          1798880400000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Close Scrutiny",
+      "map": "The Blue Gate",
+      "start": 1798909200000,
+      "end": 1798912800000,
+      "times": {
+        "europe": [
+          1798909200000,
+          1798912800000
+        ],
+        "north-america": [
+          1798934400000,
+          1798938000000
+        ],
+        "south-america": [
+          1798930800000,
+          1798934400000
+        ],
+        "asia": [
+          1798891200000,
+          1798894800000
+        ],
+        "oceania": [
+          1798876800000,
+          1798880400000
+        ]
+      },
+      "type": "major",
+      "icon": "close_scrutiny.png"
     }
   ]
 }
