@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-01T21:02:13.847Z",
+  "generatedAt": "2027-01-01T21:17:24.859Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2027-01-03T07:00:00.000Z",
+  "horizonEnd": "2027-01-03T08:00:00.000Z",
   "horizonEnds": {
-    "europe": "2027-01-03T07:00:00.000Z",
-    "north-america": "2027-01-03T14:00:00.000Z",
-    "south-america": "2027-01-03T13:00:00.000Z",
-    "asia": "2027-01-03T02:00:00.000Z",
-    "oceania": "2027-01-02T22:00:00.000Z"
+    "europe": "2027-01-03T08:00:00.000Z",
+    "north-america": "2027-01-03T15:00:00.000Z",
+    "south-america": "2027-01-03T14:00:00.000Z",
+    "asia": "2027-01-03T03:00:00.000Z",
+    "oceania": "2027-01-02T23:00:00.000Z"
   },
   "regions": [
     {
@@ -6287,6 +6287,156 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Close Scrutiny",
+      "map": "Buried City",
+      "start": 1798959600000,
+      "end": 1798963200000,
+      "times": {
+        "europe": [
+          1798959600000,
+          1798963200000
+        ],
+        "north-america": [
+          1798984800000,
+          1798988400000
+        ],
+        "south-america": [
+          1798981200000,
+          1798984800000
+        ],
+        "asia": [
+          1798941600000,
+          1798945200000
+        ],
+        "oceania": [
+          1798927200000,
+          1798930800000
+        ]
+      },
+      "type": "major",
+      "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Uncovered Caches",
+      "map": "Dam Battlegrounds",
+      "start": 1798959600000,
+      "end": 1798963200000,
+      "times": {
+        "europe": [
+          1798959600000,
+          1798963200000
+        ],
+        "north-america": [
+          1798984800000,
+          1798988400000
+        ],
+        "south-america": [
+          1798981200000,
+          1798984800000
+        ],
+        "asia": [
+          1798941600000,
+          1798945200000
+        ],
+        "oceania": [
+          1798927200000,
+          1798930800000
+        ]
+      },
+      "type": "minor",
+      "icon": "uncovered_caches.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1798959600000,
+      "end": 1798963200000,
+      "times": {
+        "europe": [
+          1798959600000,
+          1798963200000
+        ],
+        "north-america": [
+          1798984800000,
+          1798988400000
+        ],
+        "south-america": [
+          1798981200000,
+          1798984800000
+        ],
+        "asia": [
+          1798941600000,
+          1798945200000
+        ],
+        "oceania": [
+          1798927200000,
+          1798930800000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1798959600000,
+      "end": 1798963200000,
+      "times": {
+        "europe": [
+          1798959600000,
+          1798963200000
+        ],
+        "north-america": [
+          1798984800000,
+          1798988400000
+        ],
+        "south-america": [
+          1798981200000,
+          1798984800000
+        ],
+        "asia": [
+          1798941600000,
+          1798945200000
+        ],
+        "oceania": [
+          1798927200000,
+          1798930800000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Lush Blooms",
+      "map": "The Blue Gate",
+      "start": 1798959600000,
+      "end": 1798963200000,
+      "times": {
+        "europe": [
+          1798959600000,
+          1798963200000
+        ],
+        "north-america": [
+          1798984800000,
+          1798988400000
+        ],
+        "south-america": [
+          1798981200000,
+          1798984800000
+        ],
+        "asia": [
+          1798941600000,
+          1798945200000
+        ],
+        "oceania": [
+          1798927200000,
+          1798930800000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
     }
   ]
 }
