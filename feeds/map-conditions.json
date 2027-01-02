@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T02:17:15.404Z",
+  "generatedAt": "2027-01-02T03:02:15.498Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
   "horizonEnd": "2027-01-03T13:00:00.000Z",
@@ -130,156 +130,6 @@
     }
   ],
   "entries": [
-    {
-      "condition": "Hurricane",
-      "map": "Buried City",
-      "start": 1798830000000,
-      "end": 1798833600000,
-      "times": {
-        "europe": [
-          1798830000000,
-          1798833600000
-        ],
-        "north-america": [
-          1798855200000,
-          1798858800000
-        ],
-        "south-america": [
-          1798851600000,
-          1798855200000
-        ],
-        "asia": [
-          1798812000000,
-          1798815600000
-        ],
-        "oceania": [
-          1798797600000,
-          1798801200000
-        ]
-      },
-      "type": "major",
-      "icon": "hurricane.png"
-    },
-    {
-      "condition": "Lush Blooms",
-      "map": "Dam Battlegrounds",
-      "start": 1798830000000,
-      "end": 1798833600000,
-      "times": {
-        "europe": [
-          1798830000000,
-          1798833600000
-        ],
-        "north-america": [
-          1798855200000,
-          1798858800000
-        ],
-        "south-america": [
-          1798851600000,
-          1798855200000
-        ],
-        "asia": [
-          1798812000000,
-          1798815600000
-        ],
-        "oceania": [
-          1798797600000,
-          1798801200000
-        ]
-      },
-      "type": "minor",
-      "icon": "lush_blooms.png"
-    },
-    {
-      "condition": "Ceasefire",
-      "map": "Riven Tides",
-      "start": 1798830000000,
-      "end": 1798833600000,
-      "times": {
-        "europe": [
-          1798830000000,
-          1798833600000
-        ],
-        "north-america": [
-          1798855200000,
-          1798858800000
-        ],
-        "south-america": [
-          1798851600000,
-          1798855200000
-        ],
-        "asia": [
-          1798812000000,
-          1798815600000
-        ],
-        "oceania": [
-          1798797600000,
-          1798801200000
-        ]
-      },
-      "type": "major",
-      "icon": "ceasefire.png"
-    },
-    {
-      "condition": "Matriarch",
-      "map": "Spaceport",
-      "start": 1798830000000,
-      "end": 1798833600000,
-      "times": {
-        "europe": [
-          1798830000000,
-          1798833600000
-        ],
-        "north-america": [
-          1798855200000,
-          1798858800000
-        ],
-        "south-america": [
-          1798851600000,
-          1798855200000
-        ],
-        "asia": [
-          1798812000000,
-          1798815600000
-        ],
-        "oceania": [
-          1798797600000,
-          1798801200000
-        ]
-      },
-      "type": "minor",
-      "icon": "matriarch.png"
-    },
-    {
-      "condition": "Cold Snap",
-      "map": "The Blue Gate",
-      "start": 1798830000000,
-      "end": 1798833600000,
-      "times": {
-        "europe": [
-          1798830000000,
-          1798833600000
-        ],
-        "north-america": [
-          1798855200000,
-          1798858800000
-        ],
-        "south-america": [
-          1798851600000,
-          1798855200000
-        ],
-        "asia": [
-          1798812000000,
-          1798815600000
-        ],
-        "oceania": [
-          1798797600000,
-          1798801200000
-        ]
-      },
-      "type": "major",
-      "icon": "cold_snap.png"
-    },
     {
       "condition": "Bird City",
       "map": "Buried City",
@@ -1239,20 +1089,6 @@
       },
       "type": "minor",
       "icon": "lush_blooms.png"
-    },
-    {
-      "condition": "Redirection",
-      "map": "Pendola Pass",
-      "start": 1798855200000,
-      "end": 1798858800000,
-      "times": {
-        "europe": [
-          1798855200000,
-          1798858800000
-        ]
-      },
-      "type": "minor",
-      "icon": "redirection.png"
     },
     {
       "condition": "Snowblind",
