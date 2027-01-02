@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-02T14:02:18.315Z",
+  "generatedAt": "2027-01-02T14:17:16.845Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2027-01-04T00:00:00.000Z",
+  "horizonEnd": "2027-01-04T01:00:00.000Z",
   "horizonEnds": {
-    "europe": "2027-01-04T00:00:00.000Z",
-    "north-america": "2027-01-04T07:00:00.000Z",
-    "south-america": "2027-01-04T06:00:00.000Z",
-    "asia": "2027-01-03T19:00:00.000Z",
-    "oceania": "2027-01-03T15:00:00.000Z"
+    "europe": "2027-01-04T01:00:00.000Z",
+    "north-america": "2027-01-04T08:00:00.000Z",
+    "south-america": "2027-01-04T07:00:00.000Z",
+    "asia": "2027-01-03T20:00:00.000Z",
+    "oceania": "2027-01-03T16:00:00.000Z"
   },
   "regions": [
     {
@@ -4893,6 +4893,20 @@
       "icon": "harvester.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1798988400000,
+      "end": 1798992000000,
+      "times": {
+        "europe": [
+          1798988400000,
+          1798992000000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Uncovered Caches",
       "map": "Riven Tides",
       "start": 1798988400000,
@@ -6181,6 +6195,156 @@
       },
       "type": "minor",
       "icon": "matriarch.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1799020800000,
+      "end": 1799024400000,
+      "times": {
+        "europe": [
+          1799020800000,
+          1799024400000
+        ],
+        "north-america": [
+          1799046000000,
+          1799049600000
+        ],
+        "south-america": [
+          1799042400000,
+          1799046000000
+        ],
+        "asia": [
+          1799002800000,
+          1799006400000
+        ],
+        "oceania": [
+          1798988400000,
+          1798992000000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Buried City",
+      "start": 1799020800000,
+      "end": 1799024400000,
+      "times": {
+        "europe": [
+          1799020800000,
+          1799024400000
+        ],
+        "north-america": [
+          1799046000000,
+          1799049600000
+        ],
+        "south-america": [
+          1799042400000,
+          1799046000000
+        ],
+        "asia": [
+          1799002800000,
+          1799006400000
+        ],
+        "oceania": [
+          1798988400000,
+          1798992000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Dam Battlegrounds",
+      "start": 1799020800000,
+      "end": 1799024400000,
+      "times": {
+        "europe": [
+          1799020800000,
+          1799024400000
+        ],
+        "north-america": [
+          1799046000000,
+          1799049600000
+        ],
+        "south-america": [
+          1799042400000,
+          1799046000000
+        ],
+        "asia": [
+          1799002800000,
+          1799006400000
+        ],
+        "oceania": [
+          1798988400000,
+          1798992000000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1799020800000,
+      "end": 1799024400000,
+      "times": {
+        "europe": [
+          1799020800000,
+          1799024400000
+        ],
+        "north-america": [
+          1799046000000,
+          1799049600000
+        ],
+        "south-america": [
+          1799042400000,
+          1799046000000
+        ],
+        "asia": [
+          1799002800000,
+          1799006400000
+        ],
+        "oceania": [
+          1798988400000,
+          1798992000000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Riven Tides",
+      "start": 1799020800000,
+      "end": 1799024400000,
+      "times": {
+        "europe": [
+          1799020800000,
+          1799024400000
+        ],
+        "north-america": [
+          1799046000000,
+          1799049600000
+        ],
+        "south-america": [
+          1799042400000,
+          1799046000000
+        ],
+        "asia": [
+          1799002800000,
+          1799006400000
+        ],
+        "oceania": [
+          1798988400000,
+          1798992000000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
     }
   ]
 }
