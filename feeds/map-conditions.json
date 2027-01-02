@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-02T13:02:15.829Z",
+  "generatedAt": "2027-01-02T13:17:18.278Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2027-01-03T23:00:00.000Z",
+  "horizonEnd": "2027-01-04T00:00:00.000Z",
   "horizonEnds": {
-    "europe": "2027-01-03T23:00:00.000Z",
-    "north-america": "2027-01-04T06:00:00.000Z",
-    "south-america": "2027-01-04T05:00:00.000Z",
-    "asia": "2027-01-03T18:00:00.000Z",
-    "oceania": "2027-01-03T14:00:00.000Z"
+    "europe": "2027-01-04T00:00:00.000Z",
+    "north-america": "2027-01-04T07:00:00.000Z",
+    "south-america": "2027-01-04T06:00:00.000Z",
+    "asia": "2027-01-03T19:00:00.000Z",
+    "oceania": "2027-01-03T15:00:00.000Z"
   },
   "regions": [
     {
@@ -6211,6 +6211,126 @@
       },
       "type": "minor",
       "icon": "harvester.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Dam Battlegrounds",
+      "start": 1799017200000,
+      "end": 1799020800000,
+      "times": {
+        "europe": [
+          1799017200000,
+          1799020800000
+        ],
+        "north-america": [
+          1799042400000,
+          1799046000000
+        ],
+        "south-america": [
+          1799038800000,
+          1799042400000
+        ],
+        "asia": [
+          1798999200000,
+          1799002800000
+        ],
+        "oceania": [
+          1798984800000,
+          1798988400000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Uncovered Caches",
+      "map": "Dam Battlegrounds",
+      "start": 1799017200000,
+      "end": 1799020800000,
+      "times": {
+        "europe": [
+          1799017200000,
+          1799020800000
+        ],
+        "north-america": [
+          1799042400000,
+          1799046000000
+        ],
+        "south-america": [
+          1799038800000,
+          1799042400000
+        ],
+        "asia": [
+          1798999200000,
+          1799002800000
+        ],
+        "oceania": [
+          1798984800000,
+          1798988400000
+        ]
+      },
+      "type": "minor",
+      "icon": "uncovered_caches.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Spaceport",
+      "start": 1799017200000,
+      "end": 1799020800000,
+      "times": {
+        "europe": [
+          1799017200000,
+          1799020800000
+        ],
+        "north-america": [
+          1799042400000,
+          1799046000000
+        ],
+        "south-america": [
+          1799038800000,
+          1799042400000
+        ],
+        "asia": [
+          1798999200000,
+          1799002800000
+        ],
+        "oceania": [
+          1798984800000,
+          1798988400000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "The Blue Gate",
+      "start": 1799017200000,
+      "end": 1799020800000,
+      "times": {
+        "europe": [
+          1799017200000,
+          1799020800000
+        ],
+        "north-america": [
+          1799042400000,
+          1799046000000
+        ],
+        "south-america": [
+          1799038800000,
+          1799042400000
+        ],
+        "asia": [
+          1798999200000,
+          1799002800000
+        ],
+        "oceania": [
+          1798984800000,
+          1798988400000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
