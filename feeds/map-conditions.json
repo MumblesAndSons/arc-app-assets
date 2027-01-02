@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-02T11:02:14.560Z",
+  "generatedAt": "2027-01-02T11:17:18.353Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2027-01-03T21:00:00.000Z",
+  "horizonEnd": "2027-01-03T22:00:00.000Z",
   "horizonEnds": {
-    "europe": "2027-01-03T21:00:00.000Z",
-    "north-america": "2027-01-04T04:00:00.000Z",
-    "south-america": "2027-01-04T03:00:00.000Z",
-    "asia": "2027-01-03T16:00:00.000Z",
-    "oceania": "2027-01-03T12:00:00.000Z"
+    "europe": "2027-01-03T22:00:00.000Z",
+    "north-america": "2027-01-04T05:00:00.000Z",
+    "south-america": "2027-01-04T04:00:00.000Z",
+    "asia": "2027-01-03T17:00:00.000Z",
+    "oceania": "2027-01-03T13:00:00.000Z"
   },
   "regions": [
     {
@@ -6211,6 +6211,156 @@
       },
       "type": "major",
       "icon": "night_raid.png"
+    },
+    {
+      "condition": "Hurricane",
+      "map": "Buried City",
+      "start": 1799010000000,
+      "end": 1799013600000,
+      "times": {
+        "europe": [
+          1799010000000,
+          1799013600000
+        ],
+        "north-america": [
+          1799035200000,
+          1799038800000
+        ],
+        "south-america": [
+          1799031600000,
+          1799035200000
+        ],
+        "asia": [
+          1798992000000,
+          1798995600000
+        ],
+        "oceania": [
+          1798977600000,
+          1798981200000
+        ]
+      },
+      "type": "major",
+      "icon": "hurricane.png"
+    },
+    {
+      "condition": "Lush Blooms",
+      "map": "Dam Battlegrounds",
+      "start": 1799010000000,
+      "end": 1799013600000,
+      "times": {
+        "europe": [
+          1799010000000,
+          1799013600000
+        ],
+        "north-america": [
+          1799035200000,
+          1799038800000
+        ],
+        "south-america": [
+          1799031600000,
+          1799035200000
+        ],
+        "asia": [
+          1798992000000,
+          1798995600000
+        ],
+        "oceania": [
+          1798977600000,
+          1798981200000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Riven Tides",
+      "start": 1799010000000,
+      "end": 1799013600000,
+      "times": {
+        "europe": [
+          1799010000000,
+          1799013600000
+        ],
+        "north-america": [
+          1799035200000,
+          1799038800000
+        ],
+        "south-america": [
+          1799031600000,
+          1799035200000
+        ],
+        "asia": [
+          1798992000000,
+          1798995600000
+        ],
+        "oceania": [
+          1798977600000,
+          1798981200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "Spaceport",
+      "start": 1799010000000,
+      "end": 1799013600000,
+      "times": {
+        "europe": [
+          1799010000000,
+          1799013600000
+        ],
+        "north-america": [
+          1799035200000,
+          1799038800000
+        ],
+        "south-america": [
+          1799031600000,
+          1799035200000
+        ],
+        "asia": [
+          1798992000000,
+          1798995600000
+        ],
+        "oceania": [
+          1798977600000,
+          1798981200000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "The Blue Gate",
+      "start": 1799010000000,
+      "end": 1799013600000,
+      "times": {
+        "europe": [
+          1799010000000,
+          1799013600000
+        ],
+        "north-america": [
+          1799035200000,
+          1799038800000
+        ],
+        "south-america": [
+          1799031600000,
+          1799035200000
+        ],
+        "asia": [
+          1798992000000,
+          1798995600000
+        ],
+        "oceania": [
+          1798977600000,
+          1798981200000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
     }
   ]
 }
