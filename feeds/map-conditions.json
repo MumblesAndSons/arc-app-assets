@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-02T16:02:12.790Z",
+  "generatedAt": "2027-01-02T16:32:15.583Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2027-01-04T02:00:00.000Z",
+  "horizonEnd": "2027-01-04T03:00:00.000Z",
   "horizonEnds": {
-    "europe": "2027-01-04T02:00:00.000Z",
-    "north-america": "2027-01-04T09:00:00.000Z",
-    "south-america": "2027-01-04T08:00:00.000Z",
-    "asia": "2027-01-03T21:00:00.000Z",
-    "oceania": "2027-01-03T17:00:00.000Z"
+    "europe": "2027-01-04T03:00:00.000Z",
+    "north-america": "2027-01-04T10:00:00.000Z",
+    "south-america": "2027-01-04T09:00:00.000Z",
+    "asia": "2027-01-03T22:00:00.000Z",
+    "oceania": "2027-01-03T18:00:00.000Z"
   },
   "regions": [
     {
@@ -4953,6 +4953,20 @@
       "icon": "arc_frigate.png"
     },
     {
+      "condition": "Redirection",
+      "map": "Pendola Pass",
+      "start": 1798995600000,
+      "end": 1798999200000,
+      "times": {
+        "europe": [
+          1798995600000,
+          1798999200000
+        ]
+      },
+      "type": "minor",
+      "icon": "redirection.png"
+    },
+    {
       "condition": "Launch Tower Loot",
       "map": "Spaceport",
       "start": 1798995600000,
@@ -6211,6 +6225,156 @@
       },
       "type": "minor",
       "icon": "prospecting_probes.png"
+    },
+    {
+      "condition": "Bird City",
+      "map": "Buried City",
+      "start": 1799028000000,
+      "end": 1799031600000,
+      "times": {
+        "europe": [
+          1799028000000,
+          1799031600000
+        ],
+        "north-america": [
+          1799053200000,
+          1799056800000
+        ],
+        "south-america": [
+          1799049600000,
+          1799053200000
+        ],
+        "asia": [
+          1799010000000,
+          1799013600000
+        ],
+        "oceania": [
+          1798995600000,
+          1798999200000
+        ]
+      },
+      "type": "minor",
+      "icon": "bird_city.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Spaceport",
+      "start": 1799028000000,
+      "end": 1799031600000,
+      "times": {
+        "europe": [
+          1799028000000,
+          1799031600000
+        ],
+        "north-america": [
+          1799053200000,
+          1799056800000
+        ],
+        "south-america": [
+          1799049600000,
+          1799053200000
+        ],
+        "asia": [
+          1799010000000,
+          1799013600000
+        ],
+        "oceania": [
+          1798995600000,
+          1798999200000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Harvester",
+      "map": "Spaceport",
+      "start": 1799028000000,
+      "end": 1799031600000,
+      "times": {
+        "europe": [
+          1799028000000,
+          1799031600000
+        ],
+        "north-america": [
+          1799053200000,
+          1799056800000
+        ],
+        "south-america": [
+          1799049600000,
+          1799053200000
+        ],
+        "asia": [
+          1799010000000,
+          1799013600000
+        ],
+        "oceania": [
+          1798995600000,
+          1798999200000
+        ]
+      },
+      "type": "minor",
+      "icon": "harvester.png"
+    },
+    {
+      "condition": "Night Raid",
+      "map": "Stella Montis",
+      "start": 1799028000000,
+      "end": 1799031600000,
+      "times": {
+        "europe": [
+          1799028000000,
+          1799031600000
+        ],
+        "north-america": [
+          1799053200000,
+          1799056800000
+        ],
+        "south-america": [
+          1799049600000,
+          1799053200000
+        ],
+        "asia": [
+          1799010000000,
+          1799013600000
+        ],
+        "oceania": [
+          1798995600000,
+          1798999200000
+        ]
+      },
+      "type": "major",
+      "icon": "night_raid.png"
+    },
+    {
+      "condition": "Electromagnetic Storm",
+      "map": "The Blue Gate",
+      "start": 1799028000000,
+      "end": 1799031600000,
+      "times": {
+        "europe": [
+          1799028000000,
+          1799031600000
+        ],
+        "north-america": [
+          1799053200000,
+          1799056800000
+        ],
+        "south-america": [
+          1799049600000,
+          1799053200000
+        ],
+        "asia": [
+          1799010000000,
+          1799013600000
+        ],
+        "oceania": [
+          1798995600000,
+          1798999200000
+        ]
+      },
+      "type": "major",
+      "icon": "electromagnetic_storm.png"
     }
   ]
 }
