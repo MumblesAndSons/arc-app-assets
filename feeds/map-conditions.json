@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-02T09:02:16.944Z",
+  "generatedAt": "2027-01-02T09:32:13.702Z",
   "source": "https://arcraiders.com/map-conditions",
   "parsedVia": "payload",
-  "horizonEnd": "2027-01-03T19:00:00.000Z",
+  "horizonEnd": "2027-01-03T20:00:00.000Z",
   "horizonEnds": {
-    "europe": "2027-01-03T19:00:00.000Z",
-    "north-america": "2027-01-04T02:00:00.000Z",
-    "south-america": "2027-01-04T01:00:00.000Z",
-    "asia": "2027-01-03T14:00:00.000Z",
-    "oceania": "2027-01-03T10:00:00.000Z"
+    "europe": "2027-01-03T20:00:00.000Z",
+    "north-america": "2027-01-04T03:00:00.000Z",
+    "south-america": "2027-01-04T02:00:00.000Z",
+    "asia": "2027-01-03T15:00:00.000Z",
+    "oceania": "2027-01-03T11:00:00.000Z"
   },
   "regions": [
     {
@@ -6211,6 +6211,156 @@
       },
       "type": "major",
       "icon": "close_scrutiny.png"
+    },
+    {
+      "condition": "Lush Blooms",
+      "map": "Dam Battlegrounds",
+      "start": 1799002800000,
+      "end": 1799006400000,
+      "times": {
+        "europe": [
+          1799002800000,
+          1799006400000
+        ],
+        "north-america": [
+          1799028000000,
+          1799031600000
+        ],
+        "south-america": [
+          1799024400000,
+          1799028000000
+        ],
+        "asia": [
+          1798984800000,
+          1798988400000
+        ],
+        "oceania": [
+          1798970400000,
+          1798974000000
+        ]
+      },
+      "type": "minor",
+      "icon": "lush_blooms.png"
+    },
+    {
+      "condition": "Snowblind",
+      "map": "Pendola Pass",
+      "start": 1799002800000,
+      "end": 1799006400000,
+      "times": {
+        "europe": [
+          1799002800000,
+          1799006400000
+        ],
+        "north-america": [
+          1799028000000,
+          1799031600000
+        ],
+        "south-america": [
+          1799024400000,
+          1799028000000
+        ],
+        "asia": [
+          1798984800000,
+          1798988400000
+        ],
+        "oceania": [
+          1798970400000,
+          1798974000000
+        ]
+      },
+      "type": "major",
+      "icon": "snowblind.png"
+    },
+    {
+      "condition": "Cold Snap",
+      "map": "Riven Tides",
+      "start": 1799002800000,
+      "end": 1799006400000,
+      "times": {
+        "europe": [
+          1799002800000,
+          1799006400000
+        ],
+        "north-america": [
+          1799028000000,
+          1799031600000
+        ],
+        "south-america": [
+          1799024400000,
+          1799028000000
+        ],
+        "asia": [
+          1798984800000,
+          1798988400000
+        ],
+        "oceania": [
+          1798970400000,
+          1798974000000
+        ]
+      },
+      "type": "major",
+      "icon": "cold_snap.png"
+    },
+    {
+      "condition": "Ceasefire",
+      "map": "Spaceport",
+      "start": 1799002800000,
+      "end": 1799006400000,
+      "times": {
+        "europe": [
+          1799002800000,
+          1799006400000
+        ],
+        "north-america": [
+          1799028000000,
+          1799031600000
+        ],
+        "south-america": [
+          1799024400000,
+          1799028000000
+        ],
+        "asia": [
+          1798984800000,
+          1798988400000
+        ],
+        "oceania": [
+          1798970400000,
+          1798974000000
+        ]
+      },
+      "type": "major",
+      "icon": "ceasefire.png"
+    },
+    {
+      "condition": "Matriarch",
+      "map": "The Blue Gate",
+      "start": 1799002800000,
+      "end": 1799006400000,
+      "times": {
+        "europe": [
+          1799002800000,
+          1799006400000
+        ],
+        "north-america": [
+          1799028000000,
+          1799031600000
+        ],
+        "south-america": [
+          1799024400000,
+          1799028000000
+        ],
+        "asia": [
+          1798984800000,
+          1798988400000
+        ],
+        "oceania": [
+          1798970400000,
+          1798974000000
+        ]
+      },
+      "type": "minor",
+      "icon": "matriarch.png"
     }
   ]
 }
